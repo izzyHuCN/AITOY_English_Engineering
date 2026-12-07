@@ -1,0 +1,4 @@
+sounddevice==0.5.3
+numpy==2.3.4
+cffi==2.1.1
+pycparser==3.12

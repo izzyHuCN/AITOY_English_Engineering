@@ -1,0 +1,1 @@
+An even number can be split into two equal whole number groups. Two, four, and six are even numbers.

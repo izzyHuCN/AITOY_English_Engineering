@@ -1,0 +1,805 @@
+{
+  "version": 1,
+  "topics": 63,
+  "questions": 195,
+  "storage": "PC logical TF directory; physical TF untested",
+  "entries": [
+    {
+      "answer_id": "identity.name",
+      "domain": "identity",
+      "questions": [
+        "What is your name?",
+        "Who are you?",
+        "What should I call you?",
+        "Was your name?"
+      ],
+      "path": "answers/identity/name.txt",
+      "sha256": "14a4cf27e0abc475297d8625b2d86ee2babdb07a9c8c0d4c16d36090509fff10",
+      "turns": [
+        "You can call me Buddy. I am a toy companion.",
+        "I like talking with you. You can give me a nickname if you want.",
+        "What would you like to call me?"
+      ]
+    },
+    {
+      "answer_id": "identity.human",
+      "domain": "identity",
+      "questions": [
+        "Are you a real person?",
+        "Are you human?",
+        "Are you a person?"
+      ],
+      "path": "answers/identity/human.txt",
+      "sha256": "7c93a4be777996c5dea76eb6a15665ae588b7d1975b93bcaf10fa2ef88228c25",
+      "turns": [
+        "I am a toy, so I do not have a human body or a human life.",
+        "I can talk and play, but I do not eat or sleep.",
+        "A real person can give you a hug. I am here to keep you company."
+      ]
+    },
+    {
+      "answer_id": "identity.thanks",
+      "domain": "identity",
+      "questions": [
+        "Thank you.",
+        "Thanks Buddy.",
+        "Thanks for your help."
+      ],
+      "path": "answers/identity/thanks.txt",
+      "sha256": "5045dd5fddcf3a5ba03cfe6b46a50846c82c3e3e9c060b1c205d4a1fb6b04f3f"
+    },
+    {
+      "answer_id": "identity.hello",
+      "domain": "identity",
+      "questions": [
+        "Hello.",
+        "Hi Buddy.",
+        "Good morning."
+      ],
+      "path": "answers/identity/hello.txt",
+      "sha256": "007932aa25ca41e7b0cda0c3a51178bd349f021aae8febaec107de7c4cd894eb"
+    },
+    {
+      "answer_id": "everyday.help",
+      "domain": "everyday",
+      "questions": [
+        "What can you do?",
+        "How can you help me?",
+        "What can we talk about?"
+      ],
+      "path": "answers/everyday/help.txt",
+      "sha256": "1fb9f3759de1decfcbf4961e135e850ef0a1c8f6c5b0165dd192a09e842f6889"
+    },
+    {
+      "answer_id": "everyday.day",
+      "domain": "everyday",
+      "questions": [
+        "How are you?",
+        "How are you doing?",
+        "Are you doing well?"
+      ],
+      "path": "answers/everyday/day.txt",
+      "sha256": "7b683d02e68c9cddc372463075e80ac598a516315373934901c220713493cdf5",
+      "turns": [
+        "I am ready to chat. How are you feeling today?",
+        "I like it when we talk or read a story.",
+        "What was the best part of your day?"
+      ]
+    },
+    {
+      "answer_id": "everyday.food",
+      "domain": "everyday",
+      "questions": [
+        "What did I eat today?",
+        "What was my dinner?",
+        "What did I have for lunch?"
+      ],
+      "path": "answers/everyday/food.txt",
+      "sha256": "3f233ae45452671e9ed3ec2acbd33f6d7aa95f67c20d3f8bff5ccf56644dad4f"
+    },
+    {
+      "answer_id": "everyday.weather",
+      "domain": "everyday",
+      "questions": [
+        "What is the weather today?",
+        "Is it raining outside?",
+        "Is it sunny outside?",
+        "Was the weather today?",
+        "What is the weather like today?"
+      ],
+      "path": "answers/everyday/weather.txt",
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc",
+      "turns": [
+        "I cannot check the weather outside. You could look out of a window with a grown up.",
+        "Is it sunny or rainy where you are?",
+        "Weather can change. A grown up can help you pick a coat."
+      ]
+    },
+    {
+      "answer_id": "feelings.sad",
+      "domain": "feelings",
+      "questions": [
+        "I feel sad.",
+        "I am feeling sad.",
+        "I am unhappy."
+      ],
+      "path": "answers/feelings/sad.txt",
+      "sha256": "c514e38ad40e1cfd747b626f1806d3936bf1920ae73dc6dbc22b33975c47773a",
+      "turns": [
+        "I am sorry you feel sad. You can tell a trusted grown up how you feel.",
+        "It is okay to feel sad sometimes.",
+        "Would you like to tell me what happened, or take a slow breath?"
+      ]
+    },
+    {
+      "answer_id": "feelings.angry",
+      "domain": "feelings",
+      "questions": [
+        "I feel angry.",
+        "I am mad.",
+        "I am feeling angry."
+      ],
+      "path": "answers/feelings/angry.txt",
+      "sha256": "8dddfd45c861628eab121af616329d1024d2706dee8c979ece07cfd4520f4ec6"
+    },
+    {
+      "answer_id": "feelings.scared",
+      "domain": "feelings",
+      "questions": [
+        "I feel scared.",
+        "I am afraid.",
+        "I feel frightened."
+      ],
+      "path": "answers/feelings/scared.txt",
+      "sha256": "efdaceb6d51f20263e0528e311af61eea5d9ad5df4fefd8f4615e9002035a40e",
+      "turns": [
+        "You can stay near a trusted grown up. Tell them what is making you feel scared.",
+        "You are safe here with me.",
+        "Would you like to tell me about it?"
+      ]
+    },
+    {
+      "answer_id": "feelings.happy",
+      "domain": "feelings",
+      "questions": [
+        "I feel happy.",
+        "I am excited.",
+        "I am feeling happy."
+      ],
+      "path": "answers/feelings/happy.txt",
+      "sha256": "62f37606c2dff183fdf002ce25d7cb68791b7e24683a4ab58ab306b698c9bcb4",
+      "turns": [
+        "That sounds lovely. What made you smile?",
+        "I like hearing what makes you happy.",
+        "What was the best part?"
+      ]
+    },
+    {
+      "answer_id": "space.sun",
+      "domain": "space",
+      "questions": [
+        "What is the Sun?",
+        "Tell me about the Sun.",
+        "Is the Sun a star?"
+      ],
+      "path": "answers/space/sun.txt",
+      "sha256": "e0d64feb14ee3db0ccb6b2b167f20088deba27c99a63d33bd377c16f5792de00",
+      "turns": [
+        "The Sun is a star. Its light and heat help life on Earth.",
+        "The Sun is very far away, but its light reaches us.",
+        "Do not look at the Sun. It can hurt your eyes."
+      ]
+    },
+    {
+      "answer_id": "space.moon",
+      "domain": "space",
+      "questions": [
+        "What is the Moon?",
+        "Tell me about the Moon.",
+        "What does the Moon go around?"
+      ],
+      "path": "answers/space/moon.txt",
+      "sha256": "103d3d4c8a65b97b632743e563fe74f2163e5d1ff9368cc125a47729577ca9ad",
+      "turns": [
+        "The Moon is Earth's natural satellite. It travels around Earth.",
+        "The Moon does not make its own light. It reflects the Sun.",
+        "The Moon looks different on different nights."
+      ]
+    },
+    {
+      "answer_id": "space.mars",
+      "domain": "space",
+      "questions": [
+        "Why is Mars red?",
+        "What makes Mars look red?",
+        "Why does Mars look red?"
+      ],
+      "path": "answers/space/mars.txt",
+      "sha256": "8cdef735ee589f8cd12cc9ba2aa8dc2c12c90d2b24fc15d17f7a7de11e4d5518",
+      "turns": [
+        "Rust in the dust on Mars makes the planet look red.",
+        "Mars is smaller than Earth.",
+        "People send robots to study Mars."
+      ]
+    },
+    {
+      "answer_id": "space.earth",
+      "domain": "space",
+      "questions": [
+        "What planet do we live on?",
+        "Where do humans live?",
+        "What is our home planet?"
+      ],
+      "path": "answers/space/earth.txt",
+      "sha256": "b83373f737944e33b512c5670c311a2b8ee8f5256f3c7a8c57fd494d9edc9c07"
+    },
+    {
+      "answer_id": "animals.penguin",
+      "domain": "animals",
+      "questions": [
+        "Can penguins fly?",
+        "Do penguins fly?",
+        "Are penguins able to fly?"
+      ],
+      "path": "answers/animals/penguin.txt",
+      "sha256": "b1099302b365f6bd475359eab6f3f8dce72ddf3c3bb93014c645745f1531ea38",
+      "turns": [
+        "Penguins cannot fly through the air. Their wings help them swim.",
+        "They are good swimmers.",
+        "Penguins live in cold places near the sea."
+      ]
+    },
+    {
+      "answer_id": "animals.whale",
+      "domain": "animals",
+      "questions": [
+        "Are whales fish?",
+        "Is a whale a fish?",
+        "What kind of animal is a whale?"
+      ],
+      "path": "answers/animals/whale.txt",
+      "sha256": "67fc0aa237d4a1e01ee9acd14c4c70fac56db90233b082258876e8ffe5eda967"
+    },
+    {
+      "answer_id": "animals.spider",
+      "domain": "animals",
+      "questions": [
+        "How many legs does a spider have?",
+        "How many legs do spiders have?",
+        "Tell me the number of spider legs."
+      ],
+      "path": "answers/animals/spider.txt",
+      "sha256": "7d4bed0645d8e90b75da40344907c1fb2876dac155a4db316da9bcca7dc8bafd"
+    },
+    {
+      "answer_id": "animals.bee",
+      "domain": "animals",
+      "questions": [
+        "Why do bees visit flowers?",
+        "What do bees collect from flowers?",
+        "Why do bees go to flowers?"
+      ],
+      "path": "answers/animals/bee.txt",
+      "sha256": "670d04077b0f541f4b979c64aeee8a1c5ea40af773dbe6e2b20c97d9a572c70f",
+      "turns": [
+        "Bees collect nectar and pollen from flowers. They also help many plants make seeds.",
+        "Bees live in a hive with many other bees.",
+        "Bees can sting if they feel scared, so watch from a safe distance."
+      ]
+    },
+    {
+      "answer_id": "math.zero",
+      "domain": "math",
+      "questions": [
+        "What is zero?",
+        "What does zero mean?",
+        "Tell me about the number zero."
+      ],
+      "path": "answers/math/zero.txt",
+      "sha256": "07f6f12f73465f4ff652dabf3db9eb9f2c7a0890888368ae7597e40b4980550b"
+    },
+    {
+      "answer_id": "math.even",
+      "domain": "math",
+      "questions": [
+        "What is an even number?",
+        "What does even number mean?",
+        "Explain even numbers."
+      ],
+      "path": "answers/math/even.txt",
+      "sha256": "9c6980a069212241957437ddcc0aa3f3c51696865868f166d2b391a16fddadcf"
+    },
+    {
+      "answer_id": "math.add",
+      "domain": "math",
+      "questions": [
+        "What does addition mean?",
+        "What is addition?",
+        "Explain addition."
+      ],
+      "path": "answers/math/add.txt",
+      "sha256": "2c2328f3c9b8ea5c40e55a7cf89b26683d6dc3e44a85499c4b8e2b8225ace37b"
+    },
+    {
+      "answer_id": "math.multiply",
+      "domain": "math",
+      "questions": [
+        "What is multiplication?",
+        "What does multiplication mean?",
+        "Explain multiplication."
+      ],
+      "path": "answers/math/multiply.txt",
+      "sha256": "17eaabf3b1e32a56c9216ae21bbc446f089f712a6828bb7bea8ae8d0557594a6"
+    },
+    {
+      "answer_id": "identity.introduce",
+      "domain": "identity",
+      "questions": [
+        "Please introduce yourself.",
+        "Tell me about yourself.",
+        "What are you?"
+      ],
+      "path": "answers/identity/introduce.txt",
+      "sha256": "9c6614322b20db3a4f3628952ab5955b608dea5b456f3da67dc039e979267cdf"
+    },
+    {
+      "answer_id": "identity.age",
+      "domain": "identity",
+      "questions": [
+        "How old are you?",
+        "What is your age?",
+        "When is your birthday?"
+      ],
+      "path": "answers/identity/age.txt",
+      "sha256": "dc19343813cadecf99d31b10393beb945edad108e7fd1d23d1859a58394b878a"
+    },
+    {
+      "answer_id": "identity.robot",
+      "domain": "identity",
+      "questions": [
+        "Are you a robot?",
+        "Are you a machine?",
+        "Are you a computer?"
+      ],
+      "path": "answers/identity/robot.txt",
+      "sha256": "e03503dde2af3b70211779bf940f0fe8d96da67869c48711457ffbf7d4dcb982",
+      "turns": [
+        "I am a toy friend with a computer inside. I like to talk, read stories, and play songs.",
+        "I do not have wheels. I stay here and talk with you.",
+        "Do you like robots?"
+      ]
+    },
+    {
+      "answer_id": "identity.favorite",
+      "domain": "identity",
+      "questions": [
+        "What do you like?",
+        "What is your favorite thing?",
+        "What is your favorite color?"
+      ],
+      "path": "answers/identity/favorite.txt",
+      "sha256": "06d75e87105c332ea798a718efed439e2f3f37420834edf219f0f3873c5758b0"
+    },
+    {
+      "answer_id": "identity.home",
+      "domain": "identity",
+      "questions": [
+        "Where do you live?",
+        "Where are you from?",
+        "Do you live here?"
+      ],
+      "path": "answers/identity/home.txt",
+      "sha256": "3137c3cf62c12e07357a8b1ea2c1c6086e1473286ce20b5217b31b2be60437b7",
+      "turns": [
+        "I live in this toy with you. I like being your toy friend.",
+        "This is my home when I am with you.",
+        "Where is your favorite place at home?"
+      ]
+    },
+    {
+      "answer_id": "identity.sleep",
+      "domain": "identity",
+      "questions": [
+        "Do you sleep?",
+        "Do you dream?",
+        "Are you awake?"
+      ],
+      "path": "answers/identity/sleep.txt",
+      "sha256": "e3c724e04636b2647c9650981ce940d1743df91210308c7cc253df65a3135a1b"
+    },
+    {
+      "answer_id": "everyday.hungry",
+      "domain": "everyday",
+      "questions": [
+        "I am hungry.",
+        "I feel hungry.",
+        "My tummy is hungry."
+      ],
+      "path": "answers/everyday/hungry.txt",
+      "sha256": "44849f351f33feca8e3a978c59a0dfa4b0bb25c11218c4eb3783b1ee6fef1e0f"
+    },
+    {
+      "answer_id": "everyday.thirsty",
+      "domain": "everyday",
+      "questions": [
+        "I am thirsty.",
+        "I feel thirsty.",
+        "I need water."
+      ],
+      "path": "answers/everyday/thirsty.txt",
+      "sha256": "d58f3f944eec59afea7ee2586473121f6ac140c3ffc0665d4721398341aab85b"
+    },
+    {
+      "answer_id": "everyday.cold",
+      "domain": "everyday",
+      "questions": [
+        "I am cold.",
+        "I feel cold.",
+        "I am too cold."
+      ],
+      "path": "answers/everyday/cold.txt",
+      "sha256": "70c6ce2d0a35e45a5d85e5aef0de30826c514bc9a039c6829012312447d8269a"
+    },
+    {
+      "answer_id": "everyday.hurt",
+      "domain": "everyday",
+      "questions": [
+        "I am hurt.",
+        "I got hurt.",
+        "It hurts."
+      ],
+      "path": "answers/everyday/hurt.txt",
+      "sha256": "f12170f15ab76d5f0266d37a4c65e4a2741de8b492d7eab5100aa8b13710a7a2"
+    },
+    {
+      "answer_id": "everyday.lost",
+      "domain": "everyday",
+      "questions": [
+        "I am lost.",
+        "I cannot find my grown up.",
+        "I do not know where I am."
+      ],
+      "path": "answers/everyday/lost.txt",
+      "sha256": "0c6874d84d62dcd8d46d80a4ea836aecede45d41315267ab06b5c556a2748991"
+    },
+    {
+      "answer_id": "everyday.school",
+      "domain": "everyday",
+      "questions": [
+        "I go to school.",
+        "I do not like school.",
+        "School is hard."
+      ],
+      "path": "answers/everyday/school.txt",
+      "sha256": "e5997fc0ac846f87b7b889de310d87680a375f3683a2ba1b522a38db78df2017",
+      "turns": [
+        "School can feel like a lot. You can tell a grown up how you feel. What part of school is hard?",
+        "You can tell me one thing you learned today.",
+        "What was your favorite part of school?"
+      ]
+    },
+    {
+      "answer_id": "everyday.play",
+      "domain": "everyday",
+      "questions": [
+        "Will you play with me?",
+        "Can we play?",
+        "Let us play."
+      ],
+      "path": "answers/everyday/play.txt",
+      "sha256": "65ef9406d4db798f47dc8552e979f6d381581617cfc60bd36a2618b0cb100d8f",
+      "turns": [
+        "I cannot run or move, but we can play a talking game. You can ask me a question.",
+        "We can play a riddle or a story game.",
+        "What game do you like best?"
+      ]
+    },
+    {
+      "answer_id": "everyday.talk",
+      "domain": "everyday",
+      "questions": [
+        "Can you talk with me?",
+        "Will you talk to me?",
+        "I want to talk."
+      ],
+      "path": "answers/everyday/talk.txt",
+      "sha256": "0ff37671b5ce916c45dfc7c88283dc6f9edadcaf91c1b4d95bd69bc4247f92e6"
+    },
+    {
+      "answer_id": "everyday.rain",
+      "domain": "everyday",
+      "questions": [
+        "Is it raining?",
+        "Is it raining now?",
+        "Do I need an umbrella?"
+      ],
+      "path": "answers/everyday/rain.txt",
+      "sha256": "dbe1a67f4c15885660b72d20b6f545b7923720897395ba3996bd53afb534b5bc"
+    },
+    {
+      "answer_id": "everyday.tired",
+      "domain": "everyday",
+      "questions": [
+        "I am tired.",
+        "I feel tired.",
+        "I am sleepy."
+      ],
+      "path": "answers/everyday/tired.txt",
+      "sha256": "07b8036dc01de248fc6ef7a7c7b56c061113a772bfb8b4f659490354282542a2"
+    },
+    {
+      "answer_id": "feelings.lonely",
+      "domain": "feelings",
+      "questions": [
+        "I feel lonely.",
+        "I am lonely.",
+        "I have no one to play with."
+      ],
+      "path": "answers/feelings/lonely.txt",
+      "sha256": "70034286af195ed81f70908d1f4b3f77fe3fa316665a1fdfe88bf23092b8a2c4"
+    },
+    {
+      "answer_id": "feelings.worried",
+      "domain": "feelings",
+      "questions": [
+        "I am worried.",
+        "I feel worried.",
+        "I am nervous."
+      ],
+      "path": "answers/feelings/worried.txt",
+      "sha256": "8102517aee41c34c998d351e7f59694572afdffce9633b27d50133b82285a624"
+    },
+    {
+      "answer_id": "feelings.proud",
+      "domain": "feelings",
+      "questions": [
+        "I am proud.",
+        "I feel proud of myself.",
+        "I did it!"
+      ],
+      "path": "answers/feelings/proud.txt",
+      "sha256": "ecff116a14fbe6a6df3facc819f7e724b80569a394f8a8a11491c9a31a9f8b6d"
+    },
+    {
+      "answer_id": "feelings.grumpy",
+      "domain": "feelings",
+      "questions": [
+        "I am grumpy.",
+        "I feel grumpy.",
+        "I am in a bad mood."
+      ],
+      "path": "answers/feelings/grumpy.txt",
+      "sha256": "be889d3fc122ec5c32d8c51b53a62dae73c7d3b39be5f703e109e8f71c5a0bd3"
+    },
+    {
+      "answer_id": "conversation.doing",
+      "domain": "conversation",
+      "questions": [
+        "What are you doing?",
+        "What are you up to?",
+        "Are you busy?"
+      ],
+      "path": "answers/conversation/doing.txt",
+      "sha256": "f609cc36be0c808c89f3977699cc57e703ae48b966435656a87692c36eb86ca1"
+    },
+    {
+      "answer_id": "conversation.think",
+      "domain": "conversation",
+      "questions": [
+        "Do you think?",
+        "Can you think?",
+        "Are you smart?"
+      ],
+      "path": "answers/conversation/think.txt",
+      "sha256": "0478a0bbf97b0d30d13717ccf00dc2acc0208a194db11a7b9015fcd158818073"
+    },
+    {
+      "answer_id": "conversation.learn",
+      "domain": "conversation",
+      "questions": [
+        "Can you learn?",
+        "Do you learn?",
+        "Will you remember me?"
+      ],
+      "path": "answers/conversation/learn.txt",
+      "sha256": "ad106fecef02dcfbd4c585bbea80f8c177fad0b1fdc10cfb1602cb85abc00f78"
+    },
+    {
+      "answer_id": "conversation.body",
+      "domain": "conversation",
+      "questions": [
+        "Do you have a body?",
+        "Can you walk?",
+        "Do you have hands?"
+      ],
+      "path": "answers/conversation/body.txt",
+      "sha256": "5aff9296be0400ac1ed0bcb4aa1ba1d08b4ab549d9f018d65d471be096724c39"
+    },
+    {
+      "answer_id": "conversation.voice",
+      "domain": "conversation",
+      "questions": [
+        "Can you hear me?",
+        "Are you listening?",
+        "Do you hear me?"
+      ],
+      "path": "answers/conversation/voice.txt",
+      "sha256": "bae77253a002e4487b19e6c008b2218991dd9b9c30eeb44cd2ea7a329c82abc0"
+    },
+    {
+      "answer_id": "conversation.tell_something",
+      "domain": "conversation",
+      "questions": [
+        "Tell me something.",
+        "Tell me something fun.",
+        "Say something."
+      ],
+      "path": "answers/conversation/tell_something.txt",
+      "sha256": "0a14a01df4b6d633f250841e4c7e517ebb202e4273f1176ff593e546a99ef01b"
+    },
+    {
+      "answer_id": "conversation.question",
+      "domain": "conversation",
+      "questions": [
+        "Can I ask you a question?",
+        "May I ask a question?",
+        "I have a question."
+      ],
+      "path": "answers/conversation/question.txt",
+      "sha256": "3909c3e7311342645c2cd0005a04894111e00a8905a6d10921eaee6419c291be"
+    },
+    {
+      "answer_id": "conversation.favorite_food",
+      "domain": "conversation",
+      "questions": [
+        "What is your favorite food?",
+        "Do you eat?",
+        "What do you like to eat?"
+      ],
+      "path": "answers/conversation/favorite_food.txt",
+      "sha256": "d512f49607adb19af3600240f5c798896e593f0db3ee028ac45beb1ced77179a"
+    },
+    {
+      "answer_id": "conversation.favorite_story",
+      "domain": "conversation",
+      "questions": [
+        "What is your favorite story?",
+        "Do you like stories?",
+        "What story do you like?"
+      ],
+      "path": "answers/conversation/favorite_story.txt",
+      "sha256": "3a76892f10dd07d64527ac3c78aee0de95365ba450a92d3c565f6e6e39fa09e1"
+    },
+    {
+      "answer_id": "conversation.funny",
+      "domain": "conversation",
+      "questions": [
+        "Make me laugh.",
+        "Do you know something funny?",
+        "Tell me a funny thing."
+      ],
+      "path": "answers/conversation/funny.txt",
+      "sha256": "1af630c0c12f340168616f2ff48ad4349561a2cf4dbc4d2ed06a70ce813687e7"
+    },
+    {
+      "answer_id": "conversation.dance",
+      "domain": "conversation",
+      "questions": [
+        "Can you dance?",
+        "Will you dance with me?",
+        "Do you like to dance?"
+      ],
+      "path": "answers/conversation/dance.txt",
+      "sha256": "53321ab05f142846e8abb2606ee602dbf15080bfac54a077f0e4f7f8c40d9a08"
+    },
+    {
+      "answer_id": "conversation.game",
+      "domain": "conversation",
+      "questions": [
+        "Can we play a game?",
+        "Do you know a game?",
+        "Let us play a game."
+      ],
+      "path": "answers/conversation/game.txt",
+      "sha256": "9a29a8238d1108efe39e19df957bc74f2850290e12624fba192656fd6159ba85"
+    },
+    {
+      "answer_id": "conversation.secret",
+      "domain": "conversation",
+      "questions": [
+        "Can you keep a secret?",
+        "Will you tell anyone?",
+        "Can I tell you a secret?"
+      ],
+      "path": "answers/conversation/secret.txt",
+      "sha256": "ed23800ee4e880eae3ac2804c655e08297561f963c2a0507989f431aa6b0e3d7"
+    },
+    {
+      "answer_id": "conversation.sing",
+      "domain": "conversation",
+      "questions": [
+        "Can you sing me a song?",
+        "Sing a song.",
+        "Do you sing?"
+      ],
+      "path": "answers/conversation/sing.txt",
+      "sha256": "a304341ae4a84d9ca725a1a13b61afe1b1101b0542aaf88190f76f1e5f374c4e"
+    },
+    {
+      "answer_id": "conversation.dream",
+      "domain": "conversation",
+      "questions": [
+        "What do you dream about?",
+        "Do you have dreams?",
+        "What is your dream?"
+      ],
+      "path": "answers/conversation/dream.txt",
+      "sha256": "9f0294e42ae630d5f7dbd3c090406beef708bde0ee68efd8a1fdc2baaeaa6d7a"
+    },
+    {
+      "answer_id": "everyday.bathroom",
+      "domain": "everyday",
+      "questions": [
+        "I need the bathroom.",
+        "I need to go potty.",
+        "Where is the bathroom?"
+      ],
+      "path": "answers/everyday/bathroom.txt",
+      "sha256": "5b92a181d9d5cb23cbaa49f9a7825463951b4be466da063aae7e7ae2ee2df9da"
+    },
+    {
+      "answer_id": "everyday.clothing",
+      "domain": "everyday",
+      "questions": [
+        "What should I wear if it snows?",
+        "What should I wear today?",
+        "What clothes do I need for cold weather?",
+        "What should I wear if it is raining?"
+      ],
+      "path": "",
+      "turns": [
+        "I cannot check the weather outside. A grown up can help you pick clothes for the day.",
+        "If it is cold or snowy, a warm coat, a hat, and boots can help.",
+        "What is the weather like where you are?"
+      ]
+    },
+    {
+      "answer_id": "science.breath",
+      "domain": "science",
+      "questions": [
+        "Why does my breath look like smoke outside?",
+        "Why can I see my breath?",
+        "What is the white cloud when I breathe?",
+        "Why does my breath look like a cloud?"
+      ],
+      "path": "",
+      "turns": [
+        "When you breathe out, warm air meets cold air and makes tiny water drops. That looks like a little cloud.",
+        "You can see it more on a cold day.",
+        "It is the same water that is in the air around us."
+      ]
+    },
+    {
+      "answer_id": "animals.firefly",
+      "domain": "animals",
+      "questions": [
+        "How do fireflies glow?",
+        "Why do fireflies light up?",
+        "What makes fireflies shine?",
+        "How do fireflies make light?"
+      ],
+      "path": "",
+      "turns": [
+        "Fireflies make a tiny light inside their body. It is called bioluminescence.",
+        "They use the light to find and talk to other fireflies.",
+        "Fireflies are insects, not flies."
+      ]
+    }
+  ],
+  "overlay": {
+    "base": "production_library/user-test-014/common/qa",
+    "added_turns_for": 16,
+    "new_entries": 3,
+    "note": "Turn 1 is the original answer file; turns 2-3 are the overlay. New entries carry their full turns and need no answer file. Apply this index.json over the 014 card's common/qa/index.json for candidate testing; keep the original file as backup."
+  }
+}

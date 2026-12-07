@@ -1,0 +1,1 @@
+Multiplication can count equal groups. Three groups of two make six.
