@@ -8,6 +8,14 @@
 - [存储、运行内存与固件](docs/storage.md)
 - [识别模型对照与验收](docs/speech.md)
 - [对话内容与兜底行为](docs/dialogue.md)
-- [电脑端参考源码](computer/) 和 [板端候选源码](firmware/)
+- [电脑端 Python 测试界面](docs/computer-testing.md) 和 [板端候选源码](firmware/)
+- [技术来源、固定版本及依赖](docs/technology-sources.md)
 
 这里提供可供评审的工程源码和对话内容。构建需补齐 ESP-IDF、原版上游依赖及项目授权的模型和媒体资源。代码用于技术研究和评审，第三方依赖仍按各自许可处理。
+
+## 实现与训练
+
+- [ASR 架构、关键词、打分、判中和兜底](docs/architecture.md)
+- [GPU 训练、数据与模型](docs/gpu-training.md)
+- [实卡读卡器校验回执](docs/card-verification.json)
+- [最新硬件工程](hardware/zuixinAI机芯_2026-12-07.epro2)

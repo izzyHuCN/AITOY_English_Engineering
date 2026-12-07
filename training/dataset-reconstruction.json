@@ -1,0 +1,17 @@
+{
+  "ocsc": {
+    "used_train_utterances": 26099,
+    "train_speakers": 63,
+    "iso_rate_hz": 16000,
+    "dev_utterances": 3150,
+    "sealed_test_utterances": 2713,
+    "source": "https://talkbank.org/childes/access/Eng-NA/OCSC.html",
+    "redistribution_rules": "https://talkbank.org/0share/rules.html"
+  },
+  "libri": {
+    "source": "https://www.openslr.org/12/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "train_subset": "train-clean-5",
+    "adult_dev_subset": "dev-clean-2"
+  }
+}

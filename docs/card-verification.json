@@ -1,0 +1,13 @@
+{
+  "card_content_files": 4751,
+  "content_logical_bytes": 2188485579,
+  "usable_volume_bytes": 4018143232,
+  "actual_used_bytes": 2289303552,
+  "actual_free_bytes": 1728839680,
+  "cluster_bytes": 32768,
+  "missing": [],
+  "extra_content_paths": [],
+  "extra_root_entries": [],
+  "hash_or_size_differences": [],
+  "identical_to_release_card_payload": true
+}

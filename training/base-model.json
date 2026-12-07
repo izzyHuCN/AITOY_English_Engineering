@@ -1,0 +1,7 @@
+{
+  "repo": "nvidia/stt_en_citrinet_256_ls",
+  "revision": "c7cdacff0262bbb2a17771d20ec9f9f3b5cff6ed",
+  "file": "stt_en_citrinet_256_ls.nemo",
+  "bytes": 36693216,
+  "sha256": "a00c8fb75a2bcc37271275293bce950863e4e069d43f6cf193d42fcf605aa21c"
+}

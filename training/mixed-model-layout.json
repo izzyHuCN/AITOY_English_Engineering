@@ -1,0 +1,14 @@
+{
+  "bytes": 9776448,
+  "sha256": "99557ef7b790b824552e9bbbf5b2feb054ff20c7e90c5a521229b28d295191a1",
+  "version": 2,
+  "out_valid": 257,
+  "input_exponent": -4,
+  "feature_multiplier": 16,
+  "conv1x1_wfmt_counts": {
+    "0": 165
+  },
+  "fits_current_6MiB_partition": false,
+  "quantization": "int8",
+  "cb4_packed": false
+}
