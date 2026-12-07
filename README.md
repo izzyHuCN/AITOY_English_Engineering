@@ -19,3 +19,4 @@
 - [GPU 训练、数据与模型](docs/gpu-training.md)
 - [实卡读卡器校验回执](docs/card-verification.json)
 - [最新硬件工程](hardware/zuixinAI机芯_2026-12-07.epro2)
+- [第三方许可文件](third-party/NOTICE.md)
