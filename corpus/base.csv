@@ -1,0 +1,1001 @@
+﻿id,topic,intent,parent,question,answer
+V0001,holiday,CH-01,,When is Christmas?,Christmas Day is December 25.
+V0002,holiday,CH-01,,What day is Christmas?,Christmas Day is December 25.
+V0003,holiday,CH-01,,What's the date of Christmas?,Christmas Day is December 25.
+V0004,holiday,CH-01,,I'd like to know when Christmas is.,Christmas Day is December 25.
+V0005,holiday,CH-01,,When do we have Christmas this year?,Christmas Day is December 25.
+V0006,holiday,CH-01,,Which day do we celebrate Christmas?,Christmas Day is December 25.
+V0007,holiday,CH-01,,When does Christmas Day arrive?,Christmas Day is December 25.
+V0008,holiday,CH-01,,What day does Christmas fall on this year?,Christmas Day is December 25.
+V0009,holiday,CH-01,,Tell me the day of Christmas.,Christmas Day is December 25.
+V0010,holiday,CH-01,,In what month is Christmas?,Christmas Day is December 25.
+V0011,holiday,CH-01,,What date is Christmas this year?,Christmas Day is December 25.
+V0012,holiday,CH-01,,What date does Christmas fall on?,Christmas Day is December 25.
+V0013,holiday,CH-01,,When do we have Christmas?,Christmas Day is December 25.
+V0014,holiday,CH-01,,When does Christmas Day come?,Christmas Day is December 25.
+V0015,holiday,CH-01,,What date is Christmas on?,Christmas Day is December 25.
+V0016,holiday,CH-01,,When is Christmas this year?,Christmas Day is December 25.
+V0017,holiday,CH-01,,What day do we celebrate Christmas?,Christmas Day is December 25.
+V0018,holiday,CH-01,,What date is Christmas?,Christmas Day is December 25.
+V0019,holiday,CH-01,,What day is Christmas on?,Christmas Day is December 25.
+V0020,holiday,CH-01,,Tell me the date of Christmas.,Christmas Day is December 25.
+V0021,holiday,CH-01,,What day is Christmas this year?,Christmas Day is December 25.
+V0022,holiday,CH-01,,What day does Christmas fall on?,Christmas Day is December 25.
+V0023,holiday,CH-01,,What date does Christmas fall on this year?,Christmas Day is December 25.
+V0024,holiday,CH-02,,How do people celebrate Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0025,holiday,CH-02,,What do people do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0026,holiday,CH-02,,What can we do for Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0027,holiday,CH-02,,How do families spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0028,holiday,CH-02,,What are some Christmas traditions?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0029,holiday,CH-02,,What happens on Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0030,holiday,CH-02,,What are fun things to do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0031,holiday,CH-02,,How can we celebrate Christmas as a family?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0032,holiday,CH-02,,How might we spend Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0033,holiday,CH-02,,What do families do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0034,holiday,CH-02,,What do children usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0035,holiday,CH-02,,How can we celebrate Christmas together?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0036,holiday,CH-02,,How do people spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0037,holiday,CH-02,,What do people do to celebrate Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0038,holiday,CH-02,,What do families usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0039,holiday,CH-02,,What do children do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0040,holiday,CH-02,,How do kids spend Christmas Day?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0041,holiday,CH-02,,What do people usually do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0042,holiday,CH-02,,How can we celebrate Christmas at home?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0043,holiday,CH-02,,What do people do together at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0044,holiday,CH-02,,What are simple things to do at Christmas?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0045,holiday,CH-02,,What are common Christmas traditions?,"People may share a meal, sing, or spend time together. Every family has its own traditions."
+V0046,holiday,CH-03,,Who is Santa?,He is a character in Christmas stories who brings gifts.
+V0047,holiday,CH-03,,Who is Santa Claus?,He is a character in Christmas stories who brings gifts.
+V0048,holiday,CH-03,,Who is Father Christmas?,He is a character in Christmas stories who brings gifts.
+V0049,holiday,CH-03,,Tell me about Santa.,He is a character in Christmas stories who brings gifts.
+V0050,holiday,CH-03,,What does Santa do in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0051,holiday,CH-03,,What's the story about Santa Claus?,He is a character in Christmas stories who brings gifts.
+V0052,holiday,CH-03,,Is Father Christmas a character in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0053,holiday,CH-03,,Who brings gifts in stories about Christmas?,He is a character in Christmas stories who brings gifts.
+V0054,holiday,CH-03,,What is that Santa character?,He is a character in Christmas stories who brings gifts.
+V0055,holiday,CH-03,,Who is the person with the gifts in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0056,holiday,CH-03,,Tell me about Father Christmas.,He is a character in Christmas stories who brings gifts.
+V0057,holiday,CH-03,,Who is Santa in the stories?,He is a character in Christmas stories who brings gifts.
+V0058,holiday,CH-03,,Who brings gifts in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0059,holiday,CH-03,,Who is Father Christmas in the stories?,He is a character in Christmas stories who brings gifts.
+V0060,holiday,CH-03,,Is Santa a character in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0061,holiday,CH-03,,What does Father Christmas do in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0062,holiday,CH-03,,Tell me about Santa Claus.,He is a character in Christmas stories who brings gifts.
+V0063,holiday,CH-03,,Who is Santa Claus in the stories?,He is a character in Christmas stories who brings gifts.
+V0064,holiday,CH-03,,What's the story about Santa?,He is a character in Christmas stories who brings gifts.
+V0065,holiday,CH-03,,What does Santa Claus do in Christmas stories?,He is a character in Christmas stories who brings gifts.
+V0066,holiday,CH-03,,Who is that Santa character?,He is a character in Christmas stories who brings gifts.
+V0067,holiday,CH-04,,Why do people have Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0068,holiday,CH-04,,Why do we put up a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0069,holiday,CH-04,,What's a Christmas tree for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0070,holiday,CH-04,,Why is there a tree at Christmas?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0071,holiday,CH-04,,Tell me about Christmas trees.,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0072,holiday,CH-04,,Why do families decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0073,holiday,CH-04,,What's the point of a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0074,holiday,CH-04,,How do people decorate their Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0075,holiday,CH-04,,Why do some people put lights on a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0076,holiday,CH-04,,What goes on a Christmas tree?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0077,holiday,CH-04,,What do people use a Christmas tree for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0078,holiday,CH-04,,Why do we keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0079,holiday,CH-04,,What are Christmas trees used for?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0080,holiday,CH-04,,Why do families put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0081,holiday,CH-04,,Why do people put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0082,holiday,CH-04,,How do people dress up their Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0083,holiday,CH-04,,Why do people decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0084,holiday,CH-04,,Why do families keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0085,holiday,CH-04,,Why do people keep Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0086,holiday,CH-04,,Why do we decorate Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0087,holiday,CH-04,,Why do we put up Christmas trees?,A Christmas tree is a holiday decoration. Some families add lights and ornaments.
+V0088,holiday,CH-05,,What can I give for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0089,holiday,CH-05,,What is a good Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0090,holiday,CH-05,,Can I make a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0091,holiday,CH-05,,Do you have Christmas gift ideas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0092,holiday,CH-05,,Can I make someone something for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0093,holiday,CH-05,,How do I pick a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0094,holiday,CH-05,,What's a simple present for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0095,holiday,CH-05,,I need a Christmas gift idea.,A card or something you make can be a lovely gift. Think of what the person likes.
+V0096,holiday,CH-05,,What could I make someone for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0097,holiday,CH-05,,What can I make as a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0098,holiday,CH-05,,What can I give as a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0099,holiday,CH-05,,What's a nice gift for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0100,holiday,CH-05,,What should I make for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0101,holiday,CH-05,,I need a Christmas present idea.,A card or something you make can be a lovely gift. Think of what the person likes.
+V0102,holiday,CH-05,,How do I pick a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0103,holiday,CH-05,,What should I give for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0104,holiday,CH-05,,What's a simple gift for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0105,holiday,CH-05,,What can I give as a Christmas gift?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0106,holiday,CH-05,,What's a nice present for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0107,holiday,CH-05,,What can I make as a Christmas present?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0108,holiday,CH-05,,What could I give someone for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0109,holiday,CH-05,,Can I give someone something for Christmas?,A card or something you make can be a lovely gift. Think of what the person likes.
+V0110,holiday,CH-06,,What can I say at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0111,holiday,CH-06,,How do I wish someone a Merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0112,holiday,CH-06,,What's a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”
+V0113,holiday,CH-06,,How do people send Christmas wishes?,You can say “Merry Christmas” or “Happy Holidays.”
+V0114,holiday,CH-06,,What do people say to each other at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0115,holiday,CH-06,,Can I say happy holidays at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0116,holiday,CH-06,,How should I greet someone at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0117,holiday,CH-06,,Is merry Christmas a greeting?,You can say “Merry Christmas” or “Happy Holidays.”
+V0118,holiday,CH-06,,How can I write a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”
+V0119,holiday,CH-06,,How do I wish my friend a happy Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0120,holiday,CH-06,,What greeting can I use at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0121,holiday,CH-06,,What can I write to wish someone a merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0122,holiday,CH-06,,What words can I use at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0123,holiday,CH-06,,How can I say a Christmas greeting?,You can say “Merry Christmas” or “Happy Holidays.”
+V0124,holiday,CH-06,,How do I wish someone a happy Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0125,holiday,CH-06,,How should I welcome someone at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0126,holiday,CH-06,,What can I say to wish someone a merry Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0127,holiday,CH-06,,What can people say to each other at Christmas?,You can say “Merry Christmas” or “Happy Holidays.”
+V0128,holiday,CH-07,,What is a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0129,holiday,CH-07,,What are Christmas carols?,A Christmas carol is a song people sing at Christmas.
+V0130,holiday,CH-07,,What is a Christmas song called?,A Christmas carol is a song people sing at Christmas.
+V0131,holiday,CH-07,,What's the name for a song people sing at Christmas?,A Christmas carol is a song people sing at Christmas.
+V0132,holiday,CH-07,,What do people call songs they sing at Christmas?,A Christmas carol is a song people sing at Christmas.
+V0133,holiday,CH-07,,Are Christmas carols holiday songs?,A Christmas carol is a song people sing at Christmas.
+V0134,holiday,CH-07,,Can you explain Christmas carols?,A Christmas carol is a song people sing at Christmas.
+V0135,holiday,CH-07,,Are Christmas songs called carols?,A Christmas carol is a song people sing at Christmas.
+V0136,holiday,CH-07,,What's the meaning of a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0137,holiday,CH-07,,What are carols people sing at Christmas?,A Christmas carol is a song people sing at Christmas.
+V0138,holiday,CH-07,,What turns a song into a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0139,holiday,CH-07,,What do you mean by a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0140,holiday,CH-07,,Explain what a Christmas carol is.,A Christmas carol is a song people sing at Christmas.
+V0141,holiday,CH-07,,What does Christmas carol mean?,A Christmas carol is a song people sing at Christmas.
+V0142,holiday,CH-07,,What type of song is a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0143,holiday,CH-07,,Tell me what a Christmas carol is.,A Christmas carol is a song people sing at Christmas.
+V0144,holiday,CH-07,,Are Christmas carols songs?,A Christmas carol is a song people sing at Christmas.
+V0145,holiday,CH-07,,What kind of song is a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0146,holiday,CH-07,,What makes a song into a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0147,holiday,CH-07,,What do people call music they sing at Christmas?,A Christmas carol is a song people sing at Christmas.
+V0148,holiday,CH-07,,What's a Christmas carol?,A Christmas carol is a song people sing at Christmas.
+V0149,holiday,HW-01,,When is Halloween?,Halloween is October 31.
+V0150,holiday,HW-01,,What day is Halloween?,Halloween is October 31.
+V0151,holiday,HW-01,,What's the date of Halloween?,Halloween is October 31.
+V0152,holiday,HW-01,,Is Halloween always on the same date?,Halloween is October 31.
+V0153,holiday,HW-01,,When do we have Halloween this year?,Halloween is October 31.
+V0154,holiday,HW-01,,Which day do we celebrate Halloween?,Halloween is October 31.
+V0155,holiday,HW-01,,What day does Halloween fall on this year?,Halloween is October 31.
+V0156,holiday,HW-01,,When does Halloween arrive?,Halloween is October 31.
+V0157,holiday,HW-01,,Tell me the day of Halloween.,Halloween is October 31.
+V0158,holiday,HW-01,,In what month is Halloween?,Halloween is October 31.
+V0159,holiday,HW-01,,What date is Halloween this year?,Halloween is October 31.
+V0160,holiday,HW-01,,What date does Halloween fall on?,Halloween is October 31.
+V0161,holiday,HW-01,,When do we have Halloween?,Halloween is October 31.
+V0162,holiday,HW-01,,When does Halloween come?,Halloween is October 31.
+V0163,holiday,HW-01,,What date is Halloween on?,Halloween is October 31.
+V0164,holiday,HW-01,,When is Halloween this year?,Halloween is October 31.
+V0165,holiday,HW-01,,What date is Halloween?,Halloween is October 31.
+V0166,holiday,HW-01,,What day is Halloween on?,Halloween is October 31.
+V0167,holiday,HW-01,,Tell me the date of Halloween.,Halloween is October 31.
+V0168,holiday,HW-01,,What day is Halloween this year?,Halloween is October 31.
+V0169,holiday,HW-01,,What day does Halloween fall on?,Halloween is October 31.
+V0170,holiday,HW-01,,What date does Halloween fall on this year?,Halloween is October 31.
+V0171,holiday,HW-02,,What do people do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0172,holiday,HW-02,,How do we celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0173,holiday,HW-02,,What can I do for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0174,holiday,HW-02,,What are some Halloween traditions?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0175,holiday,HW-02,,What is a fun way to spend Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0176,holiday,HW-02,,What activities are fun for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0177,holiday,HW-02,,How can we spend Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0178,holiday,HW-02,,What happens on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0179,holiday,HW-02,,What do families usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0180,holiday,HW-02,,What can we do as a family on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0181,holiday,HW-02,,What can we do together on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0182,holiday,HW-02,,What things are fun for Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0183,holiday,HW-02,,What can we do at home on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0184,holiday,HW-02,,How do families celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0185,holiday,HW-02,,What do people usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0186,holiday,HW-02,,What do kids usually do on Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0187,holiday,HW-02,,How do kids celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0188,holiday,HW-02,,How do people celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0189,holiday,HW-02,,What are common Halloween traditions?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0190,holiday,HW-02,,How can we celebrate Halloween?,"Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."
+V0191,holiday,HW-03,,What can I wear for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0192,holiday,HW-03,,What should I be for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0193,holiday,HW-03,,Can I make a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0194,holiday,HW-03,,Do I need special clothes to dress up for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0195,holiday,HW-03,,Can I dress up for Halloween in regular clothes?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0196,holiday,HW-03,,What kind of Halloween costume can I wear?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0197,holiday,HW-03,,What do I dress up as on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0198,holiday,HW-03,,I need a comfortable Halloween costume.,Pick a costume you like and can move in. Everyday clothes can work too.
+V0199,holiday,HW-03,,How do I choose a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0200,holiday,HW-03,,What clothes should I wear on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0201,holiday,HW-03,,What can I use to make a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0202,holiday,HW-03,,I need a simple Halloween costume.,Pick a costume you like and can move in. Everyday clothes can work too.
+V0203,holiday,HW-03,,Can I dress up for Halloween in clothes I have?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0204,holiday,HW-03,,How do I pick a Halloween costume?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0205,holiday,HW-03,,What outfit should I wear on Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0206,holiday,HW-03,,What could I dress up as for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0207,holiday,HW-03,,What could I wear for Halloween?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0208,holiday,HW-03,,What kind of Halloween costume can I make?,Pick a costume you like and can move in. Everyday clothes can work too.
+V0209,holiday,HW-04,,What is trick-or-treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0210,holiday,HW-04,,What does trick or treat mean?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0211,holiday,HW-04,,How do I ask for Halloween candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0212,holiday,HW-04,,What's the Halloween game where kids ask for candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0213,holiday,HW-04,,How do people get treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0214,holiday,HW-04,,What do kids say when they ask for candy?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0215,holiday,HW-04,,What should I say to ask for candy on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0216,holiday,HW-04,,What are kids doing when they say trick or treat?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0217,holiday,HW-04,,What do we say when we go trick or treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0218,holiday,HW-04,,Why do people say trick or treat?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0219,holiday,HW-04,,How does trick or treating happen?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0220,holiday,HW-04,,How does trick or treating work?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0221,holiday,HW-04,,How do people ask for treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0222,holiday,HW-04,,What do kids say when they ask for treats?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0223,holiday,HW-04,,What should I say to ask for treats on Halloween?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0224,holiday,HW-04,,What does trick or treating mean?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0225,holiday,HW-04,,What do we do when we go trick or treating?,People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”
+V0226,holiday,HW-05,,What is a jack-o'-lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0227,holiday,HW-05,,What is a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0228,holiday,HW-05,,Why do people light Halloween pumpkins?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0229,holiday,HW-05,,What's the name for a carved pumpkin with a light?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0230,holiday,HW-05,,Is a pumpkin lantern the same as a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0231,holiday,HW-05,,What is the carved Halloween pumpkin called?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0232,holiday,HW-05,,Tell me about Halloween pumpkin lanterns.,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0233,holiday,HW-05,,What do you call a pumpkin with a light inside?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0234,holiday,HW-05,,What is that glowing pumpkin at Halloween?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0235,holiday,HW-05,,Is a jack o lantern a lit pumpkin?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0236,holiday,HW-05,,What does the inside of a jack o lantern have?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0237,holiday,HW-05,,Tell me about jack o lanterns.,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0238,holiday,HW-05,,What do people put inside a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0239,holiday,HW-05,,What makes a pumpkin a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0240,holiday,HW-05,,What is the glowing Halloween pumpkin called?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0241,holiday,HW-05,,What's inside a pumpkin lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0242,holiday,HW-05,,Is a jack o lantern a pumpkin?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0243,holiday,HW-05,,What's a jack o lantern?,A jack-o'-lantern is a carved pumpkin with a light inside.
+V0244,holiday,HW-06,,What if Halloween is too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0245,holiday,HW-06,,Halloween scares me.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0246,holiday,HW-06,,I don't like scary costumes.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0247,holiday,HW-06,,I'm worried about Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0248,holiday,HW-06,,Can I skip the scary parts of Halloween?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0249,holiday,HW-06,,Do I have to do scary Halloween things?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0250,holiday,HW-06,,I don't want to do scary things on Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0251,holiday,HW-06,,Halloween is too spooky for me.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0252,holiday,HW-06,,What can I do if Halloween scares me?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0253,holiday,HW-06,,What if the Halloween decorations are too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0254,holiday,HW-06,,Halloween makes me nervous.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0255,holiday,HW-06,,I'm scared of Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0256,holiday,HW-06,,Halloween feels too scary.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0257,holiday,HW-06,,I'm nervous about Halloween.,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0258,holiday,HW-06,,What if the Halloween party is too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0259,holiday,HW-06,,What if the Halloween costumes are too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0260,holiday,HW-06,,What if the Halloween party is too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0261,holiday,HW-06,,What if the Halloween costumes are too spooky?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0262,holiday,HW-06,,What if the Halloween decorations are too scary?,You can skip the scary parts and pick something fun. Staying close to someone you trust can help.
+V0263,life,EM-01,,I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0264,life,EM-01,,I'm sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0265,life,EM-01,,I feel down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0266,life,EM-01,,I'm feeling sad today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0267,life,EM-01,,I could use some company. I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0268,life,EM-01,,I feel like crying.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0269,life,EM-01,,I am a bit sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0270,life,EM-01,,My feelings are hurt.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0271,life,EM-01,,I don't feel very happy today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0272,life,EM-01,,Can we talk? I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0273,life,EM-01,,I feel sad right now.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0274,life,EM-01,,I am sad today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0275,life,EM-01,,I am really sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0276,life,EM-01,,I feel like having a cry.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0277,life,EM-01,,I'm having a sad day.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0278,life,EM-01,,I'm a little sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0279,life,EM-01,,Today I feel sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0280,life,EM-01,,I feel down today.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0281,life,EM-01,,I feel a bit sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0282,life,EM-01,,I feel really sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0283,life,EM-01,,I'm feeling down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0284,life,EM-01,,I'm so sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0285,life,EM-01,,I'm feeling sad.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0286,life,EM-01,,Today I feel down.,"I'm here with you. Want to tell me what happened, or sit quietly for a bit?"
+V0287,life,EM-02,,I'm angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0288,life,EM-02,,I feel angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0289,life,EM-02,,I'm mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0290,life,EM-02,,I feel really upset.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0291,life,EM-02,,That made me so mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0292,life,EM-02,,I'm having a hard time because I'm mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0293,life,EM-02,,Something upset me.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0294,life,EM-02,,I got upset and I'm still angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0295,life,EM-02,,I'm mad right now.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0296,life,EM-02,,I am really mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0297,life,EM-02,,I am angry today.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0298,life,EM-02,,I feel cross.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0299,life,EM-02,,Something made me angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0300,life,EM-02,,I'm getting angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0301,life,EM-02,,I'm a bit mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0302,life,EM-02,,I feel angry right now.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0303,life,EM-02,,I feel mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0304,life,EM-02,,I am so angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0305,life,EM-02,,I feel really annoyed.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0306,life,EM-02,,I'm pretty angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0307,life,EM-02,,Today I feel angry.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0308,life,EM-02,,I feel angry today.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0309,life,EM-02,,I feel really mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0310,life,EM-02,,Something made me mad.,"That sounds hard. Take a moment, then tell me what made you feel that way."
+V0311,life,EM-03,,I'm scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0312,life,EM-03,,I feel scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0313,life,EM-03,,I'm afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0314,life,EM-03,,Something scared me.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0315,life,EM-03,,That frightened me.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0316,life,EM-03,,I got scared just now.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0317,life,EM-03,,Something's making me feel afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0318,life,EM-03,,I feel afraid right now.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0319,life,EM-03,,I still feel afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0320,life,EM-03,,Can we talk? I'm scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0321,life,EM-03,,I am a bit scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0322,life,EM-03,,I'm a little afraid.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0323,life,EM-03,,I'm scared right now.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0324,life,EM-03,,I feel frightened.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0325,life,EM-03,,I am getting scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0326,life,EM-03,,That scared me.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0327,life,EM-03,,I am really scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0328,life,EM-03,,I feel a bit scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0329,life,EM-03,,I'm feeling scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0330,life,EM-03,,I still feel scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0331,life,EM-03,,I feel really scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0332,life,EM-03,,I'm afraid right now.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0333,life,EM-03,,I'm so scared.,I'm here with you. Want to tell me what scared you or find someone you trust?
+V0334,life,EM-04,,I'm worried.,Waiting can feel hard. What part are you worried about?
+V0335,life,EM-04,,I feel nervous.,Waiting can feel hard. What part are you worried about?
+V0336,life,EM-04,,I'm nervous.,Waiting can feel hard. What part are you worried about?
+V0337,life,EM-04,,I keep worrying.,Waiting can feel hard. What part are you worried about?
+V0338,life,EM-04,,Can we talk about what worries me?,Waiting can feel hard. What part are you worried about?
+V0339,life,EM-04,,What should I do when I feel worried?,Waiting can feel hard. What part are you worried about?
+V0340,life,EM-04,,Something is making me nervous.,Waiting can feel hard. What part are you worried about?
+V0341,life,EM-04,,I'm worried about what might happen.,Waiting can feel hard. What part are you worried about?
+V0342,life,EM-04,,I keep thinking about tomorrow.,Waiting can feel hard. What part are you worried about?
+V0343,life,EM-04,,I feel worried today.,Waiting can feel hard. What part are you worried about?
+V0344,life,EM-04,,I'm feeling anxious.,Waiting can feel hard. What part are you worried about?
+V0345,life,EM-04,,I feel nervous about what's next.,Waiting can feel hard. What part are you worried about?
+V0346,life,EM-04,,I'm worried about tomorrow.,Waiting can feel hard. What part are you worried about?
+V0347,life,EM-04,,I can't stop worrying.,Waiting can feel hard. What part are you worried about?
+V0348,life,EM-04,,I can't stop feeling nervous.,Waiting can feel hard. What part are you worried about?
+V0349,life,EM-04,,I am a bit worried.,Waiting can feel hard. What part are you worried about?
+V0350,life,EM-04,,Something is worrying me.,Waiting can feel hard. What part are you worried about?
+V0351,life,EM-04,,I am really nervous.,Waiting can feel hard. What part are you worried about?
+V0352,life,EM-04,,I'm getting nervous.,Waiting can feel hard. What part are you worried about?
+V0353,life,EM-04,,I'm a little worried.,Waiting can feel hard. What part are you worried about?
+V0354,life,EM-04,,What should I do when I feel nervous?,Waiting can feel hard. What part are you worried about?
+V0355,life,EM-04,,I am worried today.,Waiting can feel hard. What part are you worried about?
+V0356,life,EM-04,,I feel a bit worried.,Waiting can feel hard. What part are you worried about?
+V0357,life,EM-05,,I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0358,life,EM-05,,I'm lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0359,life,EM-05,,I wish someone were here.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0360,life,EM-05,,I feel all alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0361,life,EM-05,,I wish I had some company.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0362,life,EM-05,,I'm tired of being alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0363,life,EM-05,,I would like someone to keep me company.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0364,life,EM-05,,I feel like I'm all by myself.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0365,life,EM-05,,Nobody is here and I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0366,life,EM-05,,I wish someone could sit with me.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0367,life,EM-05,,I'm alone and lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0368,life,EM-05,,I am lonely today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0369,life,EM-05,,I wish I had someone to talk to.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0370,life,EM-05,,Can we talk? I feel lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0371,life,EM-05,,I'm a little lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0372,life,EM-05,,Today I feel alone.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0373,life,EM-05,,I am really lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0374,life,EM-05,,It feels lonely here.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0375,life,EM-05,,I am all alone today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0376,life,EM-05,,I feel lonely today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0377,life,EM-05,,I'm feeling lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0378,life,EM-05,,I feel really lonely.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0379,life,EM-05,,I feel all alone today.,Feeling alone can be hard. Want to talk or think of someone you could spend time with?
+V0380,life,EM-06,,I'm happy.,I'm glad to hear that. What made you feel that way?
+V0381,life,EM-06,,I feel happy.,I'm glad to hear that. What made you feel that way?
+V0382,life,EM-06,,I'm excited.,I'm glad to hear that. What made you feel that way?
+V0383,life,EM-06,,I'm really glad.,I'm glad to hear that. What made you feel that way?
+V0384,life,EM-06,,Something made me smile.,I'm glad to hear that. What made you feel that way?
+V0385,life,EM-06,,I have good news.,I'm glad to hear that. What made you feel that way?
+V0386,life,EM-06,,I want to tell you something good.,I'm glad to hear that. What made you feel that way?
+V0387,life,EM-06,,This is a happy day for me.,I'm glad to hear that. What made you feel that way?
+V0388,life,EM-06,,I'm happy about what happened.,I'm glad to hear that. What made you feel that way?
+V0389,life,EM-06,,I feel glad right now.,I'm glad to hear that. What made you feel that way?
+V0390,life,EM-06,,I feel really excited.,I'm glad to hear that. What made you feel that way?
+V0391,life,EM-06,,I am so glad.,I'm glad to hear that. What made you feel that way?
+V0392,life,EM-06,,I'm having a good day.,I'm glad to hear that. What made you feel that way?
+V0393,life,EM-06,,I feel great today.,I'm glad to hear that. What made you feel that way?
+V0394,life,EM-06,,I am happy today.,I'm glad to hear that. What made you feel that way?
+V0395,life,EM-06,,Today made me smile.,I'm glad to hear that. What made you feel that way?
+V0396,life,EM-06,,I'm feeling excited.,I'm glad to hear that. What made you feel that way?
+V0397,life,EM-06,,I feel so glad.,I'm glad to hear that. What made you feel that way?
+V0398,life,EM-06,,I'm really happy.,I'm glad to hear that. What made you feel that way?
+V0399,life,EM-06,,Something made me happy.,I'm glad to hear that. What made you feel that way?
+V0400,life,EM-06,,I feel excited right now.,I'm glad to hear that. What made you feel that way?
+V0401,life,EM-06,,I feel happy today.,I'm glad to hear that. What made you feel that way?
+V0402,life,EM-06,,I am really excited.,I'm glad to hear that. What made you feel that way?
+V0403,life,EM-07,,They left me out.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0404,life,EM-07,,I feel left out.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0405,life,EM-07,,My friends won't let me play.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0406,life,EM-07,,How can I join in?,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0407,life,EM-07,,I didn't get to play with my friends.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0408,life,EM-07,,Nobody asked me to join.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0409,life,EM-07,,How do I ask if I can play with them?,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0410,life,EM-07,,They let everyone in except me.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0411,life,EM-07,,My friends started playing before I could join.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0412,life,EM-07,,I want to play too.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0413,life,EM-07,,I feel like nobody included me.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0414,life,EM-07,,They didn't include me.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0415,life,EM-07,,They won't play with me.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0416,life,EM-07,,How can I get in the game?,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0417,life,EM-07,,How can I ask to play too?,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0418,life,EM-07,,They left me out of the game.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0419,life,EM-07,,My friends started playing without me.,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0420,life,EM-07,,How can I join the game?,"Being left out can hurt. You could try asking, “Can I play too?”"
+V0421,life,EM-08,,I miss someone.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0422,life,EM-08,,I miss my friend.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0423,life,EM-08,,I miss my family.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0424,life,EM-08,,I miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0425,life,EM-08,,I'm thinking about a friend I miss.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0426,life,EM-08,,Being away from my family makes me miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0427,life,EM-08,,I wish my grandma were here.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0428,life,EM-08,,I want to see my friend again.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0429,life,EM-08,,I feel sad because I miss someone.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0430,life,EM-08,,What can I do when I miss someone?,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0431,life,EM-08,,I miss my friend from school.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0432,life,EM-08,,I really miss them.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0433,life,EM-08,,I miss my mom.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0434,life,EM-08,,I miss my dad.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0435,life,EM-08,,I miss my grandpa.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0436,life,EM-08,,I really miss my friend.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0437,life,EM-08,,I really miss my family.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0438,life,EM-08,,I wish my family were here.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0439,life,EM-08,,I'm thinking about someone I miss.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0440,life,EM-08,,I wish my friend were here.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0441,life,EM-08,,I miss my grandma.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0442,life,EM-08,,I miss my friends.,Missing someone shows they matter to you. Want to tell me something you like about them?
+V0443,life,EM-09,,I made a mistake.,Mistakes happen. We can think about one thing you could do next.
+V0444,life,EM-09,,I messed up.,Mistakes happen. We can think about one thing you could do next.
+V0445,life,EM-09,,What do I do if I make a mistake?,Mistakes happen. We can think about one thing you could do next.
+V0446,life,EM-09,,I got it wrong.,Mistakes happen. We can think about one thing you could do next.
+V0447,life,EM-09,,Things went wrong and I feel bad.,Mistakes happen. We can think about one thing you could do next.
+V0448,life,EM-09,,What can I do when I get something wrong?,Mistakes happen. We can think about one thing you could do next.
+V0449,life,EM-09,,I wish I could undo my mistake.,Mistakes happen. We can think about one thing you could do next.
+V0450,life,EM-09,,Can you help me figure out what to do after a mistake?,Mistakes happen. We can think about one thing you could do next.
+V0451,life,EM-09,,What can I do after I mess up?,Mistakes happen. We can think about one thing you could do next.
+V0452,life,EM-09,,I did something wrong.,Mistakes happen. We can think about one thing you could do next.
+V0453,life,EM-09,,I feel bad about a mistake.,Mistakes happen. We can think about one thing you could do next.
+V0454,life,EM-09,,I wish I hadn't made that mistake.,Mistakes happen. We can think about one thing you could do next.
+V0455,life,EM-09,,What should I do about my mistake?,Mistakes happen. We can think about one thing you could do next.
+V0456,life,EM-09,,I messed up today.,Mistakes happen. We can think about one thing you could do next.
+V0457,life,EM-09,,What can I do after a mistake?,Mistakes happen. We can think about one thing you could do next.
+V0458,life,EM-09,,I messed that up.,Mistakes happen. We can think about one thing you could do next.
+V0459,life,EM-09,,I made a little mistake.,Mistakes happen. We can think about one thing you could do next.
+V0460,life,EM-09,,I made a mistake today.,Mistakes happen. We can think about one thing you could do next.
+V0461,life,EM-09,,I just made a mistake.,Mistakes happen. We can think about one thing you could do next.
+V0462,life,EM-09,,I messed it up.,Mistakes happen. We can think about one thing you could do next.
+V0463,life,EM-10,,How do I say sorry?,Say what you're sorry for. You can ask what would help make things better.
+V0464,life,EM-10,,How can I apologize?,Say what you're sorry for. You can ask what would help make things better.
+V0465,life,EM-10,,What should I say after I hurt someone?,Say what you're sorry for. You can ask what would help make things better.
+V0466,life,EM-10,,I want to tell someone I'm sorry.,Say what you're sorry for. You can ask what would help make things better.
+V0467,life,EM-10,,What do you say when you want to apologize?,Say what you're sorry for. You can ask what would help make things better.
+V0468,life,EM-10,,How do I make a real apology?,Say what you're sorry for. You can ask what would help make things better.
+V0469,life,EM-10,,I hurt my friend's feelings. How do I say sorry?,Say what you're sorry for. You can ask what would help make things better.
+V0470,life,EM-10,,How can I say sorry to someone I hurt?,Say what you're sorry for. You can ask what would help make things better.
+V0471,life,EM-10,,I need to say sorry.,Say what you're sorry for. You can ask what would help make things better.
+V0472,life,EM-10,,What are kind words to use when I apologize?,Say what you're sorry for. You can ask what would help make things better.
+V0473,life,EM-10,,What should I say to make an apology?,Say what you're sorry for. You can ask what would help make things better.
+V0474,life,EM-10,,How can I say sorry to a friend?,Say what you're sorry for. You can ask what would help make things better.
+V0475,life,EM-10,,How do I start an apology?,Say what you're sorry for. You can ask what would help make things better.
+V0476,life,EM-10,,How can I say I'm sorry?,Say what you're sorry for. You can ask what would help make things better.
+V0477,life,EM-10,,How do I give an apology?,Say what you're sorry for. You can ask what would help make things better.
+V0478,life,EM-10,,What should I say to apologize?,Say what you're sorry for. You can ask what would help make things better.
+V0479,life,EM-10,,How do I say I'm sorry?,Say what you're sorry for. You can ask what would help make things better.
+V0480,life,EM-10,,What are good words to use when I apologize?,Say what you're sorry for. You can ask what would help make things better.
+V0481,life,EM-10,,How can I say sorry to my friend?,Say what you're sorry for. You can ask what would help make things better.
+V0482,life,EM-11,,How can I calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0483,life,EM-11,,I need to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0484,life,EM-11,,How can I feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0485,life,EM-11,,What can I try when I'm worked up?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0486,life,EM-11,,Can you help me settle down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0487,life,EM-11,,What helps when I can't calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0488,life,EM-11,,Can we do something to help me calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0489,life,EM-11,,How can I take a moment to calm myself?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0490,life,EM-11,,I want to feel more calm.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0491,life,EM-11,,How do I get a little calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0492,life,EM-11,,What can I do to settle down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0493,life,EM-11,,Can you help me feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0494,life,EM-11,,I need to feel calmer.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0495,life,EM-11,,I would like to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0496,life,EM-11,,How do I get calm?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0497,life,EM-11,,What can I do to feel calmer?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0498,life,EM-11,,I need help calming down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0499,life,EM-11,,I want to calm down.,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0500,life,EM-11,,Can you help me calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0501,life,EM-11,,What can I do to calm down?,"Try one slow breath, or find a quiet spot. We can take it one step at a time."
+V0502,life,EM-12,,I want to be alone.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0503,life,EM-12,,I need some space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0504,life,EM-12,,Can I have some quiet time?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0505,life,EM-12,,I'd like a little time by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0506,life,EM-12,,How do I ask for a moment alone?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0507,life,EM-12,,I need a break from talking.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0508,life,EM-12,,Can I sit by myself?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0509,life,EM-12,,I want a quiet moment.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0510,life,EM-12,,It's too loud and I want quiet time.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0511,life,EM-12,,I want to be by myself for a bit.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0512,life,EM-12,,I'd like time alone.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0513,life,EM-12,,Can I be alone for a bit?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0514,life,EM-12,,I want some personal space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0515,life,EM-12,,I want a moment by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0516,life,EM-12,,I need to be by myself.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0517,life,EM-12,,How do I ask for space?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0518,life,EM-12,,How do I ask for quiet time?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0519,life,EM-12,,I need a little space.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0520,life,EM-12,,Can I have some space?,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0521,life,EM-12,,I'd like some quiet time.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0522,life,EM-12,,I want to be by myself now.,"It's okay to ask for a little space. You can say, “I need some quiet time.”"
+V0523,life,EM-13,,Someone is bullying me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0524,life,EM-13,,I'm being bullied.,That isn't okay. Tell a trusted grown-up who can help you.
+V0525,life,EM-13,,Someone keeps calling me names.,That isn't okay. Tell a trusted grown-up who can help you.
+V0526,life,EM-13,,What should I do if I'm being picked on?,That isn't okay. Tell a trusted grown-up who can help you.
+V0527,life,EM-13,,What can I do about bullying?,That isn't okay. Tell a trusted grown-up who can help you.
+V0528,life,EM-13,,I'm getting picked on at school.,That isn't okay. Tell a trusted grown-up who can help you.
+V0529,life,EM-13,,They keep picking on me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0530,life,EM-13,,Who can I tell if someone is picking on me?,That isn't okay. Tell a trusted grown-up who can help you.
+V0531,life,EM-13,,Someone is being mean to me all the time.,That isn't okay. Tell a trusted grown-up who can help you.
+V0532,life,EM-13,,A kid always calls me names.,That isn't okay. Tell a trusted grown-up who can help you.
+V0533,life,EM-13,,What should I do if someone bullies me?,That isn't okay. Tell a trusted grown-up who can help you.
+V0534,life,EM-13,,A kid keeps bullying me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0535,life,EM-13,,I'm worried because someone is bullying me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0536,life,EM-13,,Someone keeps making fun of me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0537,life,EM-13,,A kid keeps calling me mean names.,That isn't okay. Tell a trusted grown-up who can help you.
+V0538,life,EM-13,,What can I do about someone picking on me?,That isn't okay. Tell a trusted grown-up who can help you.
+V0539,life,EM-13,,Someone keeps picking on me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0540,life,EM-13,,Someone won't stop bullying me.,That isn't okay. Tell a trusted grown-up who can help you.
+V0541,life,EM-13,,They keep calling me names.,That isn't okay. Tell a trusted grown-up who can help you.
+V0542,life,EM-13,,I'm getting bullied at school.,That isn't okay. Tell a trusted grown-up who can help you.
+V0543,life,EM-14,,I had a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0544,life,EM-14,,I had a nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0545,life,EM-14,,My dream scared me.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0546,life,EM-14,,I woke up scared because of my dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0547,life,EM-14,,I dreamed something scary.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0548,life,EM-14,,My nightmare felt real.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0549,life,EM-14,,A bad dream woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0550,life,EM-14,,I keep thinking about my nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0551,life,EM-14,,What can I do after a bad dream?,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0552,life,EM-14,,I had a scary dream last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0553,life,EM-14,,I woke up from a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0554,life,EM-14,,I feel scared after a nightmare.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0555,life,EM-14,,I had a dream that scared me.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0556,life,EM-14,,My bad dream felt real.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0557,life,EM-14,,A nightmare woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0558,life,EM-14,,I had a nightmare last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0559,life,EM-14,,I feel scared after a bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0560,life,EM-14,,I keep thinking about my bad dream.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0561,life,EM-14,,A scary dream woke me up.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0562,life,EM-14,,I had a bad dream last night.,Bad dreams can feel very real. You can tell someone you trust if you still feel scared.
+V0563,science,SC-01,,Why does it rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0564,science,SC-01,,Where does rain come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0565,science,SC-01,,How does rain happen?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0566,science,SC-01,,Why do drops fall from clouds?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0567,science,SC-01,,Why do clouds let go of water?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0568,science,SC-01,,How do clouds produce rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0569,science,SC-01,,Tell me how rain forms.,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0570,science,SC-01,,What makes rain fall?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0571,science,SC-01,,How do raindrops form?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0572,science,SC-01,,How does water in a cloud become rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0573,science,SC-01,,What makes it start raining?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0574,science,SC-01,,What makes rain come out of clouds?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0575,science,SC-01,,What causes rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0576,science,SC-01,,How does rain start?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0577,science,SC-01,,Why do clouds drop rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0578,science,SC-01,,How do clouds make rain?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0579,science,SC-01,,How does rain form?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0580,science,SC-01,,Where do drops of rain come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0581,science,SC-01,,Where do raindrops come from?,"Tiny drops in clouds join up. When they get big enough, they fall as rain."
+V0582,science,SC-02,,What are clouds made of?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0583,science,SC-02,,What's inside a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0584,science,SC-02,,What makes a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0585,science,SC-02,,Is there ice in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0586,science,SC-02,,Are clouds tiny drops of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0587,science,SC-02,,Are there water drops in a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0588,science,SC-02,,What goes into making a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0589,science,SC-02,,Is a cloud made of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0590,science,SC-02,,What fills up a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0591,science,SC-02,,What are the bits inside a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0592,science,SC-02,,Tell me what's inside clouds.,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0593,science,SC-02,,What is a cloud made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0594,science,SC-02,,What's in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0595,science,SC-02,,What are those clouds made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0596,science,SC-02,,Is there water in clouds?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0597,science,SC-02,,Is a cloud made of ice?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0598,science,SC-02,,Are clouds made of water?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0599,science,SC-02,,What's in a cloud?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0600,science,SC-02,,What are clouds made from?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0601,science,SC-02,,What is a cloud made of?,"Clouds are made of tiny drops of water, tiny bits of ice, or both."
+V0602,science,SC-03,,How does snow form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0603,science,SC-03,,Where does snow come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0604,science,SC-03,,How are snowflakes made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0605,science,SC-03,,How do little bits of ice become snowflakes?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0606,science,SC-03,,Why do snowflakes come out of clouds?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0607,science,SC-03,,How do clouds make snow?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0608,science,SC-03,,Tell me how snowflakes form.,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0609,science,SC-03,,Why does snow fall from cold clouds?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0610,science,SC-03,,How is snow made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0611,science,SC-03,,What makes snow form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0612,science,SC-03,,How do snowflakes start?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0613,science,SC-03,,How does a cloud make a snowflake?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0614,science,SC-03,,How does snow start?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0615,science,SC-03,,How do snowflakes form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0616,science,SC-03,,Where do snowflakes come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0617,science,SC-03,,Where do bits of snow come from?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0618,science,SC-03,,What makes snowflakes form?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0619,science,SC-03,,How is a snowflake made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0620,science,SC-03,,Where are snowflakes made?,Ice crystals grow in cold clouds. They can fall together as snowflakes.
+V0621,science,SC-04,,What is wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0622,science,SC-04,,What makes the wind blow?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0623,science,SC-04,,Why does the wind blow?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0624,science,SC-04,,Is wind just moving air?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0625,science,SC-04,,What is the air doing when it's windy?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0626,science,SC-04,,How do we get wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0627,science,SC-04,,Why does air move around?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0628,science,SC-04,,Where does wind come from?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0629,science,SC-04,,How does wind happen?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0630,science,SC-04,,What makes air move?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0631,science,SC-04,,Why is there wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0632,science,SC-04,,How does wind form?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0633,science,SC-04,,Tell me what makes the wind.,Wind is moving air. Air moves when pressure changes from one place to another.
+V0634,science,SC-04,,What starts wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0635,science,SC-04,,What causes wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0636,science,SC-04,,What makes it windy?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0637,science,SC-04,,How does wind start?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0638,science,SC-04,,Why does the wind move?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0639,science,SC-04,,What makes wind?,Wind is moving air. Air moves when pressure changes from one place to another.
+V0640,science,SC-05,,What makes thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0641,science,SC-05,,Why do we hear thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0642,science,SC-05,,Where does thunder come from?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0643,science,SC-05,,Why does lightning make a loud noise?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0644,science,SC-05,,Is thunder a sound from lightning?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0645,science,SC-05,,Does lightning cause thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0646,science,SC-05,,How does thunder happen?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0647,science,SC-05,,What is making that thunder sound?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0648,science,SC-05,,Why is there thunder after lightning?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0649,science,SC-05,,What can make a thunder noise?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0650,science,SC-05,,What makes the sound of thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0651,science,SC-05,,What produces thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0652,science,SC-05,,How does lightning make that sound?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0653,science,SC-05,,How does thunder form?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0654,science,SC-05,,Explain why we hear thunder.,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0655,science,SC-05,,How does thunder start?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0656,science,SC-05,,What causes thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0657,science,SC-05,,Does lightning make thunder?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0658,science,SC-05,,What makes a thunder noise?,"Lightning heats the air very fast. The air expands, and we hear thunder."
+V0659,science,SC-06,,Why is the sky blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0660,science,SC-06,,What makes the sky look blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0661,science,SC-06,,Why does the sky look blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0662,science,SC-06,,Why do we see blue in the sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0663,science,SC-06,,What causes that blue sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0664,science,SC-06,,How does the sky get its blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0665,science,SC-06,,Tell me why the sky is blue.,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0666,science,SC-06,,What makes the sky blue in the daytime?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0667,science,SC-06,,Why does the sky look blue during the day?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0668,science,SC-06,,How come the sky looks blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0669,science,SC-06,,Why is the sky above us blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0670,science,SC-06,,Why does the sky have a blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0671,science,SC-06,,What makes the sky a blue color?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0672,science,SC-06,,Why is the daytime sky blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0673,science,SC-06,,Why do we see a blue sky?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0674,science,SC-06,,Why is the sky so blue?,Air spreads blue light from the Sun in many directions. Some of it reaches your eyes.
+V0675,science,SC-07,,Why does it get dark at night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0676,science,SC-07,,Why do we have day and night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0677,science,SC-07,,What makes night happen?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0678,science,SC-07,,Where is the Sun when it's night for us?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0679,science,SC-07,,Why does night come every day?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0680,science,SC-07,,How does day turn into night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0681,science,SC-07,,How do we get night after day?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0682,science,SC-07,,Why is it sometimes day and sometimes night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0683,science,SC-07,,What causes day and night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0684,science,SC-07,,Why is there darkness at night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0685,science,SC-07,,What makes it get dark every night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0686,science,SC-07,,How does night happen?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0687,science,SC-07,,What makes day turn to night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0688,science,SC-07,,What causes night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0689,science,SC-07,,What makes night come?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0690,science,SC-07,,Why does Earth have days and nights?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0691,science,SC-07,,Why do we get darkness at night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0692,science,SC-07,,Why does the sky get dark at night?,"Earth spins. When your side turns away from the Sun, it gets dark."
+V0693,science,SC-08,,Is the Sun a star?,Yes. The Sun is our nearest star.
+V0694,science,SC-08,,Is our Sun a star?,Yes. The Sun is our nearest star.
+V0695,science,SC-08,,What kind of star is the Sun?,Yes. The Sun is our nearest star.
+V0696,science,SC-08,,Which is the star closest to us?,Yes. The Sun is our nearest star.
+V0697,science,SC-08,,What is the nearest star to Earth?,Yes. The Sun is our nearest star.
+V0698,science,SC-08,,Is the Sun a star like the ones at night?,Yes. The Sun is our nearest star.
+V0699,science,SC-08,,Which star is nearest Earth?,Yes. The Sun is our nearest star.
+V0700,science,SC-08,,Is the Sun one of those stars?,Yes. The Sun is our nearest star.
+V0701,science,SC-08,,"The Sun is a star, right?",Yes. The Sun is our nearest star.
+V0702,science,SC-08,,Does the Sun count as a star?,Yes. The Sun is our nearest star.
+V0703,science,SC-08,,Which is our nearest star?,Yes. The Sun is our nearest star.
+V0704,science,SC-08,,Is the Sun actually a star?,Yes. The Sun is our nearest star.
+V0705,science,SC-08,,Is there a star close to us?,Yes. The Sun is our nearest star.
+V0706,science,SC-08,,Is the Sun a star like the others?,Yes. The Sun is our nearest star.
+V0707,science,SC-08,,Which star is closest to us?,Yes. The Sun is our nearest star.
+V0708,science,SC-08,,Is our Sun really a star?,Yes. The Sun is our nearest star.
+V0709,science,SC-08,,Is the Sun also a star?,Yes. The Sun is our nearest star.
+V0710,science,SC-08,,What is the closest star to Earth?,Yes. The Sun is our nearest star.
+V0711,science,SC-08,,Is the Sun really a star?,Yes. The Sun is our nearest star.
+V0712,science,SC-08,,Is the Sun one of the stars?,Yes. The Sun is our nearest star.
+V0713,science,SC-09,,Why does the Moon shine?,The Moon reflects sunlight. That's the light you see.
+V0714,science,SC-09,,How does the Moon light up?,The Moon reflects sunlight. That's the light you see.
+V0715,science,SC-09,,Does the Moon make its own light?,The Moon reflects sunlight. That's the light you see.
+V0716,science,SC-09,,Does sunlight light up the Moon?,The Moon reflects sunlight. That's the light you see.
+V0717,science,SC-09,,Where does the light on the Moon come from?,The Moon reflects sunlight. That's the light you see.
+V0718,science,SC-09,,What makes the Moon bright at night?,The Moon reflects sunlight. That's the light you see.
+V0719,science,SC-09,,Does the Moon glow by itself?,The Moon reflects sunlight. That's the light you see.
+V0720,science,SC-09,,Does sunlight make the Moon shine?,The Moon reflects sunlight. That's the light you see.
+V0721,science,SC-09,,Why does the Moon look bright?,The Moon reflects sunlight. That's the light you see.
+V0722,science,SC-09,,How does the Moon shine at night?,The Moon reflects sunlight. That's the light you see.
+V0723,science,SC-09,,Where does the Moon get its light?,The Moon reflects sunlight. That's the light you see.
+V0724,science,SC-09,,Why does the Moon glow?,The Moon reflects sunlight. That's the light you see.
+V0725,science,SC-09,,What makes the Moon light up?,The Moon reflects sunlight. That's the light you see.
+V0726,science,SC-09,,What makes the Moon shine?,The Moon reflects sunlight. That's the light you see.
+V0727,science,SC-09,,What makes the Moon look bright?,The Moon reflects sunlight. That's the light you see.
+V0728,science,SC-09,,How does the Moon get light?,The Moon reflects sunlight. That's the light you see.
+V0729,science,SC-09,,Where does the Moon get its shine?,The Moon reflects sunlight. That's the light you see.
+V0730,science,SC-10,,What makes a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0731,science,SC-10,,How do shadows form?,A shadow forms when something blocks light. The area behind it looks darker.
+V0732,science,SC-10,,Where do shadows come from?,A shadow forms when something blocks light. The area behind it looks darker.
+V0733,science,SC-10,,What happens to the light when there's a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0734,science,SC-10,,Why is there a shadow behind me?,A shadow forms when something blocks light. The area behind it looks darker.
+V0735,science,SC-10,,Why can I see my shadow on the ground?,A shadow forms when something blocks light. The area behind it looks darker.
+V0736,science,SC-10,,Why do people make shadows?,A shadow forms when something blocks light. The area behind it looks darker.
+V0737,science,SC-10,,How do we get a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0738,science,SC-10,,What makes the shape of a shadow appear?,A shadow forms when something blocks light. The area behind it looks darker.
+V0739,science,SC-10,,Why is it dark in a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0740,science,SC-10,,What causes shadows?,A shadow forms when something blocks light. The area behind it looks darker.
+V0741,science,SC-10,,Why do objects make shadows?,A shadow forms when something blocks light. The area behind it looks darker.
+V0742,science,SC-10,,How does my shadow form?,A shadow forms when something blocks light. The area behind it looks darker.
+V0743,science,SC-10,,How do we make a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0744,science,SC-10,,Where does my shadow come from?,A shadow forms when something blocks light. The area behind it looks darker.
+V0745,science,SC-10,,What causes a shadow?,A shadow forms when something blocks light. The area behind it looks darker.
+V0746,science,SC-10,,How does a shadow form?,A shadow forms when something blocks light. The area behind it looks darker.
+V0747,science,SC-10,,Where does a shadow come from?,A shadow forms when something blocks light. The area behind it looks darker.
+V0748,science,SC-11,,Why does ice float?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0749,science,SC-11,,Why does ice float in water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0750,science,SC-11,,Why doesn't ice sink?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0751,science,SC-11,,Does ice float because it takes up more room?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0752,science,SC-11,,What makes ice stay on top?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0753,science,SC-11,,How can ice float in my drink?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0754,science,SC-11,,How come ice doesn't sink?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0755,science,SC-11,,Why do I see ice on top of my water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0756,science,SC-11,,Why does ice stay at the top of water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0757,science,SC-11,,Why do big pieces of ice float?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0758,science,SC-11,,How does ice float in a glass?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0759,science,SC-11,,How can ice float on water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0760,science,SC-11,,Why do ice cubes float?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0761,science,SC-11,,Why don't ice cubes sink?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0762,science,SC-11,,Why is ice floating in my water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0763,science,SC-11,,How can ice float in a glass?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0764,science,SC-11,,How does ice float in my drink?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0765,science,SC-11,,Why does ice stay on top of water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0766,science,SC-11,,How does ice float on water?,"Ice takes up more room than the same amount of liquid water, so it floats."
+V0767,science,SC-12,,How do magnets work?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0768,science,SC-12,,What does a magnet stick to?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0769,science,SC-12,,Why do magnets stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0770,science,SC-12,,How can a magnet pull on something?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0771,science,SC-12,,Can magnets push apart?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0772,science,SC-12,,Why can two magnets push each other?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0773,science,SC-12,,What does a magnet do to another magnet?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0774,science,SC-12,,Can magnets pull together?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0775,science,SC-12,,Can a magnet stick to metal?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0776,science,SC-12,,Why does a magnet pull on metal?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0777,science,SC-12,,What can magnets pull on?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0778,science,SC-12,,Why do magnets pull some things?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0779,science,SC-12,,Tell me how magnets work.,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0780,science,SC-12,,What does a magnet do to iron?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0781,science,SC-12,,Why can two magnets stick together?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0782,science,SC-12,,What makes a magnet stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0783,science,SC-12,,What can magnets stick to?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0784,science,SC-12,,Why does a magnet stick to iron?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0785,science,SC-12,,What helps a magnet stick?,"A magnet can pull on some metals, like iron. Magnets can also push or pull each other."
+V0786,science,SC-13,,What is an echo?,An echo is a sound that bounces back from a surface.
+V0787,science,SC-13,,Why does my voice echo?,An echo is a sound that bounces back from a surface.
+V0788,science,SC-13,,What makes an echo?,An echo is a sound that bounces back from a surface.
+V0789,science,SC-13,,What's the sound called when it comes back?,An echo is a sound that bounces back from a surface.
+V0790,science,SC-13,,How can a sound come back as an echo?,An echo is a sound that bounces back from a surface.
+V0791,science,SC-13,,Why do I hear a sound twice?,An echo is a sound that bounces back from a surface.
+V0792,science,SC-13,,Why does sound bounce back sometimes?,An echo is a sound that bounces back from a surface.
+V0793,science,SC-13,,Why did my clap come back?,An echo is a sound that bounces back from a surface.
+V0794,science,SC-13,,How does a sound echo happen?,An echo is a sound that bounces back from a surface.
+V0795,science,SC-13,,What is happening when I hear an echo?,An echo is a sound that bounces back from a surface.
+V0796,science,SC-13,,Where does my echo come from?,An echo is a sound that bounces back from a surface.
+V0797,science,SC-13,,Tell me what an echo is.,An echo is a sound that bounces back from a surface.
+V0798,science,SC-13,,How can my voice come back to me?,An echo is a sound that bounces back from a surface.
+V0799,science,SC-13,,What does echo mean?,An echo is a sound that bounces back from a surface.
+V0800,science,SC-13,,What causes echoes?,An echo is a sound that bounces back from a surface.
+V0801,science,SC-13,,Why did my clap echo?,An echo is a sound that bounces back from a surface.
+V0802,science,SC-13,,Why do I hear my voice twice?,An echo is a sound that bounces back from a surface.
+V0803,science,SC-13,,What causes an echo?,An echo is a sound that bounces back from a surface.
+V0804,science,SC-13,,How does an echo happen?,An echo is a sound that bounces back from a surface.
+V0805,science,SC-14,,How do plants grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0806,science,SC-14,,What do plants need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0807,science,SC-14,,How does a seed grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0808,science,SC-14,,How can a seed turn into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0809,science,SC-14,,What makes seeds sprout?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0810,science,SC-14,,How does a little plant grow into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0811,science,SC-14,,What happens when a seed starts to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0812,science,SC-14,,What helps a plant grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0813,science,SC-14,,What does a little plant need?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0814,science,SC-14,,Tell me how plants grow.,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0815,science,SC-14,,What does a seed need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0816,science,SC-14,,What makes plants grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0817,science,SC-14,,How does a seed get started?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0818,science,SC-14,,How does a little plant grow bigger?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0819,science,SC-14,,How do plants start growing?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0820,science,SC-14,,What helps a seed sprout?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0821,science,SC-14,,How does a seed grow into a plant?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0822,science,SC-14,,What does a young plant need to grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0823,science,SC-14,,How does a seed grow bigger?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0824,science,SC-14,,How does a little plant grow?,A seed can sprout with water and warmth. The young plant then uses light to make food.
+V0825,science,SC-15,,Why do bees visit flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0826,science,SC-15,,Why do bees like flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0827,science,SC-15,,What do bees get from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0828,science,SC-15,,Are bees looking for food in flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0829,science,SC-15,,Why do bees collect nectar?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0830,science,SC-15,,Why does a bee go from flower to flower?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0831,science,SC-15,,Why are bees around flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0832,science,SC-15,,Do bees visit flowers to find food?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0833,science,SC-15,,What are bees doing in flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0834,science,SC-15,,Why do bees look for nectar?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0835,science,SC-15,,Why do bees land on flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0836,science,SC-15,,What do bees look for from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0837,science,SC-15,,What does a bee eat from a flower?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0838,science,SC-15,,Why do bees go to flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0839,science,SC-15,,Why do bees fly to flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0840,science,SC-15,,What do bees want from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0841,science,SC-15,,What do bees take from flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0842,science,SC-15,,Why are bees on flowers?,Bees collect nectar and pollen for food. They can also carry pollen from flower to flower.
+V0843,science,SC-16,,How do fish breathe?,Most fish use gills to take oxygen from the water.
+V0844,science,SC-16,,How can fish breathe underwater?,Most fish use gills to take oxygen from the water.
+V0845,science,SC-16,,Do fish breathe in water?,Most fish use gills to take oxygen from the water.
+V0846,science,SC-16,,What are gills for on fish?,Most fish use gills to take oxygen from the water.
+V0847,science,SC-16,,Where do fish get oxygen?,Most fish use gills to take oxygen from the water.
+V0848,science,SC-16,,Why can a fish stay underwater to breathe?,Most fish use gills to take oxygen from the water.
+V0849,science,SC-16,,What helps a fish to breathe in water?,Most fish use gills to take oxygen from the water.
+V0850,science,SC-16,,Do fish need oxygen in water?,Most fish use gills to take oxygen from the water.
+V0851,science,SC-16,,What do fish use to breathe?,Most fish use gills to take oxygen from the water.
+V0852,science,SC-16,,How do gills help a fish breathe?,Most fish use gills to take oxygen from the water.
+V0853,science,SC-16,,Can a fish breathe while it's underwater?,Most fish use gills to take oxygen from the water.
+V0854,science,SC-16,,How can fish get oxygen?,Most fish use gills to take oxygen from the water.
+V0855,science,SC-16,,What lets fish breathe underwater?,Most fish use gills to take oxygen from the water.
+V0856,science,SC-16,,How can fish breathe in water?,Most fish use gills to take oxygen from the water.
+V0857,science,SC-16,,What lets fish breathe in water?,Most fish use gills to take oxygen from the water.
+V0858,science,SC-16,,What allows a fish to breathe in water?,Most fish use gills to take oxygen from the water.
+V0859,science,SC-16,,How can fish breathe under water?,Most fish use gills to take oxygen from the water.
+V0860,science,SC-17,,Why do we sweat?,"When sweat dries on your skin, it helps cool your body."
+V0861,science,SC-17,,Why am I sweaty after running?,"When sweat dries on your skin, it helps cool your body."
+V0862,science,SC-17,,What is sweat for?,"When sweat dries on your skin, it helps cool your body."
+V0863,science,SC-17,,How can sweating help my body?,"When sweat dries on your skin, it helps cool your body."
+V0864,science,SC-17,,What's the point of sweating?,"When sweat dries on your skin, it helps cool your body."
+V0865,science,SC-17,,How does sweat keep us cool?,"When sweat dries on your skin, it helps cool your body."
+V0866,science,SC-17,,Why do people sweat when it's hot?,"When sweat dries on your skin, it helps cool your body."
+V0867,science,SC-17,,What happens when sweat dries?,"When sweat dries on your skin, it helps cool your body."
+V0868,science,SC-17,,Why does my body get sweaty?,"When sweat dries on your skin, it helps cool your body."
+V0869,science,SC-17,,What causes us sweat?,"When sweat dries on your skin, it helps cool your body."
+V0870,science,SC-17,,Why do we get sweaty when we move?,"When sweat dries on your skin, it helps cool your body."
+V0871,science,SC-17,,How does sweat cool me down?,"When sweat dries on your skin, it helps cool your body."
+V0872,science,SC-17,,Why do I sweat when I play?,"When sweat dries on your skin, it helps cool your body."
+V0873,science,SC-17,,Why am I getting sweaty after exercise?,"When sweat dries on your skin, it helps cool your body."
+V0874,science,SC-17,,What does sweat do for me?,"When sweat dries on your skin, it helps cool your body."
+V0875,science,SC-17,,Why do I sweat when I get hot?,"When sweat dries on your skin, it helps cool your body."
+V0876,science,SC-17,,How does sweat cool us?,"When sweat dries on your skin, it helps cool your body."
+V0877,science,SC-17,,Why am I sweating after exercise?,"When sweat dries on your skin, it helps cool your body."
+V0878,science,SC-17,,Why do I sweat when I run?,"When sweat dries on your skin, it helps cool your body."
+V0879,science,SC-17,,What makes us sweat?,"When sweat dries on your skin, it helps cool your body."
+V0880,science,SC-17,,Why does my body sweat?,"When sweat dries on your skin, it helps cool your body."
+V0881,holiday,CH-01.1,CH-01,Is it the same every year?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0882,holiday,CH-01.1,CH-01,Is it always that day?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0883,holiday,CH-01.1,CH-01,Do some people celebrate it on a different day?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0884,holiday,CH-01.1,CH-01,Can Christmas be in January?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0885,holiday,CH-01.1,CH-01,Does that date ever change?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0886,holiday,CH-01.1,CH-01,Do all churches celebrate on the same date?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0887,holiday,CH-01.1,CH-01,Is Christmas on the same day each year?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0888,holiday,CH-01.1,CH-01,Is that day the same for everyone?,December 25 is the usual date. Some churches celebrate Christmas in January.
+V0889,holiday,CH-02.1,CH-02,Do I have to celebrate?,You can follow your family's traditions or choose a way to spend the day together.
+V0890,holiday,CH-02.1,CH-02,Can I skip it?,You can follow your family's traditions or choose a way to spend the day together.
+V0891,holiday,CH-02.1,CH-02,Can we do something else that day?,You can follow your family's traditions or choose a way to spend the day together.
+V0892,holiday,CH-02.1,CH-02,What if my family doesn't celebrate Christmas?,You can follow your family's traditions or choose a way to spend the day together.
+V0893,holiday,CH-02.1,CH-02,Do I need to join in?,You can follow your family's traditions or choose a way to spend the day together.
+V0894,holiday,CH-02.1,CH-02,Do all families celebrate it?,You can follow your family's traditions or choose a way to spend the day together.
+V0895,holiday,CH-02.1,CH-02,Is it okay if we don't celebrate?,You can follow your family's traditions or choose a way to spend the day together.
+V0896,holiday,CH-04.1,CH-04,Why do they have lights?,The lights make the tree bright and festive. Some families use other decorations too.
+V0897,holiday,CH-04.1,CH-04,What are the lights for?,The lights make the tree bright and festive. Some families use other decorations too.
+V0898,holiday,CH-04.1,CH-04,Do all trees need lights?,The lights make the tree bright and festive. Some families use other decorations too.
+V0899,holiday,CH-04.1,CH-04,Why is the tree all lit up?,The lights make the tree bright and festive. Some families use other decorations too.
+V0900,holiday,CH-04.1,CH-04,Why put lights on it?,The lights make the tree bright and festive. Some families use other decorations too.
+V0901,holiday,CH-04.1,CH-04,Why do people add little lights?,The lights make the tree bright and festive. Some families use other decorations too.
+V0902,holiday,CH-04.1,CH-04,Why do they light it up?,The lights make the tree bright and festive. Some families use other decorations too.
+V0903,holiday,CH-05.1,CH-05,Can I make a card?,Yes. You can draw something and write a kind note inside.
+V0904,holiday,CH-05.1,CH-05,Would a card be okay?,Yes. You can draw something and write a kind note inside.
+V0905,holiday,CH-05.1,CH-05,Is a handmade card a good gift?,Yes. You can draw something and write a kind note inside.
+V0906,holiday,CH-05.1,CH-05,Could I draw a card for them?,Yes. You can draw something and write a kind note inside.
+V0907,holiday,CH-05.1,CH-05,Is a card enough?,Yes. You can draw something and write a kind note inside.
+V0908,holiday,CH-05.1,CH-05,Can my gift just be a card?,Yes. You can draw something and write a kind note inside.
+V0909,holiday,CH-05.1,CH-05,Could I make a card instead?,Yes. You can draw something and write a kind note inside.
+V0910,holiday,HW-02.1,HW-02,Can I stay home?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0911,holiday,HW-02.1,HW-02,What can I do at home?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0912,holiday,HW-02.1,HW-02,Can we have fun without going out?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0913,holiday,HW-02.1,HW-02,Could we celebrate at home?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0914,holiday,HW-02.1,HW-02,Do I have to go out?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0915,holiday,HW-02.1,HW-02,Is staying home okay?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0916,holiday,HW-02.1,HW-02,What's something fun to do at home?,"You can stay home and make paper pumpkins, read a story, or play a game."
+V0917,holiday,HW-03.1,HW-03,Can I use old clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0918,holiday,HW-03.1,HW-03,Can I wear clothes I already have?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0919,holiday,HW-03.1,HW-03,Do I need to buy a costume?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0920,holiday,HW-03.1,HW-03,Do my clothes have to be new?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0921,holiday,HW-03.1,HW-03,What if I only have regular clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0922,holiday,HW-03.1,HW-03,Would my old clothes work?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0923,holiday,HW-03.1,HW-03,Can I make it from my own clothes?,"Yes. Pick things you can see and move in, then add a fun detail if you like."
+V0924,holiday,HW-04.1,HW-04,What do I say after?,"You can say, “Thank you!” before you go."
+V0925,holiday,HW-04.1,HW-04,How do I thank them?,"You can say, “Thank you!” before you go."
+V0926,holiday,HW-04.1,HW-04,What should I say to the person who gave me candy?,"You can say, “Thank you!” before you go."
+V0927,holiday,HW-04.1,HW-04,Should I say thank you?,"You can say, “Thank you!” before you go."
+V0928,holiday,HW-04.1,HW-04,How do I thank someone for candy?,"You can say, “Thank you!” before you go."
+V0929,holiday,HW-04.1,HW-04,How can I thank them for the treat?,"You can say, “Thank you!” before you go."
+V0930,holiday,HW-04.1,HW-04,What should I say after I get a treat?,"You can say, “Thank you!” before you go."
+V0931,life,EM-01.1,EM-01,Can I stay quiet?,You can be quiet for a while. I'll be here when you're ready.
+V0932,life,EM-01.1,EM-01,Do I have to talk?,You can be quiet for a while. I'll be here when you're ready.
+V0933,life,EM-01.1,EM-01,Is it okay not to say anything?,You can be quiet for a while. I'll be here when you're ready.
+V0934,life,EM-01.1,EM-01,Could I talk later?,You can be quiet for a while. I'll be here when you're ready.
+V0935,life,EM-01.1,EM-01,Can we be quiet for a while?,You can be quiet for a while. I'll be here when you're ready.
+V0936,life,EM-01.1,EM-01,Can we just sit together?,You can be quiet for a while. I'll be here when you're ready.
+V0937,life,EM-01.1,EM-01,Do I need to tell you now?,You can be quiet for a while. I'll be here when you're ready.
+V0938,life,EM-02.1,EM-02,What if I'm still angry?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0939,life,EM-02.1,EM-02,What if I still feel mad?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0940,life,EM-02.1,EM-02,What do I do if I can't calm down yet?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0941,life,EM-02.1,EM-02,I'm still mad. What can I do?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0942,life,EM-02.1,EM-02,Can I talk when I'm less mad?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0943,life,EM-02.1,EM-02,What if I need time to cool down?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0944,life,EM-02.1,EM-02,I'm still angry. Can I take a break?,Give yourself time. You can take a break and talk when your body feels calmer.
+V0945,life,EM-04.1,EM-04,How do I get ready?,Pick one small thing you can do now. We can think of the next step after that.
+V0946,life,EM-04.1,EM-04,What can I do first?,Pick one small thing you can do now. We can think of the next step after that.
+V0947,life,EM-04.1,EM-04,What's one thing I can do now?,Pick one small thing you can do now. We can think of the next step after that.
+V0948,life,EM-04.1,EM-04,Where do I start?,Pick one small thing you can do now. We can think of the next step after that.
+V0949,life,EM-04.1,EM-04,How can I take the first step?,Pick one small thing you can do now. We can think of the next step after that.
+V0950,life,EM-04.1,EM-04,What should I try first?,Pick one small thing you can do now. We can think of the next step after that.
+V0951,life,EM-04.1,EM-04,How can I start getting ready?,Pick one small thing you can do now. We can think of the next step after that.
+V0952,life,EM-07.1,EM-07,What if they say no?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0953,life,EM-07.1,EM-07,What if they won't let me play?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0954,life,EM-07.1,EM-07,What do I do if I still can't join?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0955,life,EM-07.1,EM-07,What if the game is full?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0956,life,EM-07.1,EM-07,What if they don't want me to join?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0957,life,EM-07.1,EM-07,What if they say I can't play?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0958,life,EM-07.1,EM-07,What if they won't include me?,That might hurt. You can ask someone else to play or do something you enjoy.
+V0959,life,EM-09.1,EM-09,Can I try again?,Yes. Try one small change and see how it goes.
+V0960,life,EM-09.1,EM-09,Should I start over?,Yes. Try one small change and see how it goes.
+V0961,life,EM-09.1,EM-09,Is it okay to try one more time?,Yes. Try one small change and see how it goes.
+V0962,life,EM-09.1,EM-09,Can I make a little change and try?,Yes. Try one small change and see how it goes.
+V0963,life,EM-09.1,EM-09,Can I take another shot at it?,Yes. Try one small change and see how it goes.
+V0964,life,EM-09.1,EM-09,Should I give it another go?,Yes. Try one small change and see how it goes.
+V0965,life,EM-09.1,EM-09,What if I want to try again?,Yes. Try one small change and see how it goes.
+V0966,science,SC-01.1,SC-01,Where does it go?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0967,science,SC-01.1,SC-01,Where does the water go?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0968,science,SC-01.1,SC-01,What happens to it when it hits the ground?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0969,science,SC-01.1,SC-01,Does it all go into the ground?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0970,science,SC-01.1,SC-01,Where does rain go after it falls?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0971,science,SC-01.1,SC-01,What happens after the rain lands?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0972,science,SC-01.1,SC-01,Where does rainwater end up?,"Some soaks into the ground. Some flows into streams, and some goes back into the air."
+V0973,science,SC-05.1,SC-05,Why do I see it first?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0974,science,SC-05.1,SC-05,Why do I see the flash first?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0975,science,SC-05.1,SC-05,Why does the lightning come before the thunder?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0976,science,SC-05.1,SC-05,Why does the sound take longer?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0977,science,SC-05.1,SC-05,Why don't I see and hear them together?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0978,science,SC-05.1,SC-05,Why do I hear thunder later?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0979,science,SC-05.1,SC-05,Why is the flash faster?,"Light reaches you faster than sound, so you see the flash before you hear the thunder."
+V0980,science,SC-08.1,SC-08,Why does it look so big?,The Sun looks big because it's much closer to Earth than other stars.
+V0981,science,SC-08.1,SC-08,Why does it look bigger?,The Sun looks big because it's much closer to Earth than other stars.
+V0982,science,SC-08.1,SC-08,Does it look big because it's near us?,The Sun looks big because it's much closer to Earth than other stars.
+V0983,science,SC-08.1,SC-08,What makes it look bigger than other stars?,The Sun looks big because it's much closer to Earth than other stars.
+V0984,science,SC-08.1,SC-08,How come it looks huge?,The Sun looks big because it's much closer to Earth than other stars.
+V0985,science,SC-08.1,SC-08,Why doesn't it look like a little dot?,The Sun looks big because it's much closer to Earth than other stars.
+V0986,science,SC-08.1,SC-08,Why does the Sun look bigger than the other stars?,The Sun looks big because it's much closer to Earth than other stars.
+V0987,science,SC-09.1,SC-09,Why does it change shape?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0988,science,SC-09.1,SC-09,Why does it look different?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0989,science,SC-09.1,SC-09,Why is the Moon sometimes a crescent?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0990,science,SC-09.1,SC-09,Why do I only see part of the Moon?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0991,science,SC-09.1,SC-09,Why doesn't the Moon look round every night?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0992,science,SC-09.1,SC-09,Why do we see different bits lit up?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0993,science,SC-09.1,SC-09,Why is it a different shape tonight?,"As the Moon goes around Earth, we see different amounts of its sunlit side."
+V0994,science,SC-14.1,SC-14,Why does it need light?,"Plants use light to make sugar, which gives them energy to grow."
+V0995,science,SC-14.1,SC-14,What is the light for?,"Plants use light to make sugar, which gives them energy to grow."
+V0996,science,SC-14.1,SC-14,How does light help it grow?,"Plants use light to make sugar, which gives them energy to grow."
+V0997,science,SC-14.1,SC-14,Does a plant use light to make food?,"Plants use light to make sugar, which gives them energy to grow."
+V0998,science,SC-14.1,SC-14,What does it do with light?,"Plants use light to make sugar, which gives them energy to grow."
+V0999,science,SC-14.1,SC-14,Why do plants need sunlight?,"Plants use light to make sugar, which gives them energy to grow."
+V1000,science,SC-14.1,SC-14,Why do we put it near light?,"Plants use light to make sugar, which gives them energy to grow."

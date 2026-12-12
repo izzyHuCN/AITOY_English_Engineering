@@ -1,4 +1,19 @@
-# AITOY 二代英文玩偶
+# AITOY · 二代英文玩偶 / Offline English companion
+
+**协作者从这里开始 · [Start here](START_HERE.md)**　|　[AI instructions](AGENTS.md)　|　[录音 / Record](recording/README.md)
+
+**外部同事只需组织录音，词表和 2,000 组问答已备好。** 下载本分支完整 ZIP，解压后打开 recording/start.cmd。不要把声音传到 GitHub。
+**Recording only.** Download this branch, unzip and open recording/start.cmd. No editing, coding or PR required. Return voices privately.
+
+[2,000 句表格 / Full CSV](corpus/recording_2000.csv) · [JSONL](corpus/recording_2000.jsonl) · [新增词表 / Vocabulary](corpus/words.csv) · [200 个新增意图 / New intents](knowledge/new_intents.csv)
+
+- [冻结千句 CSV](corpus/base.csv) · [JSONL](corpus/base.jsonl) · [Frequency / 词频](knowledge/frequency.csv) · [Intent graph / 意图](knowledge/intents.jsonl)
+- [录音版说明 / Recording edition](project/recording-release.md) · [内部审核 / Internal review](collaboration/review.md)
+- [最新技术记录 / Engineering through 014](project/status.md) · [CTC & paired sampling](evaluation/reference.py)
+
+## 早期工程资料 · Earlier engineering snapshot
+
+以下资料保留原时间点的实现。当前协作以 START_HERE 为准。Use the links above for current collaboration.
 
 这是离线英文样机的研发交接资料。设备支持故事和音乐播放，正在验证语音点播及圣诞、万圣、科普和情绪陪伴。
 目标市场为英语地区，产品面向 3–9 岁儿童。现有样机测试以 6–9 岁为主。
