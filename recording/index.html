@@ -1,0 +1,72 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AITOY · Voice session</title>
+<style>body{background:#f6f4ed;color:#17342f;font:17px/1.6 system-ui;margin:8vh auto;padding:0 5%;max-width:720px}main{background:white;padding:6%;border-radius:20px}button{border:0;border-radius:12px;background:#146658;color:white;font:inherit;padding:12px;margin:4px;cursor:pointer}button:disabled{opacity:.38}h1{font-size:clamp(26px,5vw,39px)}progress,audio{width:100%;accent-color:#146658}#msg{color:#943719}small{letter-spacing:.04em}</style>
+<small>AITOY　/　LOCAL RECORDING　·　仅本机保存</small>
+<p id="tag"></p><progress id="bar"></progress><main>
+<p>自然朗读下方英文，只读一句。Read only this line in your normal voice.</p>
+<h1 id="q"></h1><button id="go" disabled>开始录音 · Record</button><button id="stop" disabled>停止 · Stop</button>
+<p id="msg" role="status"></p><audio id="player" controls></audio>
+<p><button id="ok" disabled>读对了 · Save</button><button id="retry" disabled>重录 · Retry</button></p></main>
+<p><button id="pack">打包进度 · Export ZIP</button></p>
+<p>原始尝试和重录均留在本机。只通过约定的私密渠道返还 ZIP。All saved attempts stay local. Keep the ZIP off GitHub.</p>
+<script>
+const $=s=>document.getElementById(s),key='TOKEN_KEY'
+let state,rec,stream,timer,ctx,blob,url
+async function post(path,body,accept=false){
+ const r=await fetch(path,{method:'POST',body,headers:{'X-Key':key,'X-Accept':accept?'yes':'no'}})
+ const data=await r.json()
+ if(!r.ok)throw Error(data.error||'Reload / 请刷新')
+ return data
+}
+async function refresh(){
+ state=await (await fetch('/queue')).json()
+ const n=state.total-state.items.length
+ $('tag').textContent=[state.code,state.version,n+' / '+state.total,state.items[0]?.id].join('　')
+ $('bar').max=state.total;$('bar').value=n
+ $('q').textContent=state.items[0]?.q||'完成！Done. Export ZIP below.'
+ $('go').disabled=!state.items.length
+}
+function wav(samples){
+ let buf=new ArrayBuffer(44+2*samples.length),v=new DataView(buf)
+ function str(i,t){[...t].forEach((s,j)=>v.setUint8(i+j,s.charCodeAt(0)))}
+ function u(i,x){v.setUint32(i,x,true)}
+ str(0,'RIFF');u(4,buf.byteLength-8);str(8,'WAVEfmt ');u(16,16);u(20,65537);u(24,16000);u(28,32000);u(32,1048578);str(36,'data');u(40,buf.byteLength-44)
+ samples.forEach((x,i)=>v.setInt16(44+i*2,Math.max(-32768,Math.min(32767,Math.round(x*32768))),true))
+ return new Blob([buf],{type:'audio/wav'})
+}
+function fail(e){$('msg').textContent=String(e);stream?.getTracks().forEach(t=>t.stop());$('go').disabled=false}
+$('go').onclick=async()=>{
+ $('go').disabled=true;$('msg').textContent='准备中 · Preparing'
+ try{
+ ctx??=new AudioContext();await ctx.resume()
+ stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,autoGainControl:false,noiseSuppression:false,echoCancellation:false}})
+ let chunks=[];rec=new MediaRecorder(stream)
+ rec.ondataavailable=e=>chunks.push(e.data)
+ rec.onstop=async()=>{
+ clearTimeout(timer);stream.getTracks().forEach(t=>t.stop());$('stop').disabled=true
+ try{
+ const decoded=await ctx.decodeAudioData(await new Blob(chunks).arrayBuffer())
+ const off=new OfflineAudioContext(1,Math.ceil(decoded.duration*16000),16000),src=off.createBufferSource()
+ src.buffer=decoded;src.connect(off.destination);src.start()
+ blob=wav((await off.startRendering()).getChannelData(0))
+ if(url)URL.revokeObjectURL(url)
+ $('player').src=url=URL.createObjectURL(blob);$('msg').textContent='请回听 · Listen before saving'
+ $('ok').disabled=$('retry').disabled=false
+ }catch(e){fail(e)}
+ }
+ rec.start();$('msg').textContent='● 正在录音 · Recording';$('stop').disabled=false
+ timer=setTimeout(()=>$('stop').click(),11000)
+ }catch(e){fail(e)}
+}
+$('stop').onclick=()=>{if(rec.state==='recording')rec.stop()}
+async function save(yes){
+ $('ok').disabled=$('retry').disabled=true
+ try{
+ const r=await post('/save/'+state.items[0].id,blob,yes)
+ $('msg').textContent=r.accepted?'已保存 · Saved':r.flags.join(' · ')+' 请重录 · Retry'
+ $('player').removeAttribute('src');await refresh()
+ }catch(e){fail(e)}
+}
+$('ok').onclick=()=>save(true);$('retry').onclick=()=>save(false)
+$('pack').onclick=async()=>{try{let x=await post('/pack');$('msg').textContent='用户主目录 / Home → AITOY-local → '+x.name}catch(e){$('msg').textContent=e}}
+refresh().catch(fail)
+</script></html>

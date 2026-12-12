@@ -1,0 +1,236 @@
+﻿topic_en,intent,phrase,df,top_intent,example_v,contrast_intent,contrast_v,scope
+holiday,,christmas trees,14,CH-04,V0067,,,topic
+holiday,,christmas carol,11,CH-07,V0128,,,topic
+holiday,,halloween costume,8,HW-03,V0193,,,topic
+holiday,,celebrate christmas,8,CH-02,V0024,CH-01,V0006,topic
+holiday,,christmas stories,7,CH-03,V0050,,,topic
+holiday,,jack o lantern,7,HW-05,V0226,,,topic
+holiday,,christmas gift,6,CH-05,V0089,,,topic
+holiday,,christmas tree,6,CH-04,V0068,,,topic
+emotion,,bad dream,8,EM-14,V0543,,,topic
+emotion,,say sorry,6,EM-10,V0463,,,topic
+emotion,,feel sad,6,EM-01,V0263,EM-08,V0429,topic
+emotion,,feel angry,4,EM-02,V0288,,,topic
+emotion,,feel calmer,4,EM-11,V0484,,,topic
+emotion,,feel lonely,4,EM-05,V0357,,,topic
+emotion,,quiet time,4,EM-12,V0504,,,topic
+emotion,,feel like,4,EM-01,V0268,EM-05,V0364,topic
+science,,ice float,10,SC-11,V0748,,,topic
+science,,fish breathe,9,SC-16,V0843,,,topic
+science,,breathe in water,5,SC-16,V0845,,,topic
+science,,magnet stick,5,SC-12,V0768,,,topic
+science,,cloud made,4,SC-02,V0589,,,topic
+science,,clouds made,4,SC-02,V0582,,,topic
+science,,little plant,4,SC-14,V0810,,,topic
+science,,makes the moon,4,SC-09,V0718,,,topic
+holiday,CH-01,christmas fall,4,CH-01,V0008,,,intent
+holiday,CH-01,christmas this year,4,CH-01,V0005,,,intent
+holiday,CH-01,date is christmas,3,CH-01,V0011,,,intent
+holiday,CH-01,day is christmas,3,CH-01,V0002,,,intent
+holiday,CH-01.1,always that day,1,CH-01.1,V0882,,,intent
+holiday,CH-01.1,celebrate on the same,1,CH-01.1,V0886,,,intent
+holiday,CH-01.1,christmas be in january,1,CH-01.1,V0884,,,intent
+holiday,CH-01.1,christmas on the same,1,CH-01.1,V0887,,,intent
+holiday,CH-02,spend christmas,4,CH-02,V0027,,,intent
+holiday,CH-02,celebrate christmas,8,CH-02,V0024,CH-01,V0006,intent
+holiday,CH-02,spend christmas day,3,CH-02,V0027,,,intent
+holiday,CH-02,together at christmas,3,CH-02,V0033,,,intent
+holiday,CH-02.1,else that day,1,CH-02.1,V0891,,,intent
+holiday,CH-02.1,family doesnt celebrate,1,CH-02.1,V0892,,,intent
+holiday,CH-02.1,family doesnt celebrate christmas,1,CH-02.1,V0892,,,intent
+holiday,CH-02.1,need to join,1,CH-02.1,V0893,,,intent
+holiday,CH-03,christmas stories,7,CH-03,V0050,,,intent
+holiday,CH-03,father christmas,5,CH-03,V0048,,,intent
+holiday,CH-03,santa claus,5,CH-03,V0047,,,intent
+holiday,CH-03,brings gifts,2,CH-03,V0053,,,intent
+holiday,CH-04,christmas trees,14,CH-04,V0067,,,intent
+holiday,CH-04,christmas tree,6,CH-04,V0068,,,intent
+holiday,CH-04,decorate christmas,3,CH-04,V0072,,,intent
+holiday,CH-04,decorate christmas trees,3,CH-04,V0072,,,intent
+holiday,CH-04.1,add little,1,CH-04.1,V0901,,,intent
+holiday,CH-04.1,add little lights,1,CH-04.1,V0901,,,intent
+holiday,CH-04.1,little lights,1,CH-04.1,V0901,,,intent
+holiday,CH-04.1,need lights,1,CH-04.1,V0898,,,intent
+holiday,CH-05,christmas gift,6,CH-05,V0089,,,intent
+holiday,CH-05,christmas present,5,CH-05,V0090,,,intent
+holiday,CH-05,gift for christmas,2,CH-05,V0099,,,intent
+holiday,CH-05,give as a christmas,2,CH-05,V0098,,,intent
+holiday,CH-05.1,make a card,2,CH-05.1,V0903,,,intent
+holiday,CH-06,merry christmas,4,CH-06,V0111,,,intent
+holiday,CH-06,christmas greeting,3,CH-06,V0112,,,intent
+holiday,CH-06,wish someone a merry,3,CH-06,V0111,,,intent
+holiday,CH-06,happy christmas,2,CH-06,V0119,,,intent
+holiday,CH-07,christmas carol,11,CH-07,V0128,,,intent
+holiday,CH-07,christmas carols,4,CH-07,V0129,,,intent
+holiday,CH-07,sing at christmas,4,CH-07,V0131,,,intent
+holiday,CH-07,people call,2,CH-07,V0132,,,intent
+holiday,HW-01,halloween fall,4,HW-01,V0155,,,intent
+holiday,HW-01,halloween this year,4,HW-01,V0153,,,intent
+holiday,HW-01,date is halloween,3,HW-01,V0159,,,intent
+holiday,HW-01,day is halloween,3,HW-01,V0150,,,intent
+holiday,HW-02,celebrate halloween,6,HW-02,V0172,HW-01,V0154,intent
+holiday,HW-02,usually do on halloween,3,HW-02,V0179,,,intent
+holiday,HW-02,fun for halloween,2,HW-02,V0176,,,intent
+holiday,HW-02,halloween traditions,2,HW-02,V0174,,,intent
+holiday,HW-02.1,celebrate at home,1,HW-02.1,V0913,,,intent
+holiday,HW-02.1,fun without going,1,HW-02.1,V0912,,,intent
+holiday,HW-02.1,home okay,1,HW-02.1,V0915,,,intent
+holiday,HW-02.1,stay home,1,HW-02.1,V0910,,,intent
+holiday,HW-03,halloween costume,8,HW-03,V0193,,,intent
+holiday,HW-03,dress up for halloween,3,HW-03,V0194,,,intent
+holiday,HW-03,kind of halloween,2,HW-03,V0196,,,intent
+holiday,HW-03,kind of halloween costume,2,HW-03,V0196,,,intent
+holiday,HW-03.1,old clothes,2,HW-03.1,V0917,,,intent
+holiday,HW-04,trick or treating,6,HW-04,V0209,,,intent
+holiday,HW-04,ask for candy,3,HW-04,V0212,,,intent
+holiday,HW-04,ask for treats,3,HW-04,V0221,,,intent
+holiday,HW-04,treats on halloween,3,HW-04,V0213,,,intent
+holiday,HW-04.1,gave me candy,1,HW-04.1,V0926,,,intent
+holiday,HW-04.1,get a treat,1,HW-04.1,V0930,,,intent
+holiday,HW-04.1,person who gave,1,HW-04.1,V0926,,,intent
+holiday,HW-04.1,say after i get,1,HW-04.1,V0930,,,intent
+holiday,HW-05,jack o lantern,7,HW-05,V0226,,,intent
+holiday,HW-05,pumpkin lantern,4,HW-05,V0227,,,intent
+holiday,HW-05,halloween pumpkin,3,HW-05,V0231,,,intent
+holiday,HW-05,halloween pumpkin called,2,HW-05,V0231,,,intent
+holiday,HW-06,halloween costumes,2,HW-06,V0259,,,intent
+holiday,HW-06,halloween decorations,2,HW-06,V0253,,,intent
+holiday,HW-06,halloween party,2,HW-06,V0258,,,intent
+holiday,HW-06,halloween scares,2,HW-06,V0245,,,intent
+emotion,EM-01,feel sad,6,EM-01,V0263,EM-08,V0429,intent
+emotion,EM-01,bit sad,2,EM-01,V0269,,,intent
+emotion,EM-01,feeling sad,2,EM-01,V0266,,,intent
+emotion,EM-01,sad today,2,EM-01,V0266,,,intent
+emotion,EM-01.1,need to tell,1,EM-01.1,V0937,,,intent
+emotion,EM-01.1,okay not to say,1,EM-01.1,V0933,,,intent
+emotion,EM-01.1,sit together,1,EM-01.1,V0936,,,intent
+emotion,EM-01.1,stay quiet,1,EM-01.1,V0931,,,intent
+emotion,EM-02,feel angry,4,EM-02,V0288,,,intent
+emotion,EM-02,angry today,2,EM-02,V0297,,,intent
+emotion,EM-02.1,angry can i take,1,EM-02.1,V0944,,,intent
+emotion,EM-02.1,calm down yet,1,EM-02.1,V0940,,,intent
+emotion,EM-02.1,need time,1,EM-02.1,V0943,,,intent
+emotion,EM-02.1,need time to cool,1,EM-02.1,V0943,,,intent
+emotion,EM-03,feel afraid,3,EM-03,V0317,,,intent
+emotion,EM-03,afraid right,2,EM-03,V0318,,,intent
+emotion,EM-03,bit scared,2,EM-03,V0321,,,intent
+emotion,EM-03,feel scared,4,EM-03,V0312,EM-14,V0554,intent
+emotion,EM-04,feel nervous,3,EM-04,V0335,,,intent
+emotion,EM-04,bit worried,2,EM-04,V0349,,,intent
+emotion,EM-04,feel worried,2,EM-04,V0339,,,intent
+emotion,EM-04,worried today,2,EM-04,V0343,,,intent
+emotion,EM-04.1,first step,1,EM-04.1,V0949,,,intent
+emotion,EM-04.1,get ready,1,EM-04.1,V0945,,,intent
+emotion,EM-04.1,getting ready,1,EM-04.1,V0951,,,intent
+emotion,EM-04.1,one thing,1,EM-04.1,V0947,,,intent
+emotion,EM-05,feel lonely,4,EM-05,V0357,,,intent
+emotion,EM-05,alone today,2,EM-05,V0375,,,intent
+emotion,EM-05,feel all alone,2,EM-05,V0360,,,intent
+emotion,EM-05,lonely today,2,EM-05,V0368,,,intent
+emotion,EM-06,feel happy,2,EM-06,V0381,,,intent
+emotion,EM-06,made me smile,2,EM-06,V0384,,,intent
+emotion,EM-06,happy today,3,EM-06,V0394,EM-01,V0271,intent
+emotion,EM-07,friends started,2,EM-07,V0411,,,intent
+emotion,EM-07,friends started playing,2,EM-07,V0411,,,intent
+emotion,EM-07,started playing,2,EM-07,V0411,,,intent
+emotion,EM-07.1,game is full,1,EM-07.1,V0955,,,intent
+emotion,EM-07.1,say i cant play,1,EM-07.1,V0957,,,intent
+emotion,EM-07.1,want me to join,1,EM-07.1,V0956,,,intent
+emotion,EM-08,miss my friend,3,EM-08,V0422,,,intent
+emotion,EM-08,miss my family,2,EM-08,V0423,,,intent
+emotion,EM-09,made a mistake,3,EM-09,V0443,,,intent
+emotion,EM-09,feel bad,2,EM-09,V0447,,,intent
+emotion,EM-09.1,change and try,1,EM-09.1,V0962,,,intent
+emotion,EM-09.1,give it another go,1,EM-09.1,V0964,,,intent
+emotion,EM-09.1,little change,1,EM-09.1,V0962,,,intent
+emotion,EM-09.1,little change and try,1,EM-09.1,V0962,,,intent
+emotion,EM-10,say sorry,6,EM-10,V0463,,,intent
+emotion,EM-10,say im sorry,2,EM-10,V0476,,,intent
+emotion,EM-10,use when i apologize,2,EM-10,V0472,,,intent
+emotion,EM-10,words to use,2,EM-10,V0472,,,intent
+emotion,EM-11,feel calmer,4,EM-11,V0484,,,intent
+emotion,EM-11,help me calm,2,EM-11,V0488,,,intent
+emotion,EM-12,quiet time,4,EM-12,V0504,,,intent
+emotion,EM-13,calling me names,2,EM-13,V0525,,,intent
+emotion,EM-13,keeps calling,2,EM-13,V0525,,,intent
+emotion,EM-13,kid keeps,2,EM-13,V0534,,,intent
+emotion,EM-14,bad dream,8,EM-14,V0543,,,intent
+emotion,EM-14,last night,3,EM-14,V0552,,,intent
+emotion,EM-14,dream last,2,EM-14,V0552,,,intent
+emotion,EM-14,dream last night,2,EM-14,V0552,,,intent
+science,SC-01,rain come,3,SC-01,V0564,,,intent
+science,SC-01,makes rain,2,SC-01,V0570,,,intent
+science,SC-01.1,go after it falls,1,SC-01.1,V0970,,,intent
+science,SC-01.1,go into the ground,1,SC-01.1,V0969,,,intent
+science,SC-01.1,happens after the rain,1,SC-01.1,V0971,,,intent
+science,SC-01.1,hits the ground,1,SC-01.1,V0968,,,intent
+science,SC-02,cloud made,4,SC-02,V0589,,,intent
+science,SC-02,clouds made,4,SC-02,V0582,,,intent
+science,SC-02,inside a cloud,2,SC-02,V0583,,,intent
+science,SC-02,made of water,2,SC-02,V0589,,,intent
+science,SC-03,snowflakes form,3,SC-03,V0608,,,intent
+science,SC-03,snow come,2,SC-03,V0603,,,intent
+science,SC-03,snow form,2,SC-03,V0602,,,intent
+science,SC-03,snowflakes come,2,SC-03,V0606,,,intent
+science,SC-04,air move,2,SC-04,V0627,,,intent
+science,SC-04,makes the wind,2,SC-04,V0622,,,intent
+science,SC-04,wind blow,2,SC-04,V0622,,,intent
+science,SC-05,lightning make,3,SC-05,V0643,,,intent
+science,SC-05,thunder noise,2,SC-05,V0649,,,intent
+science,SC-05,hear thunder,3,SC-05,V0641,SC-05.1,V0978,intent
+science,SC-05.1,come before the thunder,1,SC-05.1,V0975,,,intent
+science,SC-05.1,flash faster,1,SC-05.1,V0979,,,intent
+science,SC-05.1,flash first,1,SC-05.1,V0974,,,intent
+science,SC-05.1,hear them together,1,SC-05.1,V0977,,,intent
+science,SC-06,blue color,3,SC-06,V0664,,,intent
+science,SC-06,look blue,3,SC-06,V0660,,,intent
+science,SC-06,makes the sky,3,SC-06,V0660,,,intent
+science,SC-06,sky blue,3,SC-06,V0659,,,intent
+science,SC-07,get dark,3,SC-07,V0675,,,intent
+science,SC-07,dark at night,2,SC-07,V0675,,,intent
+science,SC-07,darkness at night,2,SC-07,V0684,,,intent
+science,SC-07,day and night,2,SC-07,V0676,,,intent
+science,SC-08,sun a star,4,SC-08,V0693,,,intent
+science,SC-08,nearest star,2,SC-08,V0697,,,intent
+science,SC-08,star like,2,SC-08,V0698,,,intent
+science,SC-08,star to earth,2,SC-08,V0697,,,intent
+science,SC-08.1,look bigger,3,SC-08.1,V0981,,,intent
+science,SC-09,makes the moon,4,SC-09,V0718,,,intent
+science,SC-09,moon shine,4,SC-09,V0713,,,intent
+science,SC-09,moon get,3,SC-09,V0723,,,intent
+science,SC-09,look bright,2,SC-09,V0721,,,intent
+science,SC-09.1,bits lit,1,SC-09.1,V0992,,,intent
+science,SC-09.1,change shape,1,SC-09.1,V0987,,,intent
+science,SC-09.1,different bits,1,SC-09.1,V0992,,,intent
+science,SC-09.1,different bits lit,1,SC-09.1,V0992,,,intent
+science,SC-10,make shadows,2,SC-10,V0736,,,intent
+science,SC-10,shadow come,2,SC-10,V0744,,,intent
+science,SC-10,shadow form,2,SC-10,V0742,,,intent
+science,SC-11,ice float,10,SC-11,V0748,,,intent
+science,SC-11,ice stay,3,SC-11,V0752,,,intent
+science,SC-11,float in a glass,2,SC-11,V0758,,,intent
+science,SC-11,float in my drink,2,SC-11,V0753,,,intent
+science,SC-12,magnet stick,5,SC-12,V0768,,,intent
+science,SC-12,magnets pull,3,SC-12,V0774,,,intent
+science,SC-12,magnets stick,3,SC-12,V0769,,,intent
+science,SC-12,magnet pull,2,SC-12,V0770,,,intent
+science,SC-13,come back,3,SC-13,V0790,,,intent
+science,SC-13,echo happen,2,SC-13,V0794,,,intent
+science,SC-14,little plant,4,SC-14,V0810,,,intent
+science,SC-14,plant grow,4,SC-14,V0810,,,intent
+science,SC-14,little plant grow,3,SC-14,V0810,,,intent
+science,SC-14,need to grow,3,SC-14,V0806,,,intent
+science,SC-14.1,help it grow,1,SC-14.1,V0996,,,intent
+science,SC-14.1,light help,1,SC-14.1,V0996,,,intent
+science,SC-14.1,light help it grow,1,SC-14.1,V0996,,,intent
+science,SC-14.1,light to make,1,SC-14.1,V0997,,,intent
+science,SC-15,bees look,2,SC-15,V0834,,,intent
+science,SC-15,bees visit,2,SC-15,V0825,,,intent
+science,SC-15,bees visit flowers,2,SC-15,V0825,,,intent
+science,SC-15,visit flowers,2,SC-15,V0825,,,intent
+science,SC-16,fish breathe,9,SC-16,V0843,,,intent
+science,SC-16,breathe in water,5,SC-16,V0845,,,intent
+science,SC-16,fish breathe in water,3,SC-16,V0845,,,intent
+science,SC-16,breathe underwater,2,SC-16,V0844,,,intent
+science,SC-17,get sweaty,2,SC-17,V0868,,,intent
+science,SC-17,sweat cool,2,SC-17,V0871,,,intent

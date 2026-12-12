@@ -1,0 +1,1000 @@
+{"id": "V0001", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When is Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0002", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day is Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0003", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What's the date of Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0004", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "I'd like to know when Christmas is.", "answer": "Christmas Day is December 25."}
+{"id": "V0005", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When do we have Christmas this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0006", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "Which day do we celebrate Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0007", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When does Christmas Day arrive?", "answer": "Christmas Day is December 25."}
+{"id": "V0008", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day does Christmas fall on this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0009", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "Tell me the day of Christmas.", "answer": "Christmas Day is December 25."}
+{"id": "V0010", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "In what month is Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0011", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What date is Christmas this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0012", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What date does Christmas fall on?", "answer": "Christmas Day is December 25."}
+{"id": "V0013", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When do we have Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0014", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When does Christmas Day come?", "answer": "Christmas Day is December 25."}
+{"id": "V0015", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What date is Christmas on?", "answer": "Christmas Day is December 25."}
+{"id": "V0016", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "When is Christmas this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0017", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day do we celebrate Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0018", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What date is Christmas?", "answer": "Christmas Day is December 25."}
+{"id": "V0019", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day is Christmas on?", "answer": "Christmas Day is December 25."}
+{"id": "V0020", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "Tell me the date of Christmas.", "answer": "Christmas Day is December 25."}
+{"id": "V0021", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day is Christmas this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0022", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What day does Christmas fall on?", "answer": "Christmas Day is December 25."}
+{"id": "V0023", "topic": "holiday", "intent": "CH-01", "parent": "", "question": "What date does Christmas fall on this year?", "answer": "Christmas Day is December 25."}
+{"id": "V0024", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How do people celebrate Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0025", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do people do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0026", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What can we do for Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0027", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How do families spend Christmas Day?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0028", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What are some Christmas traditions?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0029", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What happens on Christmas Day?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0030", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What are fun things to do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0031", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How can we celebrate Christmas as a family?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0032", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How might we spend Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0033", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do families do together at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0034", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do children usually do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0035", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How can we celebrate Christmas together?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0036", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How do people spend Christmas Day?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0037", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do people do to celebrate Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0038", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do families usually do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0039", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do children do together at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0040", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How do kids spend Christmas Day?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0041", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do people usually do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0042", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "How can we celebrate Christmas at home?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0043", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What do people do together at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0044", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What are simple things to do at Christmas?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0045", "topic": "holiday", "intent": "CH-02", "parent": "", "question": "What are common Christmas traditions?", "answer": "People may share a meal, sing, or spend time together. Every family has its own traditions."}
+{"id": "V0046", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Santa?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0047", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Santa Claus?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0048", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Father Christmas?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0049", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Tell me about Santa.", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0050", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What does Santa do in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0051", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What's the story about Santa Claus?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0052", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Is Father Christmas a character in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0053", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who brings gifts in stories about Christmas?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0054", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What is that Santa character?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0055", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is the person with the gifts in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0056", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Tell me about Father Christmas.", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0057", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Santa in the stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0058", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who brings gifts in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0059", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Father Christmas in the stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0060", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Is Santa a character in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0061", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What does Father Christmas do in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0062", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Tell me about Santa Claus.", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0063", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is Santa Claus in the stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0064", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What's the story about Santa?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0065", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "What does Santa Claus do in Christmas stories?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0066", "topic": "holiday", "intent": "CH-03", "parent": "", "question": "Who is that Santa character?", "answer": "He is a character in Christmas stories who brings gifts."}
+{"id": "V0067", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do people have Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0068", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do we put up a Christmas tree?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0069", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "What's a Christmas tree for?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0070", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why is there a tree at Christmas?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0071", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Tell me about Christmas trees.", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0072", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do families decorate Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0073", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "What's the point of a Christmas tree?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0074", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "How do people decorate their Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0075", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do some people put lights on a Christmas tree?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0076", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "What goes on a Christmas tree?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0077", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "What do people use a Christmas tree for?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0078", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do we keep Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0079", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "What are Christmas trees used for?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0080", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do families put up Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0081", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do people put up Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0082", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "How do people dress up their Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0083", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do people decorate Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0084", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do families keep Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0085", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do people keep Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0086", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do we decorate Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0087", "topic": "holiday", "intent": "CH-04", "parent": "", "question": "Why do we put up Christmas trees?", "answer": "A Christmas tree is a holiday decoration. Some families add lights and ornaments."}
+{"id": "V0088", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What can I give for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0089", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What is a good Christmas gift?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0090", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "Can I make a Christmas present?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0091", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "Do you have Christmas gift ideas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0092", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "Can I make someone something for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0093", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "How do I pick a Christmas gift?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0094", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What's a simple present for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0095", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "I need a Christmas gift idea.", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0096", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What could I make someone for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0097", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What can I make as a Christmas gift?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0098", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What can I give as a Christmas present?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0099", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What's a nice gift for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0100", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What should I make for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0101", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "I need a Christmas present idea.", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0102", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "How do I pick a Christmas present?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0103", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What should I give for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0104", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What's a simple gift for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0105", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What can I give as a Christmas gift?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0106", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What's a nice present for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0107", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What can I make as a Christmas present?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0108", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "What could I give someone for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0109", "topic": "holiday", "intent": "CH-05", "parent": "", "question": "Can I give someone something for Christmas?", "answer": "A card or something you make can be a lovely gift. Think of what the person likes."}
+{"id": "V0110", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What can I say at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0111", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How do I wish someone a Merry Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0112", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What's a Christmas greeting?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0113", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How do people send Christmas wishes?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0114", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What do people say to each other at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0115", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "Can I say happy holidays at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0116", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How should I greet someone at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0117", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "Is merry Christmas a greeting?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0118", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How can I write a Christmas greeting?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0119", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How do I wish my friend a happy Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0120", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What greeting can I use at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0121", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What can I write to wish someone a merry Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0122", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What words can I use at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0123", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How can I say a Christmas greeting?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0124", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How do I wish someone a happy Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0125", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "How should I welcome someone at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0126", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What can I say to wish someone a merry Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0127", "topic": "holiday", "intent": "CH-06", "parent": "", "question": "What can people say to each other at Christmas?", "answer": "You can say “Merry Christmas” or “Happy Holidays.”"}
+{"id": "V0128", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What is a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0129", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What are Christmas carols?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0130", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What is a Christmas song called?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0131", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What's the name for a song people sing at Christmas?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0132", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What do people call songs they sing at Christmas?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0133", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Are Christmas carols holiday songs?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0134", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Can you explain Christmas carols?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0135", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Are Christmas songs called carols?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0136", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What's the meaning of a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0137", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What are carols people sing at Christmas?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0138", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What turns a song into a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0139", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What do you mean by a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0140", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Explain what a Christmas carol is.", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0141", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What does Christmas carol mean?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0142", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What type of song is a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0143", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Tell me what a Christmas carol is.", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0144", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "Are Christmas carols songs?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0145", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What kind of song is a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0146", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What makes a song into a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0147", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What do people call music they sing at Christmas?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0148", "topic": "holiday", "intent": "CH-07", "parent": "", "question": "What's a Christmas carol?", "answer": "A Christmas carol is a song people sing at Christmas."}
+{"id": "V0149", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When is Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0150", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What day is Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0151", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What's the date of Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0152", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "Is Halloween always on the same date?", "answer": "Halloween is October 31."}
+{"id": "V0153", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When do we have Halloween this year?", "answer": "Halloween is October 31."}
+{"id": "V0154", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "Which day do we celebrate Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0155", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What day does Halloween fall on this year?", "answer": "Halloween is October 31."}
+{"id": "V0156", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When does Halloween arrive?", "answer": "Halloween is October 31."}
+{"id": "V0157", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "Tell me the day of Halloween.", "answer": "Halloween is October 31."}
+{"id": "V0158", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "In what month is Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0159", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What date is Halloween this year?", "answer": "Halloween is October 31."}
+{"id": "V0160", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What date does Halloween fall on?", "answer": "Halloween is October 31."}
+{"id": "V0161", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When do we have Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0162", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When does Halloween come?", "answer": "Halloween is October 31."}
+{"id": "V0163", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What date is Halloween on?", "answer": "Halloween is October 31."}
+{"id": "V0164", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "When is Halloween this year?", "answer": "Halloween is October 31."}
+{"id": "V0165", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What date is Halloween?", "answer": "Halloween is October 31."}
+{"id": "V0166", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What day is Halloween on?", "answer": "Halloween is October 31."}
+{"id": "V0167", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "Tell me the date of Halloween.", "answer": "Halloween is October 31."}
+{"id": "V0168", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What day is Halloween this year?", "answer": "Halloween is October 31."}
+{"id": "V0169", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What day does Halloween fall on?", "answer": "Halloween is October 31."}
+{"id": "V0170", "topic": "holiday", "intent": "HW-01", "parent": "", "question": "What date does Halloween fall on this year?", "answer": "Halloween is October 31."}
+{"id": "V0171", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What do people do on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0172", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How do we celebrate Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0173", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What can I do for Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0174", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What are some Halloween traditions?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0175", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What is a fun way to spend Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0176", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What activities are fun for Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0177", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How can we spend Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0178", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What happens on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0179", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What do families usually do on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0180", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What can we do as a family on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0181", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What can we do together on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0182", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What things are fun for Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0183", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What can we do at home on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0184", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How do families celebrate Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0185", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What do people usually do on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0186", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What do kids usually do on Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0187", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How do kids celebrate Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0188", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How do people celebrate Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0189", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "What are common Halloween traditions?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0190", "topic": "holiday", "intent": "HW-02", "parent": "", "question": "How can we celebrate Halloween?", "answer": "Some people dress up, decorate pumpkins, or go trick-or-treating. You can choose what sounds fun."}
+{"id": "V0191", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What can I wear for Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0192", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What should I be for Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0193", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "Can I make a Halloween costume?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0194", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "Do I need special clothes to dress up for Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0195", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "Can I dress up for Halloween in regular clothes?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0196", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What kind of Halloween costume can I wear?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0197", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What do I dress up as on Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0198", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "I need a comfortable Halloween costume.", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0199", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "How do I choose a Halloween costume?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0200", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What clothes should I wear on Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0201", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What can I use to make a Halloween costume?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0202", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "I need a simple Halloween costume.", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0203", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "Can I dress up for Halloween in clothes I have?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0204", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "How do I pick a Halloween costume?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0205", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What outfit should I wear on Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0206", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What could I dress up as for Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0207", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What could I wear for Halloween?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0208", "topic": "holiday", "intent": "HW-03", "parent": "", "question": "What kind of Halloween costume can I make?", "answer": "Pick a costume you like and can move in. Everyday clothes can work too."}
+{"id": "V0209", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What is trick-or-treating?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0210", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What does trick or treat mean?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0211", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "How do I ask for Halloween candy?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0212", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What's the Halloween game where kids ask for candy?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0213", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "How do people get treats on Halloween?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0214", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What do kids say when they ask for candy?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0215", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What should I say to ask for candy on Halloween?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0216", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What are kids doing when they say trick or treat?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0217", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What do we say when we go trick or treating?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0218", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "Why do people say trick or treat?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0219", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "How does trick or treating happen?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0220", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "How does trick or treating work?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0221", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "How do people ask for treats on Halloween?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0222", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What do kids say when they ask for treats?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0223", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What should I say to ask for treats on Halloween?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0224", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What does trick or treating mean?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0225", "topic": "holiday", "intent": "HW-04", "parent": "", "question": "What do we do when we go trick or treating?", "answer": "People dress up and ask for treats. You can say “Trick or treat!” and “Thank you.”"}
+{"id": "V0226", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What is a jack-o'-lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0227", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What is a pumpkin lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0228", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Why do people light Halloween pumpkins?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0229", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What's the name for a carved pumpkin with a light?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0230", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Is a pumpkin lantern the same as a jack o lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0231", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What is the carved Halloween pumpkin called?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0232", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Tell me about Halloween pumpkin lanterns.", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0233", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What do you call a pumpkin with a light inside?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0234", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What is that glowing pumpkin at Halloween?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0235", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Is a jack o lantern a lit pumpkin?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0236", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What does the inside of a jack o lantern have?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0237", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Tell me about jack o lanterns.", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0238", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What do people put inside a pumpkin lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0239", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What makes a pumpkin a jack o lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0240", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What is the glowing Halloween pumpkin called?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0241", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What's inside a pumpkin lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0242", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "Is a jack o lantern a pumpkin?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0243", "topic": "holiday", "intent": "HW-05", "parent": "", "question": "What's a jack o lantern?", "answer": "A jack-o'-lantern is a carved pumpkin with a light inside."}
+{"id": "V0244", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if Halloween is too scary?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0245", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Halloween scares me.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0246", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "I don't like scary costumes.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0247", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "I'm worried about Halloween.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0248", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Can I skip the scary parts of Halloween?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0249", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Do I have to do scary Halloween things?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0250", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "I don't want to do scary things on Halloween.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0251", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Halloween is too spooky for me.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0252", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What can I do if Halloween scares me?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0253", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween decorations are too spooky?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0254", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Halloween makes me nervous.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0255", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "I'm scared of Halloween.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0256", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "Halloween feels too scary.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0257", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "I'm nervous about Halloween.", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0258", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween party is too spooky?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0259", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween costumes are too scary?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0260", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween party is too scary?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0261", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween costumes are too spooky?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0262", "topic": "holiday", "intent": "HW-06", "parent": "", "question": "What if the Halloween decorations are too scary?", "answer": "You can skip the scary parts and pick something fun. Staying close to someone you trust can help."}
+{"id": "V0263", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0264", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0265", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel down.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0266", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm feeling sad today.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0267", "topic": "life", "intent": "EM-01", "parent": "", "question": "I could use some company. I feel sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0268", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel like crying.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0269", "topic": "life", "intent": "EM-01", "parent": "", "question": "I am a bit sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0270", "topic": "life", "intent": "EM-01", "parent": "", "question": "My feelings are hurt.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0271", "topic": "life", "intent": "EM-01", "parent": "", "question": "I don't feel very happy today.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0272", "topic": "life", "intent": "EM-01", "parent": "", "question": "Can we talk? I feel sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0273", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel sad right now.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0274", "topic": "life", "intent": "EM-01", "parent": "", "question": "I am sad today.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0275", "topic": "life", "intent": "EM-01", "parent": "", "question": "I am really sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0276", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel like having a cry.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0277", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm having a sad day.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0278", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm a little sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0279", "topic": "life", "intent": "EM-01", "parent": "", "question": "Today I feel sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0280", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel down today.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0281", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel a bit sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0282", "topic": "life", "intent": "EM-01", "parent": "", "question": "I feel really sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0283", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm feeling down.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0284", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm so sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0285", "topic": "life", "intent": "EM-01", "parent": "", "question": "I'm feeling sad.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0286", "topic": "life", "intent": "EM-01", "parent": "", "question": "Today I feel down.", "answer": "I'm here with you. Want to tell me what happened, or sit quietly for a bit?"}
+{"id": "V0287", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0288", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0289", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0290", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel really upset.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0291", "topic": "life", "intent": "EM-02", "parent": "", "question": "That made me so mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0292", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm having a hard time because I'm mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0293", "topic": "life", "intent": "EM-02", "parent": "", "question": "Something upset me.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0294", "topic": "life", "intent": "EM-02", "parent": "", "question": "I got upset and I'm still angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0295", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm mad right now.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0296", "topic": "life", "intent": "EM-02", "parent": "", "question": "I am really mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0297", "topic": "life", "intent": "EM-02", "parent": "", "question": "I am angry today.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0298", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel cross.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0299", "topic": "life", "intent": "EM-02", "parent": "", "question": "Something made me angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0300", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm getting angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0301", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm a bit mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0302", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel angry right now.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0303", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0304", "topic": "life", "intent": "EM-02", "parent": "", "question": "I am so angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0305", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel really annoyed.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0306", "topic": "life", "intent": "EM-02", "parent": "", "question": "I'm pretty angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0307", "topic": "life", "intent": "EM-02", "parent": "", "question": "Today I feel angry.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0308", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel angry today.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0309", "topic": "life", "intent": "EM-02", "parent": "", "question": "I feel really mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0310", "topic": "life", "intent": "EM-02", "parent": "", "question": "Something made me mad.", "answer": "That sounds hard. Take a moment, then tell me what made you feel that way."}
+{"id": "V0311", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0312", "topic": "life", "intent": "EM-03", "parent": "", "question": "I feel scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0313", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm afraid.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0314", "topic": "life", "intent": "EM-03", "parent": "", "question": "Something scared me.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0315", "topic": "life", "intent": "EM-03", "parent": "", "question": "That frightened me.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0316", "topic": "life", "intent": "EM-03", "parent": "", "question": "I got scared just now.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0317", "topic": "life", "intent": "EM-03", "parent": "", "question": "Something's making me feel afraid.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0318", "topic": "life", "intent": "EM-03", "parent": "", "question": "I feel afraid right now.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0319", "topic": "life", "intent": "EM-03", "parent": "", "question": "I still feel afraid.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0320", "topic": "life", "intent": "EM-03", "parent": "", "question": "Can we talk? I'm scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0321", "topic": "life", "intent": "EM-03", "parent": "", "question": "I am a bit scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0322", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm a little afraid.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0323", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm scared right now.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0324", "topic": "life", "intent": "EM-03", "parent": "", "question": "I feel frightened.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0325", "topic": "life", "intent": "EM-03", "parent": "", "question": "I am getting scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0326", "topic": "life", "intent": "EM-03", "parent": "", "question": "That scared me.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0327", "topic": "life", "intent": "EM-03", "parent": "", "question": "I am really scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0328", "topic": "life", "intent": "EM-03", "parent": "", "question": "I feel a bit scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0329", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm feeling scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0330", "topic": "life", "intent": "EM-03", "parent": "", "question": "I still feel scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0331", "topic": "life", "intent": "EM-03", "parent": "", "question": "I feel really scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0332", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm afraid right now.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0333", "topic": "life", "intent": "EM-03", "parent": "", "question": "I'm so scared.", "answer": "I'm here with you. Want to tell me what scared you or find someone you trust?"}
+{"id": "V0334", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm worried.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0335", "topic": "life", "intent": "EM-04", "parent": "", "question": "I feel nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0336", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0337", "topic": "life", "intent": "EM-04", "parent": "", "question": "I keep worrying.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0338", "topic": "life", "intent": "EM-04", "parent": "", "question": "Can we talk about what worries me?", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0339", "topic": "life", "intent": "EM-04", "parent": "", "question": "What should I do when I feel worried?", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0340", "topic": "life", "intent": "EM-04", "parent": "", "question": "Something is making me nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0341", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm worried about what might happen.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0342", "topic": "life", "intent": "EM-04", "parent": "", "question": "I keep thinking about tomorrow.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0343", "topic": "life", "intent": "EM-04", "parent": "", "question": "I feel worried today.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0344", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm feeling anxious.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0345", "topic": "life", "intent": "EM-04", "parent": "", "question": "I feel nervous about what's next.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0346", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm worried about tomorrow.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0347", "topic": "life", "intent": "EM-04", "parent": "", "question": "I can't stop worrying.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0348", "topic": "life", "intent": "EM-04", "parent": "", "question": "I can't stop feeling nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0349", "topic": "life", "intent": "EM-04", "parent": "", "question": "I am a bit worried.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0350", "topic": "life", "intent": "EM-04", "parent": "", "question": "Something is worrying me.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0351", "topic": "life", "intent": "EM-04", "parent": "", "question": "I am really nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0352", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm getting nervous.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0353", "topic": "life", "intent": "EM-04", "parent": "", "question": "I'm a little worried.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0354", "topic": "life", "intent": "EM-04", "parent": "", "question": "What should I do when I feel nervous?", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0355", "topic": "life", "intent": "EM-04", "parent": "", "question": "I am worried today.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0356", "topic": "life", "intent": "EM-04", "parent": "", "question": "I feel a bit worried.", "answer": "Waiting can feel hard. What part are you worried about?"}
+{"id": "V0357", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0358", "topic": "life", "intent": "EM-05", "parent": "", "question": "I'm lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0359", "topic": "life", "intent": "EM-05", "parent": "", "question": "I wish someone were here.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0360", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel all alone.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0361", "topic": "life", "intent": "EM-05", "parent": "", "question": "I wish I had some company.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0362", "topic": "life", "intent": "EM-05", "parent": "", "question": "I'm tired of being alone.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0363", "topic": "life", "intent": "EM-05", "parent": "", "question": "I would like someone to keep me company.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0364", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel like I'm all by myself.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0365", "topic": "life", "intent": "EM-05", "parent": "", "question": "Nobody is here and I feel lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0366", "topic": "life", "intent": "EM-05", "parent": "", "question": "I wish someone could sit with me.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0367", "topic": "life", "intent": "EM-05", "parent": "", "question": "I'm alone and lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0368", "topic": "life", "intent": "EM-05", "parent": "", "question": "I am lonely today.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0369", "topic": "life", "intent": "EM-05", "parent": "", "question": "I wish I had someone to talk to.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0370", "topic": "life", "intent": "EM-05", "parent": "", "question": "Can we talk? I feel lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0371", "topic": "life", "intent": "EM-05", "parent": "", "question": "I'm a little lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0372", "topic": "life", "intent": "EM-05", "parent": "", "question": "Today I feel alone.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0373", "topic": "life", "intent": "EM-05", "parent": "", "question": "I am really lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0374", "topic": "life", "intent": "EM-05", "parent": "", "question": "It feels lonely here.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0375", "topic": "life", "intent": "EM-05", "parent": "", "question": "I am all alone today.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0376", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel lonely today.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0377", "topic": "life", "intent": "EM-05", "parent": "", "question": "I'm feeling lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0378", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel really lonely.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0379", "topic": "life", "intent": "EM-05", "parent": "", "question": "I feel all alone today.", "answer": "Feeling alone can be hard. Want to talk or think of someone you could spend time with?"}
+{"id": "V0380", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm happy.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0381", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel happy.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0382", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm excited.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0383", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm really glad.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0384", "topic": "life", "intent": "EM-06", "parent": "", "question": "Something made me smile.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0385", "topic": "life", "intent": "EM-06", "parent": "", "question": "I have good news.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0386", "topic": "life", "intent": "EM-06", "parent": "", "question": "I want to tell you something good.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0387", "topic": "life", "intent": "EM-06", "parent": "", "question": "This is a happy day for me.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0388", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm happy about what happened.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0389", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel glad right now.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0390", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel really excited.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0391", "topic": "life", "intent": "EM-06", "parent": "", "question": "I am so glad.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0392", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm having a good day.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0393", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel great today.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0394", "topic": "life", "intent": "EM-06", "parent": "", "question": "I am happy today.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0395", "topic": "life", "intent": "EM-06", "parent": "", "question": "Today made me smile.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0396", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm feeling excited.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0397", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel so glad.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0398", "topic": "life", "intent": "EM-06", "parent": "", "question": "I'm really happy.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0399", "topic": "life", "intent": "EM-06", "parent": "", "question": "Something made me happy.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0400", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel excited right now.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0401", "topic": "life", "intent": "EM-06", "parent": "", "question": "I feel happy today.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0402", "topic": "life", "intent": "EM-06", "parent": "", "question": "I am really excited.", "answer": "I'm glad to hear that. What made you feel that way?"}
+{"id": "V0403", "topic": "life", "intent": "EM-07", "parent": "", "question": "They left me out.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0404", "topic": "life", "intent": "EM-07", "parent": "", "question": "I feel left out.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0405", "topic": "life", "intent": "EM-07", "parent": "", "question": "My friends won't let me play.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0406", "topic": "life", "intent": "EM-07", "parent": "", "question": "How can I join in?", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0407", "topic": "life", "intent": "EM-07", "parent": "", "question": "I didn't get to play with my friends.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0408", "topic": "life", "intent": "EM-07", "parent": "", "question": "Nobody asked me to join.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0409", "topic": "life", "intent": "EM-07", "parent": "", "question": "How do I ask if I can play with them?", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0410", "topic": "life", "intent": "EM-07", "parent": "", "question": "They let everyone in except me.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0411", "topic": "life", "intent": "EM-07", "parent": "", "question": "My friends started playing before I could join.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0412", "topic": "life", "intent": "EM-07", "parent": "", "question": "I want to play too.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0413", "topic": "life", "intent": "EM-07", "parent": "", "question": "I feel like nobody included me.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0414", "topic": "life", "intent": "EM-07", "parent": "", "question": "They didn't include me.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0415", "topic": "life", "intent": "EM-07", "parent": "", "question": "They won't play with me.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0416", "topic": "life", "intent": "EM-07", "parent": "", "question": "How can I get in the game?", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0417", "topic": "life", "intent": "EM-07", "parent": "", "question": "How can I ask to play too?", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0418", "topic": "life", "intent": "EM-07", "parent": "", "question": "They left me out of the game.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0419", "topic": "life", "intent": "EM-07", "parent": "", "question": "My friends started playing without me.", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0420", "topic": "life", "intent": "EM-07", "parent": "", "question": "How can I join the game?", "answer": "Being left out can hurt. You could try asking, “Can I play too?”"}
+{"id": "V0421", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss someone.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0422", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my friend.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0423", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my family.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0424", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss them.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0425", "topic": "life", "intent": "EM-08", "parent": "", "question": "I'm thinking about a friend I miss.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0426", "topic": "life", "intent": "EM-08", "parent": "", "question": "Being away from my family makes me miss them.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0427", "topic": "life", "intent": "EM-08", "parent": "", "question": "I wish my grandma were here.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0428", "topic": "life", "intent": "EM-08", "parent": "", "question": "I want to see my friend again.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0429", "topic": "life", "intent": "EM-08", "parent": "", "question": "I feel sad because I miss someone.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0430", "topic": "life", "intent": "EM-08", "parent": "", "question": "What can I do when I miss someone?", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0431", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my friend from school.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0432", "topic": "life", "intent": "EM-08", "parent": "", "question": "I really miss them.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0433", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my mom.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0434", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my dad.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0435", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my grandpa.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0436", "topic": "life", "intent": "EM-08", "parent": "", "question": "I really miss my friend.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0437", "topic": "life", "intent": "EM-08", "parent": "", "question": "I really miss my family.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0438", "topic": "life", "intent": "EM-08", "parent": "", "question": "I wish my family were here.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0439", "topic": "life", "intent": "EM-08", "parent": "", "question": "I'm thinking about someone I miss.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0440", "topic": "life", "intent": "EM-08", "parent": "", "question": "I wish my friend were here.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0441", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my grandma.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0442", "topic": "life", "intent": "EM-08", "parent": "", "question": "I miss my friends.", "answer": "Missing someone shows they matter to you. Want to tell me something you like about them?"}
+{"id": "V0443", "topic": "life", "intent": "EM-09", "parent": "", "question": "I made a mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0444", "topic": "life", "intent": "EM-09", "parent": "", "question": "I messed up.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0445", "topic": "life", "intent": "EM-09", "parent": "", "question": "What do I do if I make a mistake?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0446", "topic": "life", "intent": "EM-09", "parent": "", "question": "I got it wrong.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0447", "topic": "life", "intent": "EM-09", "parent": "", "question": "Things went wrong and I feel bad.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0448", "topic": "life", "intent": "EM-09", "parent": "", "question": "What can I do when I get something wrong?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0449", "topic": "life", "intent": "EM-09", "parent": "", "question": "I wish I could undo my mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0450", "topic": "life", "intent": "EM-09", "parent": "", "question": "Can you help me figure out what to do after a mistake?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0451", "topic": "life", "intent": "EM-09", "parent": "", "question": "What can I do after I mess up?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0452", "topic": "life", "intent": "EM-09", "parent": "", "question": "I did something wrong.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0453", "topic": "life", "intent": "EM-09", "parent": "", "question": "I feel bad about a mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0454", "topic": "life", "intent": "EM-09", "parent": "", "question": "I wish I hadn't made that mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0455", "topic": "life", "intent": "EM-09", "parent": "", "question": "What should I do about my mistake?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0456", "topic": "life", "intent": "EM-09", "parent": "", "question": "I messed up today.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0457", "topic": "life", "intent": "EM-09", "parent": "", "question": "What can I do after a mistake?", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0458", "topic": "life", "intent": "EM-09", "parent": "", "question": "I messed that up.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0459", "topic": "life", "intent": "EM-09", "parent": "", "question": "I made a little mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0460", "topic": "life", "intent": "EM-09", "parent": "", "question": "I made a mistake today.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0461", "topic": "life", "intent": "EM-09", "parent": "", "question": "I just made a mistake.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0462", "topic": "life", "intent": "EM-09", "parent": "", "question": "I messed it up.", "answer": "Mistakes happen. We can think about one thing you could do next."}
+{"id": "V0463", "topic": "life", "intent": "EM-10", "parent": "", "question": "How do I say sorry?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0464", "topic": "life", "intent": "EM-10", "parent": "", "question": "How can I apologize?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0465", "topic": "life", "intent": "EM-10", "parent": "", "question": "What should I say after I hurt someone?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0466", "topic": "life", "intent": "EM-10", "parent": "", "question": "I want to tell someone I'm sorry.", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0467", "topic": "life", "intent": "EM-10", "parent": "", "question": "What do you say when you want to apologize?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0468", "topic": "life", "intent": "EM-10", "parent": "", "question": "How do I make a real apology?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0469", "topic": "life", "intent": "EM-10", "parent": "", "question": "I hurt my friend's feelings. How do I say sorry?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0470", "topic": "life", "intent": "EM-10", "parent": "", "question": "How can I say sorry to someone I hurt?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0471", "topic": "life", "intent": "EM-10", "parent": "", "question": "I need to say sorry.", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0472", "topic": "life", "intent": "EM-10", "parent": "", "question": "What are kind words to use when I apologize?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0473", "topic": "life", "intent": "EM-10", "parent": "", "question": "What should I say to make an apology?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0474", "topic": "life", "intent": "EM-10", "parent": "", "question": "How can I say sorry to a friend?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0475", "topic": "life", "intent": "EM-10", "parent": "", "question": "How do I start an apology?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0476", "topic": "life", "intent": "EM-10", "parent": "", "question": "How can I say I'm sorry?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0477", "topic": "life", "intent": "EM-10", "parent": "", "question": "How do I give an apology?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0478", "topic": "life", "intent": "EM-10", "parent": "", "question": "What should I say to apologize?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0479", "topic": "life", "intent": "EM-10", "parent": "", "question": "How do I say I'm sorry?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0480", "topic": "life", "intent": "EM-10", "parent": "", "question": "What are good words to use when I apologize?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0481", "topic": "life", "intent": "EM-10", "parent": "", "question": "How can I say sorry to my friend?", "answer": "Say what you're sorry for. You can ask what would help make things better."}
+{"id": "V0482", "topic": "life", "intent": "EM-11", "parent": "", "question": "How can I calm down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0483", "topic": "life", "intent": "EM-11", "parent": "", "question": "I need to calm down.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0484", "topic": "life", "intent": "EM-11", "parent": "", "question": "How can I feel calmer?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0485", "topic": "life", "intent": "EM-11", "parent": "", "question": "What can I try when I'm worked up?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0486", "topic": "life", "intent": "EM-11", "parent": "", "question": "Can you help me settle down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0487", "topic": "life", "intent": "EM-11", "parent": "", "question": "What helps when I can't calm down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0488", "topic": "life", "intent": "EM-11", "parent": "", "question": "Can we do something to help me calm down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0489", "topic": "life", "intent": "EM-11", "parent": "", "question": "How can I take a moment to calm myself?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0490", "topic": "life", "intent": "EM-11", "parent": "", "question": "I want to feel more calm.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0491", "topic": "life", "intent": "EM-11", "parent": "", "question": "How do I get a little calmer?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0492", "topic": "life", "intent": "EM-11", "parent": "", "question": "What can I do to settle down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0493", "topic": "life", "intent": "EM-11", "parent": "", "question": "Can you help me feel calmer?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0494", "topic": "life", "intent": "EM-11", "parent": "", "question": "I need to feel calmer.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0495", "topic": "life", "intent": "EM-11", "parent": "", "question": "I would like to calm down.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0496", "topic": "life", "intent": "EM-11", "parent": "", "question": "How do I get calm?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0497", "topic": "life", "intent": "EM-11", "parent": "", "question": "What can I do to feel calmer?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0498", "topic": "life", "intent": "EM-11", "parent": "", "question": "I need help calming down.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0499", "topic": "life", "intent": "EM-11", "parent": "", "question": "I want to calm down.", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0500", "topic": "life", "intent": "EM-11", "parent": "", "question": "Can you help me calm down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0501", "topic": "life", "intent": "EM-11", "parent": "", "question": "What can I do to calm down?", "answer": "Try one slow breath, or find a quiet spot. We can take it one step at a time."}
+{"id": "V0502", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want to be alone.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0503", "topic": "life", "intent": "EM-12", "parent": "", "question": "I need some space.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0504", "topic": "life", "intent": "EM-12", "parent": "", "question": "Can I have some quiet time?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0505", "topic": "life", "intent": "EM-12", "parent": "", "question": "I'd like a little time by myself.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0506", "topic": "life", "intent": "EM-12", "parent": "", "question": "How do I ask for a moment alone?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0507", "topic": "life", "intent": "EM-12", "parent": "", "question": "I need a break from talking.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0508", "topic": "life", "intent": "EM-12", "parent": "", "question": "Can I sit by myself?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0509", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want a quiet moment.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0510", "topic": "life", "intent": "EM-12", "parent": "", "question": "It's too loud and I want quiet time.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0511", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want to be by myself for a bit.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0512", "topic": "life", "intent": "EM-12", "parent": "", "question": "I'd like time alone.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0513", "topic": "life", "intent": "EM-12", "parent": "", "question": "Can I be alone for a bit?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0514", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want some personal space.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0515", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want a moment by myself.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0516", "topic": "life", "intent": "EM-12", "parent": "", "question": "I need to be by myself.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0517", "topic": "life", "intent": "EM-12", "parent": "", "question": "How do I ask for space?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0518", "topic": "life", "intent": "EM-12", "parent": "", "question": "How do I ask for quiet time?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0519", "topic": "life", "intent": "EM-12", "parent": "", "question": "I need a little space.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0520", "topic": "life", "intent": "EM-12", "parent": "", "question": "Can I have some space?", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0521", "topic": "life", "intent": "EM-12", "parent": "", "question": "I'd like some quiet time.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0522", "topic": "life", "intent": "EM-12", "parent": "", "question": "I want to be by myself now.", "answer": "It's okay to ask for a little space. You can say, “I need some quiet time.”"}
+{"id": "V0523", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone is bullying me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0524", "topic": "life", "intent": "EM-13", "parent": "", "question": "I'm being bullied.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0525", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone keeps calling me names.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0526", "topic": "life", "intent": "EM-13", "parent": "", "question": "What should I do if I'm being picked on?", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0527", "topic": "life", "intent": "EM-13", "parent": "", "question": "What can I do about bullying?", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0528", "topic": "life", "intent": "EM-13", "parent": "", "question": "I'm getting picked on at school.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0529", "topic": "life", "intent": "EM-13", "parent": "", "question": "They keep picking on me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0530", "topic": "life", "intent": "EM-13", "parent": "", "question": "Who can I tell if someone is picking on me?", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0531", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone is being mean to me all the time.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0532", "topic": "life", "intent": "EM-13", "parent": "", "question": "A kid always calls me names.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0533", "topic": "life", "intent": "EM-13", "parent": "", "question": "What should I do if someone bullies me?", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0534", "topic": "life", "intent": "EM-13", "parent": "", "question": "A kid keeps bullying me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0535", "topic": "life", "intent": "EM-13", "parent": "", "question": "I'm worried because someone is bullying me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0536", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone keeps making fun of me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0537", "topic": "life", "intent": "EM-13", "parent": "", "question": "A kid keeps calling me mean names.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0538", "topic": "life", "intent": "EM-13", "parent": "", "question": "What can I do about someone picking on me?", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0539", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone keeps picking on me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0540", "topic": "life", "intent": "EM-13", "parent": "", "question": "Someone won't stop bullying me.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0541", "topic": "life", "intent": "EM-13", "parent": "", "question": "They keep calling me names.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0542", "topic": "life", "intent": "EM-13", "parent": "", "question": "I'm getting bullied at school.", "answer": "That isn't okay. Tell a trusted grown-up who can help you."}
+{"id": "V0543", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a bad dream.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0544", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a nightmare.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0545", "topic": "life", "intent": "EM-14", "parent": "", "question": "My dream scared me.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0546", "topic": "life", "intent": "EM-14", "parent": "", "question": "I woke up scared because of my dream.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0547", "topic": "life", "intent": "EM-14", "parent": "", "question": "I dreamed something scary.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0548", "topic": "life", "intent": "EM-14", "parent": "", "question": "My nightmare felt real.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0549", "topic": "life", "intent": "EM-14", "parent": "", "question": "A bad dream woke me up.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0550", "topic": "life", "intent": "EM-14", "parent": "", "question": "I keep thinking about my nightmare.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0551", "topic": "life", "intent": "EM-14", "parent": "", "question": "What can I do after a bad dream?", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0552", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a scary dream last night.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0553", "topic": "life", "intent": "EM-14", "parent": "", "question": "I woke up from a bad dream.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0554", "topic": "life", "intent": "EM-14", "parent": "", "question": "I feel scared after a nightmare.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0555", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a dream that scared me.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0556", "topic": "life", "intent": "EM-14", "parent": "", "question": "My bad dream felt real.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0557", "topic": "life", "intent": "EM-14", "parent": "", "question": "A nightmare woke me up.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0558", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a nightmare last night.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0559", "topic": "life", "intent": "EM-14", "parent": "", "question": "I feel scared after a bad dream.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0560", "topic": "life", "intent": "EM-14", "parent": "", "question": "I keep thinking about my bad dream.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0561", "topic": "life", "intent": "EM-14", "parent": "", "question": "A scary dream woke me up.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0562", "topic": "life", "intent": "EM-14", "parent": "", "question": "I had a bad dream last night.", "answer": "Bad dreams can feel very real. You can tell someone you trust if you still feel scared."}
+{"id": "V0563", "topic": "science", "intent": "SC-01", "parent": "", "question": "Why does it rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0564", "topic": "science", "intent": "SC-01", "parent": "", "question": "Where does rain come from?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0565", "topic": "science", "intent": "SC-01", "parent": "", "question": "How does rain happen?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0566", "topic": "science", "intent": "SC-01", "parent": "", "question": "Why do drops fall from clouds?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0567", "topic": "science", "intent": "SC-01", "parent": "", "question": "Why do clouds let go of water?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0568", "topic": "science", "intent": "SC-01", "parent": "", "question": "How do clouds produce rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0569", "topic": "science", "intent": "SC-01", "parent": "", "question": "Tell me how rain forms.", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0570", "topic": "science", "intent": "SC-01", "parent": "", "question": "What makes rain fall?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0571", "topic": "science", "intent": "SC-01", "parent": "", "question": "How do raindrops form?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0572", "topic": "science", "intent": "SC-01", "parent": "", "question": "How does water in a cloud become rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0573", "topic": "science", "intent": "SC-01", "parent": "", "question": "What makes it start raining?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0574", "topic": "science", "intent": "SC-01", "parent": "", "question": "What makes rain come out of clouds?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0575", "topic": "science", "intent": "SC-01", "parent": "", "question": "What causes rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0576", "topic": "science", "intent": "SC-01", "parent": "", "question": "How does rain start?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0577", "topic": "science", "intent": "SC-01", "parent": "", "question": "Why do clouds drop rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0578", "topic": "science", "intent": "SC-01", "parent": "", "question": "How do clouds make rain?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0579", "topic": "science", "intent": "SC-01", "parent": "", "question": "How does rain form?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0580", "topic": "science", "intent": "SC-01", "parent": "", "question": "Where do drops of rain come from?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0581", "topic": "science", "intent": "SC-01", "parent": "", "question": "Where do raindrops come from?", "answer": "Tiny drops in clouds join up. When they get big enough, they fall as rain."}
+{"id": "V0582", "topic": "science", "intent": "SC-02", "parent": "", "question": "What are clouds made of?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0583", "topic": "science", "intent": "SC-02", "parent": "", "question": "What's inside a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0584", "topic": "science", "intent": "SC-02", "parent": "", "question": "What makes a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0585", "topic": "science", "intent": "SC-02", "parent": "", "question": "Is there ice in clouds?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0586", "topic": "science", "intent": "SC-02", "parent": "", "question": "Are clouds tiny drops of water?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0587", "topic": "science", "intent": "SC-02", "parent": "", "question": "Are there water drops in a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0588", "topic": "science", "intent": "SC-02", "parent": "", "question": "What goes into making a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0589", "topic": "science", "intent": "SC-02", "parent": "", "question": "Is a cloud made of water?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0590", "topic": "science", "intent": "SC-02", "parent": "", "question": "What fills up a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0591", "topic": "science", "intent": "SC-02", "parent": "", "question": "What are the bits inside a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0592", "topic": "science", "intent": "SC-02", "parent": "", "question": "Tell me what's inside clouds.", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0593", "topic": "science", "intent": "SC-02", "parent": "", "question": "What is a cloud made from?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0594", "topic": "science", "intent": "SC-02", "parent": "", "question": "What's in clouds?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0595", "topic": "science", "intent": "SC-02", "parent": "", "question": "What are those clouds made from?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0596", "topic": "science", "intent": "SC-02", "parent": "", "question": "Is there water in clouds?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0597", "topic": "science", "intent": "SC-02", "parent": "", "question": "Is a cloud made of ice?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0598", "topic": "science", "intent": "SC-02", "parent": "", "question": "Are clouds made of water?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0599", "topic": "science", "intent": "SC-02", "parent": "", "question": "What's in a cloud?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0600", "topic": "science", "intent": "SC-02", "parent": "", "question": "What are clouds made from?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0601", "topic": "science", "intent": "SC-02", "parent": "", "question": "What is a cloud made of?", "answer": "Clouds are made of tiny drops of water, tiny bits of ice, or both."}
+{"id": "V0602", "topic": "science", "intent": "SC-03", "parent": "", "question": "How does snow form?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0603", "topic": "science", "intent": "SC-03", "parent": "", "question": "Where does snow come from?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0604", "topic": "science", "intent": "SC-03", "parent": "", "question": "How are snowflakes made?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0605", "topic": "science", "intent": "SC-03", "parent": "", "question": "How do little bits of ice become snowflakes?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0606", "topic": "science", "intent": "SC-03", "parent": "", "question": "Why do snowflakes come out of clouds?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0607", "topic": "science", "intent": "SC-03", "parent": "", "question": "How do clouds make snow?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0608", "topic": "science", "intent": "SC-03", "parent": "", "question": "Tell me how snowflakes form.", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0609", "topic": "science", "intent": "SC-03", "parent": "", "question": "Why does snow fall from cold clouds?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0610", "topic": "science", "intent": "SC-03", "parent": "", "question": "How is snow made?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0611", "topic": "science", "intent": "SC-03", "parent": "", "question": "What makes snow form?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0612", "topic": "science", "intent": "SC-03", "parent": "", "question": "How do snowflakes start?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0613", "topic": "science", "intent": "SC-03", "parent": "", "question": "How does a cloud make a snowflake?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0614", "topic": "science", "intent": "SC-03", "parent": "", "question": "How does snow start?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0615", "topic": "science", "intent": "SC-03", "parent": "", "question": "How do snowflakes form?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0616", "topic": "science", "intent": "SC-03", "parent": "", "question": "Where do snowflakes come from?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0617", "topic": "science", "intent": "SC-03", "parent": "", "question": "Where do bits of snow come from?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0618", "topic": "science", "intent": "SC-03", "parent": "", "question": "What makes snowflakes form?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0619", "topic": "science", "intent": "SC-03", "parent": "", "question": "How is a snowflake made?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0620", "topic": "science", "intent": "SC-03", "parent": "", "question": "Where are snowflakes made?", "answer": "Ice crystals grow in cold clouds. They can fall together as snowflakes."}
+{"id": "V0621", "topic": "science", "intent": "SC-04", "parent": "", "question": "What is wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0622", "topic": "science", "intent": "SC-04", "parent": "", "question": "What makes the wind blow?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0623", "topic": "science", "intent": "SC-04", "parent": "", "question": "Why does the wind blow?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0624", "topic": "science", "intent": "SC-04", "parent": "", "question": "Is wind just moving air?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0625", "topic": "science", "intent": "SC-04", "parent": "", "question": "What is the air doing when it's windy?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0626", "topic": "science", "intent": "SC-04", "parent": "", "question": "How do we get wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0627", "topic": "science", "intent": "SC-04", "parent": "", "question": "Why does air move around?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0628", "topic": "science", "intent": "SC-04", "parent": "", "question": "Where does wind come from?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0629", "topic": "science", "intent": "SC-04", "parent": "", "question": "How does wind happen?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0630", "topic": "science", "intent": "SC-04", "parent": "", "question": "What makes air move?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0631", "topic": "science", "intent": "SC-04", "parent": "", "question": "Why is there wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0632", "topic": "science", "intent": "SC-04", "parent": "", "question": "How does wind form?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0633", "topic": "science", "intent": "SC-04", "parent": "", "question": "Tell me what makes the wind.", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0634", "topic": "science", "intent": "SC-04", "parent": "", "question": "What starts wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0635", "topic": "science", "intent": "SC-04", "parent": "", "question": "What causes wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0636", "topic": "science", "intent": "SC-04", "parent": "", "question": "What makes it windy?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0637", "topic": "science", "intent": "SC-04", "parent": "", "question": "How does wind start?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0638", "topic": "science", "intent": "SC-04", "parent": "", "question": "Why does the wind move?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0639", "topic": "science", "intent": "SC-04", "parent": "", "question": "What makes wind?", "answer": "Wind is moving air. Air moves when pressure changes from one place to another."}
+{"id": "V0640", "topic": "science", "intent": "SC-05", "parent": "", "question": "What makes thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0641", "topic": "science", "intent": "SC-05", "parent": "", "question": "Why do we hear thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0642", "topic": "science", "intent": "SC-05", "parent": "", "question": "Where does thunder come from?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0643", "topic": "science", "intent": "SC-05", "parent": "", "question": "Why does lightning make a loud noise?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0644", "topic": "science", "intent": "SC-05", "parent": "", "question": "Is thunder a sound from lightning?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0645", "topic": "science", "intent": "SC-05", "parent": "", "question": "Does lightning cause thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0646", "topic": "science", "intent": "SC-05", "parent": "", "question": "How does thunder happen?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0647", "topic": "science", "intent": "SC-05", "parent": "", "question": "What is making that thunder sound?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0648", "topic": "science", "intent": "SC-05", "parent": "", "question": "Why is there thunder after lightning?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0649", "topic": "science", "intent": "SC-05", "parent": "", "question": "What can make a thunder noise?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0650", "topic": "science", "intent": "SC-05", "parent": "", "question": "What makes the sound of thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0651", "topic": "science", "intent": "SC-05", "parent": "", "question": "What produces thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0652", "topic": "science", "intent": "SC-05", "parent": "", "question": "How does lightning make that sound?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0653", "topic": "science", "intent": "SC-05", "parent": "", "question": "How does thunder form?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0654", "topic": "science", "intent": "SC-05", "parent": "", "question": "Explain why we hear thunder.", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0655", "topic": "science", "intent": "SC-05", "parent": "", "question": "How does thunder start?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0656", "topic": "science", "intent": "SC-05", "parent": "", "question": "What causes thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0657", "topic": "science", "intent": "SC-05", "parent": "", "question": "Does lightning make thunder?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0658", "topic": "science", "intent": "SC-05", "parent": "", "question": "What makes a thunder noise?", "answer": "Lightning heats the air very fast. The air expands, and we hear thunder."}
+{"id": "V0659", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why is the sky blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0660", "topic": "science", "intent": "SC-06", "parent": "", "question": "What makes the sky look blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0661", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why does the sky look blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0662", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why do we see blue in the sky?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0663", "topic": "science", "intent": "SC-06", "parent": "", "question": "What causes that blue sky?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0664", "topic": "science", "intent": "SC-06", "parent": "", "question": "How does the sky get its blue color?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0665", "topic": "science", "intent": "SC-06", "parent": "", "question": "Tell me why the sky is blue.", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0666", "topic": "science", "intent": "SC-06", "parent": "", "question": "What makes the sky blue in the daytime?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0667", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why does the sky look blue during the day?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0668", "topic": "science", "intent": "SC-06", "parent": "", "question": "How come the sky looks blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0669", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why is the sky above us blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0670", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why does the sky have a blue color?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0671", "topic": "science", "intent": "SC-06", "parent": "", "question": "What makes the sky a blue color?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0672", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why is the daytime sky blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0673", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why do we see a blue sky?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0674", "topic": "science", "intent": "SC-06", "parent": "", "question": "Why is the sky so blue?", "answer": "Air spreads blue light from the Sun in many directions. Some of it reaches your eyes."}
+{"id": "V0675", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why does it get dark at night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0676", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why do we have day and night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0677", "topic": "science", "intent": "SC-07", "parent": "", "question": "What makes night happen?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0678", "topic": "science", "intent": "SC-07", "parent": "", "question": "Where is the Sun when it's night for us?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0679", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why does night come every day?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0680", "topic": "science", "intent": "SC-07", "parent": "", "question": "How does day turn into night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0681", "topic": "science", "intent": "SC-07", "parent": "", "question": "How do we get night after day?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0682", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why is it sometimes day and sometimes night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0683", "topic": "science", "intent": "SC-07", "parent": "", "question": "What causes day and night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0684", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why is there darkness at night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0685", "topic": "science", "intent": "SC-07", "parent": "", "question": "What makes it get dark every night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0686", "topic": "science", "intent": "SC-07", "parent": "", "question": "How does night happen?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0687", "topic": "science", "intent": "SC-07", "parent": "", "question": "What makes day turn to night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0688", "topic": "science", "intent": "SC-07", "parent": "", "question": "What causes night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0689", "topic": "science", "intent": "SC-07", "parent": "", "question": "What makes night come?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0690", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why does Earth have days and nights?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0691", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why do we get darkness at night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0692", "topic": "science", "intent": "SC-07", "parent": "", "question": "Why does the sky get dark at night?", "answer": "Earth spins. When your side turns away from the Sun, it gets dark."}
+{"id": "V0693", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0694", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is our Sun a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0695", "topic": "science", "intent": "SC-08", "parent": "", "question": "What kind of star is the Sun?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0696", "topic": "science", "intent": "SC-08", "parent": "", "question": "Which is the star closest to us?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0697", "topic": "science", "intent": "SC-08", "parent": "", "question": "What is the nearest star to Earth?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0698", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun a star like the ones at night?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0699", "topic": "science", "intent": "SC-08", "parent": "", "question": "Which star is nearest Earth?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0700", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun one of those stars?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0701", "topic": "science", "intent": "SC-08", "parent": "", "question": "The Sun is a star, right?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0702", "topic": "science", "intent": "SC-08", "parent": "", "question": "Does the Sun count as a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0703", "topic": "science", "intent": "SC-08", "parent": "", "question": "Which is our nearest star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0704", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun actually a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0705", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is there a star close to us?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0706", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun a star like the others?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0707", "topic": "science", "intent": "SC-08", "parent": "", "question": "Which star is closest to us?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0708", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is our Sun really a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0709", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun also a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0710", "topic": "science", "intent": "SC-08", "parent": "", "question": "What is the closest star to Earth?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0711", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun really a star?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0712", "topic": "science", "intent": "SC-08", "parent": "", "question": "Is the Sun one of the stars?", "answer": "Yes. The Sun is our nearest star."}
+{"id": "V0713", "topic": "science", "intent": "SC-09", "parent": "", "question": "Why does the Moon shine?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0714", "topic": "science", "intent": "SC-09", "parent": "", "question": "How does the Moon light up?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0715", "topic": "science", "intent": "SC-09", "parent": "", "question": "Does the Moon make its own light?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0716", "topic": "science", "intent": "SC-09", "parent": "", "question": "Does sunlight light up the Moon?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0717", "topic": "science", "intent": "SC-09", "parent": "", "question": "Where does the light on the Moon come from?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0718", "topic": "science", "intent": "SC-09", "parent": "", "question": "What makes the Moon bright at night?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0719", "topic": "science", "intent": "SC-09", "parent": "", "question": "Does the Moon glow by itself?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0720", "topic": "science", "intent": "SC-09", "parent": "", "question": "Does sunlight make the Moon shine?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0721", "topic": "science", "intent": "SC-09", "parent": "", "question": "Why does the Moon look bright?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0722", "topic": "science", "intent": "SC-09", "parent": "", "question": "How does the Moon shine at night?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0723", "topic": "science", "intent": "SC-09", "parent": "", "question": "Where does the Moon get its light?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0724", "topic": "science", "intent": "SC-09", "parent": "", "question": "Why does the Moon glow?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0725", "topic": "science", "intent": "SC-09", "parent": "", "question": "What makes the Moon light up?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0726", "topic": "science", "intent": "SC-09", "parent": "", "question": "What makes the Moon shine?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0727", "topic": "science", "intent": "SC-09", "parent": "", "question": "What makes the Moon look bright?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0728", "topic": "science", "intent": "SC-09", "parent": "", "question": "How does the Moon get light?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0729", "topic": "science", "intent": "SC-09", "parent": "", "question": "Where does the Moon get its shine?", "answer": "The Moon reflects sunlight. That's the light you see."}
+{"id": "V0730", "topic": "science", "intent": "SC-10", "parent": "", "question": "What makes a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0731", "topic": "science", "intent": "SC-10", "parent": "", "question": "How do shadows form?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0732", "topic": "science", "intent": "SC-10", "parent": "", "question": "Where do shadows come from?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0733", "topic": "science", "intent": "SC-10", "parent": "", "question": "What happens to the light when there's a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0734", "topic": "science", "intent": "SC-10", "parent": "", "question": "Why is there a shadow behind me?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0735", "topic": "science", "intent": "SC-10", "parent": "", "question": "Why can I see my shadow on the ground?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0736", "topic": "science", "intent": "SC-10", "parent": "", "question": "Why do people make shadows?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0737", "topic": "science", "intent": "SC-10", "parent": "", "question": "How do we get a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0738", "topic": "science", "intent": "SC-10", "parent": "", "question": "What makes the shape of a shadow appear?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0739", "topic": "science", "intent": "SC-10", "parent": "", "question": "Why is it dark in a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0740", "topic": "science", "intent": "SC-10", "parent": "", "question": "What causes shadows?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0741", "topic": "science", "intent": "SC-10", "parent": "", "question": "Why do objects make shadows?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0742", "topic": "science", "intent": "SC-10", "parent": "", "question": "How does my shadow form?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0743", "topic": "science", "intent": "SC-10", "parent": "", "question": "How do we make a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0744", "topic": "science", "intent": "SC-10", "parent": "", "question": "Where does my shadow come from?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0745", "topic": "science", "intent": "SC-10", "parent": "", "question": "What causes a shadow?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0746", "topic": "science", "intent": "SC-10", "parent": "", "question": "How does a shadow form?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0747", "topic": "science", "intent": "SC-10", "parent": "", "question": "Where does a shadow come from?", "answer": "A shadow forms when something blocks light. The area behind it looks darker."}
+{"id": "V0748", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why does ice float?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0749", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why does ice float in water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0750", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why doesn't ice sink?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0751", "topic": "science", "intent": "SC-11", "parent": "", "question": "Does ice float because it takes up more room?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0752", "topic": "science", "intent": "SC-11", "parent": "", "question": "What makes ice stay on top?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0753", "topic": "science", "intent": "SC-11", "parent": "", "question": "How can ice float in my drink?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0754", "topic": "science", "intent": "SC-11", "parent": "", "question": "How come ice doesn't sink?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0755", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why do I see ice on top of my water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0756", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why does ice stay at the top of water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0757", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why do big pieces of ice float?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0758", "topic": "science", "intent": "SC-11", "parent": "", "question": "How does ice float in a glass?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0759", "topic": "science", "intent": "SC-11", "parent": "", "question": "How can ice float on water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0760", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why do ice cubes float?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0761", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why don't ice cubes sink?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0762", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why is ice floating in my water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0763", "topic": "science", "intent": "SC-11", "parent": "", "question": "How can ice float in a glass?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0764", "topic": "science", "intent": "SC-11", "parent": "", "question": "How does ice float in my drink?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0765", "topic": "science", "intent": "SC-11", "parent": "", "question": "Why does ice stay on top of water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0766", "topic": "science", "intent": "SC-11", "parent": "", "question": "How does ice float on water?", "answer": "Ice takes up more room than the same amount of liquid water, so it floats."}
+{"id": "V0767", "topic": "science", "intent": "SC-12", "parent": "", "question": "How do magnets work?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0768", "topic": "science", "intent": "SC-12", "parent": "", "question": "What does a magnet stick to?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0769", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why do magnets stick?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0770", "topic": "science", "intent": "SC-12", "parent": "", "question": "How can a magnet pull on something?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0771", "topic": "science", "intent": "SC-12", "parent": "", "question": "Can magnets push apart?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0772", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why can two magnets push each other?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0773", "topic": "science", "intent": "SC-12", "parent": "", "question": "What does a magnet do to another magnet?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0774", "topic": "science", "intent": "SC-12", "parent": "", "question": "Can magnets pull together?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0775", "topic": "science", "intent": "SC-12", "parent": "", "question": "Can a magnet stick to metal?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0776", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why does a magnet pull on metal?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0777", "topic": "science", "intent": "SC-12", "parent": "", "question": "What can magnets pull on?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0778", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why do magnets pull some things?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0779", "topic": "science", "intent": "SC-12", "parent": "", "question": "Tell me how magnets work.", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0780", "topic": "science", "intent": "SC-12", "parent": "", "question": "What does a magnet do to iron?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0781", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why can two magnets stick together?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0782", "topic": "science", "intent": "SC-12", "parent": "", "question": "What makes a magnet stick?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0783", "topic": "science", "intent": "SC-12", "parent": "", "question": "What can magnets stick to?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0784", "topic": "science", "intent": "SC-12", "parent": "", "question": "Why does a magnet stick to iron?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0785", "topic": "science", "intent": "SC-12", "parent": "", "question": "What helps a magnet stick?", "answer": "A magnet can pull on some metals, like iron. Magnets can also push or pull each other."}
+{"id": "V0786", "topic": "science", "intent": "SC-13", "parent": "", "question": "What is an echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0787", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why does my voice echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0788", "topic": "science", "intent": "SC-13", "parent": "", "question": "What makes an echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0789", "topic": "science", "intent": "SC-13", "parent": "", "question": "What's the sound called when it comes back?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0790", "topic": "science", "intent": "SC-13", "parent": "", "question": "How can a sound come back as an echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0791", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why do I hear a sound twice?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0792", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why does sound bounce back sometimes?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0793", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why did my clap come back?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0794", "topic": "science", "intent": "SC-13", "parent": "", "question": "How does a sound echo happen?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0795", "topic": "science", "intent": "SC-13", "parent": "", "question": "What is happening when I hear an echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0796", "topic": "science", "intent": "SC-13", "parent": "", "question": "Where does my echo come from?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0797", "topic": "science", "intent": "SC-13", "parent": "", "question": "Tell me what an echo is.", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0798", "topic": "science", "intent": "SC-13", "parent": "", "question": "How can my voice come back to me?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0799", "topic": "science", "intent": "SC-13", "parent": "", "question": "What does echo mean?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0800", "topic": "science", "intent": "SC-13", "parent": "", "question": "What causes echoes?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0801", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why did my clap echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0802", "topic": "science", "intent": "SC-13", "parent": "", "question": "Why do I hear my voice twice?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0803", "topic": "science", "intent": "SC-13", "parent": "", "question": "What causes an echo?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0804", "topic": "science", "intent": "SC-13", "parent": "", "question": "How does an echo happen?", "answer": "An echo is a sound that bounces back from a surface."}
+{"id": "V0805", "topic": "science", "intent": "SC-14", "parent": "", "question": "How do plants grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0806", "topic": "science", "intent": "SC-14", "parent": "", "question": "What do plants need to grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0807", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a seed grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0808", "topic": "science", "intent": "SC-14", "parent": "", "question": "How can a seed turn into a plant?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0809", "topic": "science", "intent": "SC-14", "parent": "", "question": "What makes seeds sprout?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0810", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a little plant grow into a plant?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0811", "topic": "science", "intent": "SC-14", "parent": "", "question": "What happens when a seed starts to grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0812", "topic": "science", "intent": "SC-14", "parent": "", "question": "What helps a plant grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0813", "topic": "science", "intent": "SC-14", "parent": "", "question": "What does a little plant need?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0814", "topic": "science", "intent": "SC-14", "parent": "", "question": "Tell me how plants grow.", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0815", "topic": "science", "intent": "SC-14", "parent": "", "question": "What does a seed need to grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0816", "topic": "science", "intent": "SC-14", "parent": "", "question": "What makes plants grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0817", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a seed get started?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0818", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a little plant grow bigger?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0819", "topic": "science", "intent": "SC-14", "parent": "", "question": "How do plants start growing?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0820", "topic": "science", "intent": "SC-14", "parent": "", "question": "What helps a seed sprout?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0821", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a seed grow into a plant?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0822", "topic": "science", "intent": "SC-14", "parent": "", "question": "What does a young plant need to grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0823", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a seed grow bigger?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0824", "topic": "science", "intent": "SC-14", "parent": "", "question": "How does a little plant grow?", "answer": "A seed can sprout with water and warmth. The young plant then uses light to make food."}
+{"id": "V0825", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees visit flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0826", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees like flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0827", "topic": "science", "intent": "SC-15", "parent": "", "question": "What do bees get from flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0828", "topic": "science", "intent": "SC-15", "parent": "", "question": "Are bees looking for food in flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0829", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees collect nectar?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0830", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why does a bee go from flower to flower?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0831", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why are bees around flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0832", "topic": "science", "intent": "SC-15", "parent": "", "question": "Do bees visit flowers to find food?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0833", "topic": "science", "intent": "SC-15", "parent": "", "question": "What are bees doing in flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0834", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees look for nectar?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0835", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees land on flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0836", "topic": "science", "intent": "SC-15", "parent": "", "question": "What do bees look for from flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0837", "topic": "science", "intent": "SC-15", "parent": "", "question": "What does a bee eat from a flower?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0838", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees go to flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0839", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why do bees fly to flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0840", "topic": "science", "intent": "SC-15", "parent": "", "question": "What do bees want from flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0841", "topic": "science", "intent": "SC-15", "parent": "", "question": "What do bees take from flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0842", "topic": "science", "intent": "SC-15", "parent": "", "question": "Why are bees on flowers?", "answer": "Bees collect nectar and pollen for food. They can also carry pollen from flower to flower."}
+{"id": "V0843", "topic": "science", "intent": "SC-16", "parent": "", "question": "How do fish breathe?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0844", "topic": "science", "intent": "SC-16", "parent": "", "question": "How can fish breathe underwater?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0845", "topic": "science", "intent": "SC-16", "parent": "", "question": "Do fish breathe in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0846", "topic": "science", "intent": "SC-16", "parent": "", "question": "What are gills for on fish?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0847", "topic": "science", "intent": "SC-16", "parent": "", "question": "Where do fish get oxygen?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0848", "topic": "science", "intent": "SC-16", "parent": "", "question": "Why can a fish stay underwater to breathe?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0849", "topic": "science", "intent": "SC-16", "parent": "", "question": "What helps a fish to breathe in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0850", "topic": "science", "intent": "SC-16", "parent": "", "question": "Do fish need oxygen in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0851", "topic": "science", "intent": "SC-16", "parent": "", "question": "What do fish use to breathe?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0852", "topic": "science", "intent": "SC-16", "parent": "", "question": "How do gills help a fish breathe?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0853", "topic": "science", "intent": "SC-16", "parent": "", "question": "Can a fish breathe while it's underwater?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0854", "topic": "science", "intent": "SC-16", "parent": "", "question": "How can fish get oxygen?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0855", "topic": "science", "intent": "SC-16", "parent": "", "question": "What lets fish breathe underwater?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0856", "topic": "science", "intent": "SC-16", "parent": "", "question": "How can fish breathe in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0857", "topic": "science", "intent": "SC-16", "parent": "", "question": "What lets fish breathe in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0858", "topic": "science", "intent": "SC-16", "parent": "", "question": "What allows a fish to breathe in water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0859", "topic": "science", "intent": "SC-16", "parent": "", "question": "How can fish breathe under water?", "answer": "Most fish use gills to take oxygen from the water."}
+{"id": "V0860", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do we sweat?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0861", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why am I sweaty after running?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0862", "topic": "science", "intent": "SC-17", "parent": "", "question": "What is sweat for?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0863", "topic": "science", "intent": "SC-17", "parent": "", "question": "How can sweating help my body?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0864", "topic": "science", "intent": "SC-17", "parent": "", "question": "What's the point of sweating?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0865", "topic": "science", "intent": "SC-17", "parent": "", "question": "How does sweat keep us cool?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0866", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do people sweat when it's hot?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0867", "topic": "science", "intent": "SC-17", "parent": "", "question": "What happens when sweat dries?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0868", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why does my body get sweaty?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0869", "topic": "science", "intent": "SC-17", "parent": "", "question": "What causes us sweat?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0870", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do we get sweaty when we move?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0871", "topic": "science", "intent": "SC-17", "parent": "", "question": "How does sweat cool me down?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0872", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do I sweat when I play?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0873", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why am I getting sweaty after exercise?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0874", "topic": "science", "intent": "SC-17", "parent": "", "question": "What does sweat do for me?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0875", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do I sweat when I get hot?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0876", "topic": "science", "intent": "SC-17", "parent": "", "question": "How does sweat cool us?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0877", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why am I sweating after exercise?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0878", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why do I sweat when I run?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0879", "topic": "science", "intent": "SC-17", "parent": "", "question": "What makes us sweat?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0880", "topic": "science", "intent": "SC-17", "parent": "", "question": "Why does my body sweat?", "answer": "When sweat dries on your skin, it helps cool your body."}
+{"id": "V0881", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Is it the same every year?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0882", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Is it always that day?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0883", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Do some people celebrate it on a different day?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0884", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Can Christmas be in January?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0885", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Does that date ever change?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0886", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Do all churches celebrate on the same date?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0887", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Is Christmas on the same day each year?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0888", "topic": "holiday", "intent": "CH-01.1", "parent": "CH-01", "question": "Is that day the same for everyone?", "answer": "December 25 is the usual date. Some churches celebrate Christmas in January."}
+{"id": "V0889", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Do I have to celebrate?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0890", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Can I skip it?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0891", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Can we do something else that day?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0892", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "What if my family doesn't celebrate Christmas?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0893", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Do I need to join in?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0894", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Do all families celebrate it?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0895", "topic": "holiday", "intent": "CH-02.1", "parent": "CH-02", "question": "Is it okay if we don't celebrate?", "answer": "You can follow your family's traditions or choose a way to spend the day together."}
+{"id": "V0896", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Why do they have lights?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0897", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "What are the lights for?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0898", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Do all trees need lights?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0899", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Why is the tree all lit up?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0900", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Why put lights on it?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0901", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Why do people add little lights?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0902", "topic": "holiday", "intent": "CH-04.1", "parent": "CH-04", "question": "Why do they light it up?", "answer": "The lights make the tree bright and festive. Some families use other decorations too."}
+{"id": "V0903", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Can I make a card?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0904", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Would a card be okay?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0905", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Is a handmade card a good gift?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0906", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Could I draw a card for them?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0907", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Is a card enough?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0908", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Can my gift just be a card?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0909", "topic": "holiday", "intent": "CH-05.1", "parent": "CH-05", "question": "Could I make a card instead?", "answer": "Yes. You can draw something and write a kind note inside."}
+{"id": "V0910", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "Can I stay home?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0911", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "What can I do at home?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0912", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "Can we have fun without going out?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0913", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "Could we celebrate at home?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0914", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "Do I have to go out?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0915", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "Is staying home okay?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0916", "topic": "holiday", "intent": "HW-02.1", "parent": "HW-02", "question": "What's something fun to do at home?", "answer": "You can stay home and make paper pumpkins, read a story, or play a game."}
+{"id": "V0917", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Can I use old clothes?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0918", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Can I wear clothes I already have?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0919", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Do I need to buy a costume?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0920", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Do my clothes have to be new?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0921", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "What if I only have regular clothes?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0922", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Would my old clothes work?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0923", "topic": "holiday", "intent": "HW-03.1", "parent": "HW-03", "question": "Can I make it from my own clothes?", "answer": "Yes. Pick things you can see and move in, then add a fun detail if you like."}
+{"id": "V0924", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "What do I say after?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0925", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "How do I thank them?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0926", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "What should I say to the person who gave me candy?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0927", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "Should I say thank you?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0928", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "How do I thank someone for candy?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0929", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "How can I thank them for the treat?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0930", "topic": "holiday", "intent": "HW-04.1", "parent": "HW-04", "question": "What should I say after I get a treat?", "answer": "You can say, “Thank you!” before you go."}
+{"id": "V0931", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Can I stay quiet?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0932", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Do I have to talk?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0933", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Is it okay not to say anything?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0934", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Could I talk later?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0935", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Can we be quiet for a while?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0936", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Can we just sit together?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0937", "topic": "life", "intent": "EM-01.1", "parent": "EM-01", "question": "Do I need to tell you now?", "answer": "You can be quiet for a while. I'll be here when you're ready."}
+{"id": "V0938", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "What if I'm still angry?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0939", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "What if I still feel mad?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0940", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "What do I do if I can't calm down yet?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0941", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "I'm still mad. What can I do?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0942", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "Can I talk when I'm less mad?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0943", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "What if I need time to cool down?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0944", "topic": "life", "intent": "EM-02.1", "parent": "EM-02", "question": "I'm still angry. Can I take a break?", "answer": "Give yourself time. You can take a break and talk when your body feels calmer."}
+{"id": "V0945", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "How do I get ready?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0946", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "What can I do first?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0947", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "What's one thing I can do now?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0948", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "Where do I start?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0949", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "How can I take the first step?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0950", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "What should I try first?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0951", "topic": "life", "intent": "EM-04.1", "parent": "EM-04", "question": "How can I start getting ready?", "answer": "Pick one small thing you can do now. We can think of the next step after that."}
+{"id": "V0952", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if they say no?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0953", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if they won't let me play?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0954", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What do I do if I still can't join?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0955", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if the game is full?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0956", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if they don't want me to join?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0957", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if they say I can't play?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0958", "topic": "life", "intent": "EM-07.1", "parent": "EM-07", "question": "What if they won't include me?", "answer": "That might hurt. You can ask someone else to play or do something you enjoy."}
+{"id": "V0959", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Can I try again?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0960", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Should I start over?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0961", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Is it okay to try one more time?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0962", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Can I make a little change and try?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0963", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Can I take another shot at it?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0964", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "Should I give it another go?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0965", "topic": "life", "intent": "EM-09.1", "parent": "EM-09", "question": "What if I want to try again?", "answer": "Yes. Try one small change and see how it goes."}
+{"id": "V0966", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "Where does it go?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0967", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "Where does the water go?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0968", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "What happens to it when it hits the ground?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0969", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "Does it all go into the ground?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0970", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "Where does rain go after it falls?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0971", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "What happens after the rain lands?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0972", "topic": "science", "intent": "SC-01.1", "parent": "SC-01", "question": "Where does rainwater end up?", "answer": "Some soaks into the ground. Some flows into streams, and some goes back into the air."}
+{"id": "V0973", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why do I see it first?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0974", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why do I see the flash first?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0975", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why does the lightning come before the thunder?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0976", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why does the sound take longer?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0977", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why don't I see and hear them together?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0978", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why do I hear thunder later?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0979", "topic": "science", "intent": "SC-05.1", "parent": "SC-05", "question": "Why is the flash faster?", "answer": "Light reaches you faster than sound, so you see the flash before you hear the thunder."}
+{"id": "V0980", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "Why does it look so big?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0981", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "Why does it look bigger?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0982", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "Does it look big because it's near us?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0983", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "What makes it look bigger than other stars?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0984", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "How come it looks huge?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0985", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "Why doesn't it look like a little dot?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0986", "topic": "science", "intent": "SC-08.1", "parent": "SC-08", "question": "Why does the Sun look bigger than the other stars?", "answer": "The Sun looks big because it's much closer to Earth than other stars."}
+{"id": "V0987", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why does it change shape?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0988", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why does it look different?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0989", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why is the Moon sometimes a crescent?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0990", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why do I only see part of the Moon?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0991", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why doesn't the Moon look round every night?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0992", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why do we see different bits lit up?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0993", "topic": "science", "intent": "SC-09.1", "parent": "SC-09", "question": "Why is it a different shape tonight?", "answer": "As the Moon goes around Earth, we see different amounts of its sunlit side."}
+{"id": "V0994", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "Why does it need light?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V0995", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "What is the light for?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V0996", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "How does light help it grow?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V0997", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "Does a plant use light to make food?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V0998", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "What does it do with light?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V0999", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "Why do plants need sunlight?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
+{"id": "V1000", "topic": "science", "intent": "SC-14.1", "parent": "SC-14", "question": "Why do we put it near light?", "answer": "Plants use light to make sugar, which gives them energy to grow."}
