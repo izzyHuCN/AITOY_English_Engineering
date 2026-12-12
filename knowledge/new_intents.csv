@@ -1,0 +1,201 @@
+﻿intent,topic,domain,word,first_id,last_id,question,answer
+CH-101,holiday,stockings,sock,V1001,V1005,What's a Christmas stocking?,A stocking is a big sock for little Christmas surprises.
+CH-102,holiday,stockings,stocking,V1006,V1010,What goes in a stocking?,A little note or a tiny toy could fit inside.
+CH-103,holiday,decorating,star,V1011,V1015,What goes on top of the tree?,Try a paper star or a bow at the top.
+CH-104,holiday,decorating,paper,V1016,V1020,How can I make a tree ornament?,Fold paper back and forth to make a little fan ornament.
+CH-105,holiday,food,cookie,V1021,V1025,What Christmas cookies could we make?,How about star cookies with little dots of icing?
+CH-106,holiday,pretend,ride,V1026,V1030,How does Santa travel?,"In Christmas stories, reindeer pull Santa's sleigh through the sky."
+CH-107,holiday,pretend,home,V1031,V1035,Where does Santa live?,"In many stories, Santa lives at the North Pole."
+CH-108,holiday,pretend,helpers,V1036,V1040,Who helps Santa?,"In some stories, elves help Santa make toys."
+CH-109,holiday,kindness,share,V1041,V1045,How can I spread Christmas cheer?,Ask someone to join a game or share a favorite song.
+CH-110,holiday,games,game,V1046,V1050,Let's play a Christmas game.,"Try spotting something red, something shiny, and something shaped like a star."
+HW-101,holiday,pretend,ghost,V1051,V1055,What does a pretend ghost sound like?,"Try a friendly ghost voice. Say boo, then giggle!"
+HW-102,holiday,pretend,monster,V1056,V1060,What sound does a monster make?,Try a tiny squeak for a great big monster!
+HW-103,holiday,decorating,face,V1061,V1065,How should I draw a pumpkin face?,Draw a big smile and two funny eyebrows on your pumpkin.
+HW-104,holiday,decorating,door,V1066,V1070,How can I decorate for Halloween?,Try paper bats or smiling paper pumpkins on the door.
+HW-105,holiday,costume,name,V1071,V1075,Give me a Halloween name.,"How about Captain Giggles, the hero who makes everyone laugh?"
+HW-106,holiday,candy,bag,V1076,V1080,What carries Halloween candy?,A small bag or a light bucket can hold your treats.
+HW-107,holiday,candy,trade,V1081,V1085,Can I swap Halloween candy?,Ask if they'd like to trade. It's okay if they say no.
+HW-108,holiday,kindness,costume,V1086,V1090,How can I praise a costume?,"Try saying, “I love your costume! Who are you dressed as?”"
+HW-109,holiday,games,guess,V1091,V1095,Tell me a Halloween riddle.,I have wings and sleep upside down. Can you guess? A bat!
+HW-110,holiday,games,joke,V1096,V1100,Tell me a ghost joke.,Why did the ghost bring a blanket? It had the shivers!
+EM-101,life,name,hello,V1101,V1105,Hi!,Hi there! What's something good about your day?
+EM-102,life,name,name,V1106,V1110,What's your name?,You can call me {name}. What should I call you?
+EM-103,life,name,meet,V1111,V1115,Nice to meet you.,It's lovely to meet you. Shall we play a little game?
+EM-104,life,name,friend,V1116,V1120,Will you be my friend?,I'd love to be your playtime buddy.
+EM-105,life,name,age,V1121,V1125,How old are you?,"I'm a toy, so I don't grow older like people do."
+EM-106,life,name,home,V1126,V1130,Where do you live?,My favorite place is wherever we play together.
+EM-107,life,name,color,V1131,V1135,What's your favorite color?,I'd pick {favorite_color}. What color would you choose?
+EM-108,life,name,toy,V1136,V1140,Are you a toy?,"I'm a talking toy. We can chat, play, and imagine things."
+EM-109,life,name,feelings,V1141,V1145,Do you have feelings?,"I don't feel things like people do, but I can listen."
+EM-110,life,name,care,V1146,V1150,Do you like me?,I'm here to listen and play. You matter.
+EM-111,life,greeting,morning,V1151,V1155,Good morning!,Good morning! What would you like to do first?
+EM-112,life,greeting,night,V1156,V1160,Good night!,Good night. I hope you have a lovely dream.
+EM-113,life,greeting,bye,V1161,V1165,Goodbye!,Bye for now! We can play again another time.
+EM-114,life,greeting,back,V1166,V1170,I'm back!,Welcome back! What would you like to talk about?
+EM-115,life,greeting,thanks,V1171,V1175,Thank you.,You're welcome. I'm glad we could do that together.
+EM-116,life,greeting,day,V1176,V1180,How are you?,I'm ready to play! How's your day going?
+EM-117,life,routine,bed,V1181,V1185,It's bedtime.,Let's get cozy. What's one nice thing you remember from today?
+EM-118,life,routine,sleep,V1186,V1190,I can't sleep.,Try getting comfy and imagining a quiet place you like.
+EM-119,life,routine,tired,V1191,V1195,I'm tired.,Sounds like a good time for a little rest.
+EM-120,life,routine,breakfast,V1196,V1200,I'm ready for breakfast.,How about asking your grown-up what's for breakfast today?
+EM-121,life,routine,hungry,V1201,V1205,I'm hungry.,Tell your grown-up you're hungry and ask about a snack.
+EM-122,life,routine,thirsty,V1206,V1210,I'm thirsty.,A drink of water might feel nice right now.
+EM-123,life,routine,wash,V1211,V1215,Time to wash my hands.,Try making bubbles with soap and washing between your fingers.
+EM-124,life,routine,clean,V1216,V1220,My room is messy.,Pick one small spot. Can you put three things away?
+EM-125,life,routine,lost,V1221,V1225,I lost my toy.,Where did you last use it? Let's start looking there.
+EM-126,life,routine,clothes,V1226,V1230,What should I wear today?,Think about the weather. What feels comfy today?
+EM-127,life,routine,pack,V1231,V1235,What's in my school bag?,"Let's check for your books, a pencil, and your water bottle."
+EM-128,life,routine,ready,V1236,V1240,I'm running late.,Start with one thing you need before you leave.
+EM-129,life,routine,waiting,V1241,V1245,I hate waiting.,"While you wait, try counting all the blue things nearby."
+EM-130,life,routine,weekend,V1246,V1250,What can I do this weekend?,You could draw a treasure map or plan a family game.
+EM-131,life,feelings,bored,V1251,V1255,I'm bored.,"Let's find something round, something soft, and something that makes noise."
+EM-132,life,feelings,proud,V1256,V1260,I'm proud of myself.,You worked for that! What part makes you proudest?
+EM-133,life,feelings,excited,V1261,V1265,I'm excited about something!,That sounds exciting! What are you looking forward to?
+EM-134,life,feelings,frustrated,V1266,V1270,This is too hard.,That sounds frustrating. Try one smaller step when you're ready.
+EM-135,life,feelings,shy,V1271,V1275,I'm shy.,It's okay to start small. A wave can say hello.
+EM-136,life,feelings,embarrassed,V1276,V1280,I'm embarrassed.,That can feel awkward. One moment doesn't define you.
+EM-137,life,feelings,jealous,V1281,V1285,I feel jealous.,It's okay to want a turn too. What do you wish for?
+EM-138,life,feelings,disappointed,V1286,V1290,I'm disappointed.,You hoped for something different. Want to tell me about it?
+EM-139,life,feelings,confused,V1291,V1295,I'm confused.,Let's find the first part that doesn't make sense.
+EM-140,life,feelings,cry,V1296,V1300,I might cry.,It's okay to cry. Would you like someone to sit with you?
+EM-141,life,feelings,hug,V1301,V1305,I need a hug.,Here's a pretend hug. You can ask someone you trust for one too.
+EM-142,life,feelings,cheer,V1306,V1310,Cheer me up.,I'm glad you told me. Want to try a silly rhyme together?
+EM-143,life,feelings,encourage,V1311,V1315,Can you encourage me?,You can go one step at a time. I'm cheering for you!
+EM-144,life,feelings,enough,V1316,V1320,Am I good enough?,"You matter just as you are, even on hard days."
+EM-145,life,feelings,better,V1321,V1325,My friend is better than me.,Everyone learns at a different pace. What's one thing you've improved?
+EM-146,life,feelings,change,V1326,V1330,I'm moving away.,Changes can feel strange. What would help you feel more at home?
+EM-147,life,feelings,dark,V1331,V1335,I'm scared of the dark.,The dark can feel scary. Could a grown-up help with a night-light?
+EM-148,life,feelings,loud,V1336,V1340,It's too loud.,That sounds uncomfortable. Ask a grown-up for a quieter spot.
+EM-149,life,feelings,listen,V1341,V1345,Will you listen to me?,I'm listening. Take your time and share what you want.
+EM-150,life,feelings,help,V1346,V1350,I need help.,"If you need help, tell a trusted grown-up what's happening."
+EM-151,life,friends,join,V1351,V1355,How do I join a game?,"Try asking, “Can I play too?” Give them time to answer."
+EM-152,life,friends,meet,V1356,V1360,How do I make friends?,Try saying hello and asking what they like to play.
+EM-153,life,friends,share,V1361,V1365,How can I share?,You could offer a turn when you're done with yours.
+EM-154,life,friends,turn,V1366,V1370,Whose turn is it?,"Let's agree on a short turn each, then switch."
+EM-155,life,friends,arguing,V1371,V1375,We had a fight.,Take a pause. Then each of you can say what happened.
+EM-156,life,friends,forgive,V1376,V1380,Do I have to forgive them?,You can take your time. Forgiving doesn't mean what happened was okay.
+EM-157,life,friends,boundary,V1381,V1385,How do I politely say no?,"You can say, “No thanks,” or “Please stop.”"
+EM-158,life,friends,kind,V1386,V1390,How can I be kind?,You can invite someone to play or help them carry something.
+EM-159,life,friends,friend,V1391,V1395,My friend is sad.,"Try asking, “Do you want company?” Then listen to their answer."
+EM-160,life,friends,borrow,V1396,V1400,How do I borrow a pencil?,"Try asking, “May I borrow that?” Wait for a yes."
+EM-161,life,school,first,V1401,V1405,It's my first day of school.,"On a first day, finding one friendly face can help."
+EM-162,life,school,class,V1406,V1410,I didn't understand the lesson.,Try asking your teacher to show you one more example.
+EM-163,life,school,homework,V1411,V1415,I have homework.,Choose one small question to start. Then take a little break.
+EM-164,life,school,test,V1416,V1420,I have a test today.,Feeling nervous is okay. Try one question at a time.
+EM-165,life,school,read,V1421,V1425,Reading is hard.,Try a page together with someone who can help with tricky words.
+EM-166,life,school,show,V1426,V1430,I'm doing show and tell.,Practice your first sentence out loud with someone you trust.
+EM-167,life,school,recess,V1431,V1435,What can I play at recess?,How about a game of tag or drawing with chalk?
+EM-168,life,school,lunch,V1436,V1440,Where should I sit at lunch?,"Look for a friendly face and ask, “Can I sit here?”"
+EM-169,life,family,parents,V1441,V1445,How can I thank Mom?,"You could say, “I love you,” or make a little note."
+EM-170,life,family,baby,V1446,V1450,We have a new baby.,"A new baby brings changes. Ask for some time together, too."
+EM-171,life,family,help,V1451,V1455,How can I help at home?,You could put away toys or match clean socks.
+EM-172,life,family,grandparents,V1456,V1460,What can I ask Grandma?,Ask about a game they liked when they were your age.
+EM-173,life,family,birthday,V1461,V1465,It's my birthday!,Happy birthday to you! What would make today feel special?
+EM-174,life,family,present,V1466,V1470,What can I give my friend for their birthday?,A drawing of a favorite memory makes a thoughtful birthday gift.
+EM-175,life,pets,pet,V1471,V1475,I have a pet.,What do you like most about your pet?
+EM-176,life,pets,name,V1476,V1480,Name my pet.,"How about Sunny, Pepper, or Bean? Which one fits best?"
+EM-177,life,pets,died,V1481,V1485,My pet died.,I'm sorry you lost your pet. Would you like to share a memory?
+EM-178,life,play,draw,V1486,V1490,What should I draw?,Draw an animal wearing a hat. What kind of hat is it?
+EM-179,life,play,pretend,V1491,V1495,Let's pretend.,Let's pretend we're explorers. What do we see behind that tree?
+EM-180,life,play,game,V1496,V1500,Let's play a game.,Find something smaller than your hand. Can you name its color?
+EM-181,life,play,rhyme,V1501,V1505,What rhymes with cat?,"Cat, hat, and bat all rhyme. Can you think of another?"
+EM-182,life,play,riddle,V1506,V1510,Tell me a riddle.,What has hands but can't clap? A clock!
+EM-183,life,play,joke,V1511,V1515,Tell me a joke.,What do you call a sleeping dinosaur? A dino-snore!
+EM-184,life,play,dance,V1516,V1520,Let's dance!,"Try a tiny shoulder wiggle, then freeze like a statue!"
+EM-185,life,play,count,V1521,V1525,Count to ten.,"One, two, three, four, five, six, seven, eight, nine, ten!"
+EM-186,life,play,choose,V1526,V1530,I can't decide.,Try naming two choices. Which one would you miss more?
+EM-187,life,sports,lost,V1531,V1535,I lost the game.,Losing can sting. What did you enjoy about the game?
+EM-188,life,sports,won,V1536,V1540,I won!,Well played! Can you thank someone who played with you?
+EM-189,life,sports,practice,V1541,V1545,How do I get better at sports?,Practice one move slowly. Small steps help you learn.
+EM-190,life,play,build,V1546,V1550,What can I build?,Try building a bridge between two short towers.
+SC-101,science,geography,map,V1551,V1555,What's a map?,A map shows places and how they fit together.
+SC-102,science,geography,key,V1556,V1560,What's a map key?,A map key explains what the symbols on a map mean.
+SC-103,science,geography,north,V1561,V1565,Which way is north on a map?,Look for the north arrow on the map. It points north.
+SC-104,science,geography,globe,V1566,V1570,What's a globe?,A globe is a round model of Earth.
+SC-105,science,geography,world,V1571,V1575,What planet do we live on?,"Earth is our planet, the world we live on."
+SC-106,science,geography,ocean,V1576,V1580,What's an ocean?,An ocean is a huge body of salt water.
+SC-107,science,geography,island,V1581,V1585,What's an island?,An island is land surrounded by water on every side.
+SC-108,science,geography,coast,V1586,V1590,What is a coast?,The coast is where land meets the sea.
+SC-109,science,geography,mountain,V1591,V1595,What's a mountain?,A mountain rises high above the land around it.
+SC-110,science,geography,valley,V1596,V1600,What is a valley?,A valley is low land between hills or mountains.
+SC-111,science,geography,plain,V1601,V1605,What's a plain in geography?,A plain is a large stretch of mostly flat land.
+SC-112,science,geography,continent,V1606,V1610,What is a continent?,A continent is one of Earth's largest areas of land.
+SC-113,science,rivers,river,V1611,V1615,What's a river?,A river is a natural stream of water flowing through land.
+SC-114,science,rivers,flow,V1616,V1620,Why do rivers flow downhill?,"Gravity pulls water downhill, even on a very gentle slope."
+SC-115,science,rivers,end,V1621,V1625,Where do rivers end?,"Rivers can flow into lakes, oceans, or other rivers."
+SC-116,science,water,lake,V1626,V1630,What is a lake?,A lake is water surrounded by land.
+SC-117,science,water,ice,V1631,V1635,What's ice made of?,Ice is water in its solid form.
+SC-118,science,water,melt,V1636,V1640,Why does ice melt?,"When ice gains enough heat, it melts into liquid water."
+SC-119,science,water,dry,V1641,V1645,Where do puddles go?,Water can turn into invisible water vapor and mix with air.
+SC-120,science,water,fog,V1646,V1650,Why is my cold cup wet outside?,Water vapor in the air cools and forms tiny drops.
+SC-121,science,geology,rock,V1651,V1655,What are rocks made of?,Rocks are natural solids often made of several minerals.
+SC-122,science,geology,lava,V1656,V1660,Can lava turn into rock?,Hot melted rock can cool and harden into solid rock.
+SC-123,science,geology,layers,V1661,V1665,How can sand become rock?,Layers of sand or mud can press together and become rock.
+SC-124,science,geology,fossil,V1666,V1670,What's a fossil?,A fossil preserves remains or signs of life from long ago.
+SC-125,science,geology,soil,V1671,V1675,What is soil made of?,"Soil contains tiny rock pieces, once-living material, water and air."
+SC-126,science,ocean,waves,V1676,V1680,What makes ocean waves?,Wind blowing over water makes many of the waves we see.
+SC-127,science,ocean,tide,V1681,V1685,What causes tides?,The Moon's gravity helps cause ocean water to rise and fall.
+SC-128,science,ocean,salt,V1686,V1690,Why is seawater salty?,Rivers carry dissolved minerals to the sea. Some become sea salt.
+SC-129,science,ocean,sand,V1691,V1695,What is sand made of?,Many sand grains are tiny pieces of broken rocks or shells.
+SC-130,science,ocean,current,V1696,V1700,What's an ocean current?,A current is water moving together in a direction.
+SC-131,science,body,heart,V1701,V1705,What does my heart do?,Your heart is a muscle that pumps blood around your body.
+SC-132,science,body,lungs,V1706,V1710,What do lungs do?,Your lungs bring oxygen into your blood and let carbon dioxide out.
+SC-133,science,body,bones,V1711,V1715,Why do we have bones?,Bones support your body and help protect what's inside.
+SC-134,science,body,muscles,V1716,V1720,How do my arms move?,Muscles pull on bones to help your body move.
+SC-135,science,body,brain,V1721,V1725,What does my brain do?,"Your brain helps you think, remember, and move."
+SC-136,science,body,skin,V1726,V1730,What does skin do?,Skin covers your body and helps keep germs out.
+SC-137,science,body,teeth,V1731,V1735,Why do we have teeth?,Teeth cut and crush food into smaller pieces.
+SC-138,science,body,tongue,V1736,V1740,What's my tongue for?,"Your tongue helps you taste, move food, and make sounds."
+SC-139,science,body,stomach,V1741,V1745,What's my stomach for?,Your stomach mixes food with juices that help break it down.
+SC-140,science,body,nose,V1746,V1750,How do I smell things?,Smell starts when tiny particles in the air reach your nose.
+SC-141,science,vision,eyes,V1751,V1755,How do we see?,Light enters your eyes. Your brain turns signals into pictures.
+SC-142,science,vision,pupil,V1756,V1760,What's the black dot in my eye?,Your pupil changes size to let in more or less light.
+SC-143,science,hearing,ears,V1761,V1765,How do we hear?,Sounds make parts of your ear vibrate. Your brain reads the signals.
+SC-144,science,hearing,ear,V1766,V1770,What is an eardrum?,The eardrum is a thin layer that vibrates when sound reaches it.
+SC-145,science,animals,wings,V1771,V1775,How do birds fly?,Birds use their wings to push air and create lift.
+SC-146,science,animals,feathers,V1776,V1780,Why do birds have feathers?,Feathers help birds stay warm. Some also help them fly.
+SC-147,science,animals,penguin,V1781,V1785,How do penguins swim?,Penguins use their wings like flippers to swim underwater.
+SC-148,science,animals,whales,V1786,V1790,How do whales breathe?,Whales breathe air through blowholes on top of their heads.
+SC-149,science,animals,bat,V1791,V1795,How do bats find food at night?,Many bats listen to echoes to find things in the dark.
+SC-150,science,animals,frog,V1796,V1800,What does a tadpole become?,A young frog starts as a tadpole and grows legs.
+SC-151,science,animals,butterfly,V1801,V1805,How does a caterpillar become a butterfly?,A caterpillar changes inside a chrysalis and comes out as a butterfly.
+SC-152,science,animals,spider,V1806,V1810,How many legs does a spider have?,Spiders have eight legs. Insects have six.
+SC-153,science,animals,turtle,V1811,V1815,Why do turtles have shells?,A turtle can't leave its shell. It's part of its body.
+SC-154,science,animals,elephant,V1816,V1820,What does an elephant's trunk do?,"Elephants use their trunks to smell, breathe, and pick things up."
+SC-155,science,plants,roots,V1821,V1825,Why do plants have roots?,Roots hold plants in place and take in water and minerals.
+SC-156,science,plants,stem,V1826,V1830,What does a stem do?,A stem supports the plant and carries water to its leaves.
+SC-157,science,plants,green,V1831,V1835,Why are leaves green?,A green substance called chlorophyll helps leaves capture light.
+SC-158,science,plants,fruit,V1836,V1840,Why do plants make fruit?,Fruit protects seeds and can help them spread.
+SC-159,science,plants,spread,V1841,V1845,How do seeds travel?,"Some seeds travel by wind, water, or a ride on animals."
+SC-160,science,ecology,chain,V1846,V1850,What is a food chain?,A food chain shows who eats what and how energy moves.
+SC-161,science,physics,push,V1851,V1855,What's a force?,A force is a push or pull that can change how something moves.
+SC-162,science,physics,gravity,V1856,V1860,Why do things fall?,Earth's gravity pulls things toward its center.
+SC-163,science,physics,sliding,V1861,V1865,What's friction?,Friction is a force that resists surfaces sliding past each other.
+SC-164,science,machines,ramp,V1866,V1870,Why do we use ramps?,A ramp lets you lift things with less force over a longer distance.
+SC-165,science,machines,wheels,V1871,V1875,Why do cars have wheels?,"Wheels let things roll, which is usually easier than sliding."
+SC-166,science,machines,lever,V1876,V1880,What is a lever?,A lever is a bar that turns around a support point.
+SC-167,science,optics,mirror,V1881,V1885,How does a mirror work?,Light bounces off the mirror and travels back to your eyes.
+SC-168,science,optics,bend,V1886,V1890,Why does a straw look bent in water?,Light bends as it moves between water and air at an angle.
+SC-169,science,sound,sound,V1891,V1895,What makes sound?,Sound starts when something vibrates and sends waves through a material.
+SC-170,science,sound,pitch,V1896,V1900,Why are some sounds high?,Faster vibrations make higher sounds. Slower vibrations make lower sounds.
+SC-171,science,energy,energy,V1901,V1905,What is energy?,"Energy lets things move, heat up, or change in other ways."
+SC-172,science,energy,solar,V1906,V1910,What is solar energy?,Solar energy comes from the Sun. Panels can turn sunlight into electricity.
+SC-173,science,energy,wind,V1911,V1915,How does wind power work?,Moving air spins a turbine that can help generate electricity.
+SC-174,science,electricity,battery,V1916,V1920,What's a battery for?,A battery uses stored chemical energy to supply electricity.
+SC-175,science,electricity,circuit,V1921,V1925,What is a circuit?,A complete circuit gives electric current a path around a loop.
+SC-176,science,computers,computer,V1926,V1930,What is a computer?,A computer follows instructions to work with information.
+SC-177,science,computers,keyboard,V1931,V1935,What is a keyboard for?,"A keyboard lets you type letters, numbers, and commands."
+SC-178,science,computers,screen,V1936,V1940,What does a screen do?,"A screen shows pictures, words, and videos from a device."
+SC-179,science,computers,mouse,V1941,V1945,What is a computer mouse?,"A computer mouse helps you point, click, and choose things."
+SC-180,science,geometry,triangle,V1946,V1950,What's a triangle?,A triangle has three straight sides and three corners.
+SC-181,science,geometry,square,V1951,V1955,What's a square?,A square has four equal sides and four right angles.
+SC-182,science,geometry,circle,V1956,V1960,What's a circle?,Every point on a circle is the same distance from its center.
+SC-183,science,geometry,cube,V1961,V1965,What's a cube?,A cube is a solid shape with six square faces.
+SC-184,science,geometry,sphere,V1966,V1970,What is a sphere?,A sphere is round like a ball in every direction.
+SC-185,science,numbers,half,V1971,V1975,What is a half?,A half is one of two equal parts of a whole.
+SC-186,science,numbers,pair,V1976,V1980,How many are in a pair?,A pair means two things that go together.
+SC-187,science,numbers,double,V1981,V1985,What does double mean?,"To double a number, add it to itself."
+SC-188,science,numbers,even,V1986,V1990,What's an even number?,An even number can be split into pairs with nothing left over.
+SC-189,science,numbers,odd,V1991,V1995,What is an odd number?,An odd number leaves one extra when you make pairs.
+SC-190,science,numbers,zero,V1996,V2000,What does zero mean?,Zero can mean there are none left to count.

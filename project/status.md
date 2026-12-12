@@ -1,6 +1,12 @@
 # 英文工程进展 · English engineering update
 
-**截至独立复核 013 · Last reviewed batch 013.** 014 已布置，尚未验收。014 has been assigned; no result is claimed here.
+**014 技术复核 · Batch 014 technical update**　[外部只需录音 / Recording only](../START_HERE.md)
+
+新旧录音配对后，两次新录音实验均命中 32/40，旧录音对照分别 30/40 和 28/40，冻结 X1 为 26/40。实测 011 首录回归，两个新模型分别 91/100 和 90/100。40 句来自同一录音场次，两个种子复用同一留出集，仍不代表独立千句成绩。
+Both paired treatments reached 32/40, versus controls at 30 and 28, and an initial 26. Prior first-take regression scored 91 and 90 out of 100. Same-session results do not establish generalization to other speakers.
+
+单句 C++ 解码在 200 和 98 两组保留排序结果，PC 估算解码核心含词典等约 160 KB。板端整镜像链接、算子和延迟仍需验证。新增合成质量排查影响训练包，付费试验尚未放行。内部千句训练不等待外部录音。
+The single-utterance decoder preserved rankings on both PC sets. Embedded linking, kernels and latency remain open. New quality flags require a clean training package before paid experiments.
 
 ## 仓库与版本 · Repository map
 

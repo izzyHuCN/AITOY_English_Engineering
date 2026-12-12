@@ -48,15 +48,24 @@ def qc(raw):
     if len(x)<8000:flags.append('short / 短录音')
     return dict(seconds=round(len(x)/16000,3),rms=round(rms,5),clip=round(clipped,6),flags=flags,pcm_sha256=hashlib.sha256(pcm).hexdigest())
 
+def recording_data():
+    rows=check.validate()
+    f=HERE.parent/'corpus/recording_2000.csv'
+    raw=f.read_bytes().replace(b'\r\n',b'\n')
+    if hashlib.sha256(raw).hexdigest()!='9a850c7d3e0214ae90539c07538ce6bdbfd26c2c1e2dbacd4194a78a8d8f33bc':
+        raise ValueError('The recording script changed. Download the agreed version.')
+    data=check.read('recording_2000.csv')
+    if len(data)!=2000 or len(rows)!=2000 or any(x['id']!='V%04d'%i or any(y.get(k)!=v for k,v in x.items()) for i,(x,y) in enumerate(zip(data,rows),1)):
+        raise ValueError('Script mismatch')
+    return data
+
 def main():
     print('Adults only. Use the coordinator’s assigned numbers. 仅限已同意的成人，请按协调员分配填写。')
     if input('Consent confirmed privately? 已私下确认授权？输入 YES / Type YES: ').strip()!='YES':return
     n=int(input('Total speakers / 总人数 (5-10): '))
     num=int(input('Your number / 你的编号 (1-N): '))
     if not 1<=num<=n:raise ValueError('Invalid speaker number')
-    allrows=check.validate()
-    data=[r for r in allrows if r.get('status','approved')=='approved']
-    data.sort(key=lambda r:r['id'])
+    data=recording_data()
     ver=hashlib.sha256(json.dumps(data,sort_keys=True).encode()).hexdigest()
     tasks,train=assign(data,n);code='S%02d'%num
     role='train' if num<=train else 'test'
@@ -104,7 +113,7 @@ def main():
             name=k+'-'+secrets.token_hex(8)+'.wav'
             (folder/name).write_bytes(raw)
             ok=self.headers.get('X-Accept')=='yes' and not stats['flags']
-            record=dict(id=k,file=name,text=prompts[k]['question'],speaker=code,split=role,corpus=ver,participants=n,
+            record=dict(id=k,file=name,text=prompts[k]['question'],speaker=code,split=role,corpus=ver,participants=n,release="recording-2000-v1",
                         attempt=1+sum(r['id']==k for r in logs),accepted=ok,wav_sha256=hashlib.sha256(raw).hexdigest(),**stats)
             with history.open('a',encoding='utf8') as f:f.write(json.dumps(record)+'\n')
             logs.append(record)

@@ -7,7 +7,8 @@
 - 面向 5–10 名成年人，以中文为母语的英语使用者为主。自然口音即可。只录自己的声音，不录儿童、旁人或合成声音。Recruit 5–10 consenting adults, primarily Chinese speakers reading English naturally. Record only your own voice.
 - 录制前私下说明项目、训练与测试用途、是否允许商用、访问人、保存期限、退出与删除渠道。分别记录同意范围。授权不明时暂停使用，禁止克隆。Privately document purpose, permitted use including any commercial use, access, retention and withdrawal. The startup confirmation does not replace permission records. No voice cloning.
 - 冻结同一提交、题库版本和总人数。每人一个编号 S01–S10，禁止同一人跨编号或跨训练与测试。最后一人（8–10 人时最后两人）留作说话人测试。Freeze one commit, corpus fingerprint and roster. Keep the name-to-code mapping private. Reserve the last speaker for testing, or the last two for groups of 8–10. Check previous speaker participation privately.
-- 共用 200 句，其他每句分给两人，至少一人来自训练组。5 人时每人约 920 句，10 人时约 560 句（完整 2,000 句）。当前千句试录分别为 520 和 360。分天录，建议每次 25–50 句。Only approved rows load. The shared set samples intents first. Keep pilot and full rounds separate. No speaker overlap when splitting by role. A test speaker does not necessarily read every prompt.
+- 当前版本 recording-2000-v1 固定 2,000 句。共用 200 句，其他每句分给两人，至少一人来自训练组。5 人时每人 920 句，10 人时每人 560 句。分天录，建议每次 25–50 句。All 2,000 prompts are ready for collection. New answers remain under internal review. Keep the original pilot separate. Test speakers do not necessarily read every prompt.
+- 录音端只显示需要读的英文，不用写词或回答。追问也按原句读，不补前文。请先分配固定编号，人数或编号变化会改变任务。Read only the English line, including fragments. Do not add context. Changing the group size or speaker number changes assignments.
 
 ## 录音者 · Reader
 

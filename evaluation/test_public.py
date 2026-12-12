@@ -5,9 +5,9 @@ from unittest.mock import patch
 from array import array
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'recording'))
 import record
-base=record.check.validate()
+base=record.check.base()
 assert len(base)==1000 and len({r['intent'] for r in base})==61
-for corpus in (base,base+[dict(r,id='V%04d'%(i+1001)) for i,r in enumerate(base)]):
+for corpus in (base,record.recording_data()):
   for n in range(5,11):
     q,t=record.assign(corpus,n)
     sets=[{r['id'] for r in group} for group in q]

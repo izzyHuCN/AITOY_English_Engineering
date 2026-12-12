@@ -1,5 +1,7 @@
 # PR 审核 · Pull request checklist
 
+> 仅供内部维护。录音同事不提交 PR。Internal only. Recording volunteers should use [Start here](../START_HERE.md).
+
 1. 先与协调员划分 W 或 V 编号区间，使用独立分支，外部无写权限者用 fork。只提交相关 CSV。Reserve ranges, branch or fork, and open a PR against the designated stable base. Never push directly to main.
 2. 标出批次、分支基准、改动主题、领域、行数、独立意图、关联词、证据网址。Report the batch, base revision, topic/domain counts, new intents, word references and evidence links.
 3. 运行 `python evaluation/check.py`。检查重号、词表引用、上下文、字数、重复问句、答案冲突。人工审核相近表达、事实来源、口语自然度、情绪安全与回答普适性。Automated checks do not verify factual truth, frequency claims or semantic fit. Review each pair aloud and check a counterexample.

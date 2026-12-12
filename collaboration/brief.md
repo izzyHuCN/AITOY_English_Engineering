@@ -1,5 +1,7 @@
 # 词 → 场景 → 意图 → 回答 · Words → scenes → intents → answers
 
+> 内部编辑历史规范，1,000 条扩充已完成。外部人员只需按 [录音指南](../START_HERE.md) 操作。Internal authoring reference only. Volunteers record existing lines.
+
 面向美国 6–9 岁儿童，兼顾其他英语地区。扩充 **1,000 条**，使用户说法总数达到 **2,000**。同义表达可以共用回答，但应增加真正不同的意图。目标约 150–250 个总意图，质量优先。
 Write US English children aged 6–9 can say naturally, understandable across English-speaking regions. Add 1,000 utterances to the frozen 1,000. Aim for roughly 150–250 total intents. Reuse an answer only when it works for each wording.
 

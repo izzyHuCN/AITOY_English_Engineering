@@ -2,12 +2,14 @@
 
 **协作者从这里开始 · [Start here](START_HERE.md)**　|　[AI instructions](AGENTS.md)　|　[录音 / Record](recording/README.md)
 
-本轮协作将英文问答从 **1,000 扩至 2,000**。先扩词，再写短句，审核后录音。请从独立分支提交 PR，真人声音只走私下交付。
-Add 1,000 new short prompts and replies. Review vocabulary first, then dialogue. Record only approved material. Never send recordings through GitHub.
+**外部同事只需组织录音，词表和 2,000 组问答已备好。** 下载本分支完整 ZIP，解压后打开 recording/start.cmd。不要把声音传到 GitHub。
+**Recording only.** Download this branch, unzip and open recording/start.cmd. No editing, coding or PR required. Return voices privately.
+
+[2,000 句表格 / Full CSV](corpus/recording_2000.csv) · [JSONL](corpus/recording_2000.jsonl) · [新增词表 / Vocabulary](corpus/words.csv) · [200 个新增意图 / New intents](knowledge/new_intents.csv)
 
 - [冻结千句 CSV](corpus/base.csv) · [JSONL](corpus/base.jsonl) · [Frequency / 词频](knowledge/frequency.csv) · [Intent graph / 意图](knowledge/intents.jsonl)
-- [扩充规则 / Authoring](collaboration/brief.md) · [审核 / Review](collaboration/review.md)
-- [最新技术记录 / Engineering through 013](project/status.md) · [CTC & paired sampling](evaluation/reference.py)
+- [录音版说明 / Recording edition](project/recording-release.md) · [内部审核 / Internal review](collaboration/review.md)
+- [最新技术记录 / Engineering through 014](project/status.md) · [CTC & paired sampling](evaluation/reference.py)
 
 ## 早期工程资料 · Earlier engineering snapshot
 

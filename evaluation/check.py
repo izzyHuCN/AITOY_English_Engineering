@@ -45,7 +45,7 @@ def validate(final=False):
             need(wid in words and words[wid]['topic']==r['topic'],k+' keyword')
             if r['status']=='approved':need(words[wid]['status']=='approved',k+' unapproved word')
     counts=Counter(r['topic'] for r in extra)
-    print('Frozen 1000 | new',len(extra),dict(counts),'| intents',len(answer),'| target',quota)
+    print('Base 1000 | new',len(extra),dict(counts),'| intents',len(answer),'| target',quota)
     if final:
         need(len(extra)==1000 and all(r['status']=='approved' for r in extra),'Require 1000 approved additions')
         need(len(answer)>61,'Expand distinct intents')

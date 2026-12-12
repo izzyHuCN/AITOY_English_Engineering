@@ -1,29 +1,27 @@
-# 从 1,000 到 2,000 · From 1,000 to 2,000
+# 本轮同事只负责录音 · Recording only
 
-**先选词，再写句，最后录音。Choose words, write short turns, then record.**
+**词表和英文台词已经写好，无需再找人扩词、编写问答或提交 PR。**
+All lines are ready. Your only task is to organize and return natural voice recordings privately.
 
-这是离线英文玩偶的外部协作线。先读 [技术与实验记录](project/status.md)。内部仍按冻结千句独立推进，不依赖外部交付；外部结果须独立验收。
-This optional contribution runs alongside the frozen 1,000-prompt ASR program. The internal team continues independently. Review precedes integration.
+1. 协调员先确定 5–10 名同意参与的成人，给每人一个不同的数字编号，所有人使用相同总人数。Choose one fixed group of 5–10 consenting adults and assign each one a distinct number. Natural Chinese-accented English is welcome.
+2. [下载完整 ZIP](https://github.com/izzyHuCN/AITOY_English_Engineering/archive/refs/heads/collab/english-2000.zip)，解压。Windows 安装 Python 3.10+ 和 Edge 或 Chrome。双击 **recording/start.cmd**。Download and unzip the whole project. Launch the file above. No GitHub account is needed for recording.
+3. 阅读[知情说明和操作步骤](recording/README.md)，确认本人授权后输入 YES、总人数和编号。核对页面版本 **f328a3cfd0c9**。Confirm permission, group size and assigned number. Check the fingerprint before starting.
+4. 先试三句回听，再按自然语速读页面上的英文。只读问题或表达，不读回复、编号和任务说明。可按每组 25–50 句分天录。Read only the displayed line. Try three first. Listen back and save. Resume another day with the same number and version.
+5. 用 Export ZIP 导出，私下发送给协调员。不要发到公开仓库、AI 聊天、Issue 或 PR。Export the ZIP from your home folder under AITOY-local and transfer it privately. The latest ZIP includes earlier saved takes.
 
-| 角色 · Role | 第一步 · Start | 交付 · Deliver |
-|---|---|---|
-| 内容负责人 · Editor | [高频词](knowledge/frequency.csv) → [主题词](knowledge/topics.csv) → [意图图谱](knowledge/intents.jsonl) | [候选词](corpus/words.csv) 和 [新增问答](corpus/additions.csv)，分两个 PR · two PRs |
-| 技术同事或 AI · Engineer / agent | [AGENTS](AGENTS.md) → [扩充规则](collaboration/brief.md) | 校验结果、差异和待审事项 · validation, diff and review notes |
-| 录音协调员 · Coordinator | [录音说明](recording/README.md) | 私下返还匿名 ZIP · private handoff only |
-| 审核人 · Reviewer | [基准 CSV](corpus/base.csv) 或 [JSONL](corpus/base.jsonl) | 核对词频证据、意图、回答、许可和语音质量 · review evidence, intent, answers, rights and quality |
+| 人数 / Speakers | 每人句数 / Per person | 独立测试编号 / Held-out speakers |
+|---|---:|---|
+| 5 | 920 | 5 |
+| 6 | 800 | 6 |
+| 7 | 714–715 | 7 |
+| 8 | 650 | 7–8 |
+| 9 | 600 | 8–9 |
+| 10 | 560 | 9–10 |
 
-## 交付顺序 · Handoff
+全员共同读 200 句，其他 1,800 句由两人交叉朗读。人数中途变动请联系协调员，不要自行重编号。Each reader gets 200 shared lines plus a balanced selection. Contact the coordinator before changing the roster.
 
-1. 下载本分支 ZIP 并解压，或从本分支建立个人工作分支。主干合并后从 main 开始。不要修改现有 V0001–V1000。Download this branch or create a working branch from it. Once merged, start from main. Keep the first 1,000 IDs immutable.
-2. 先试做 20 个词，审核后写 30 条问答，确认风格再分批扩至新增 1,000 条。Start with 20 words, then 30 turns after review. Scale only once the style is accepted.
-3. 使用 Python 3.10+ 运行下列命令，无需 GPU、依赖安装或密钥。Run from the repository root with Python 3.10+. No packages, GPU or credentials needed.
+## 查看文本 · Browse the script
 
-```sh
-python evaluation/check.py
-python evaluation/test_public.py
-```
+[完整 2,000 句 CSV](corpus/recording_2000.csv) · [JSONL](corpus/recording_2000.jsonl) · [新增 200 个意图速览](knowledge/new_intents.csv) · [录音版本说明](project/recording-release.md)
 
-4. 仅提交词表、文本和审核说明。对照 [PR 清单](collaboration/review.md)。全部新问答批准后才运行 `python evaluation/check.py --final`。Commit text and review notes only. Use the checklist. Run the final check only when all additions are approved.
-5. 固定提交和人数后统一发录音任务。仅技术试录可使用当前千句。Freeze one commit and one roster for the recording campaign. Use the current 1,000 for a pilot only.
-
-**版本边界 · Scope**　旧版 content/、training/、computer/、firmware/ 和 docs/ 保留研究历史。协作只认 corpus/base.csv。Do not concatenate legacy data or treat archived hardware notes as current deployment instructions.
+外部录音和内部千句训练并行。新增问答进入录音候选版，产品回答与商用许可由内部另行审查。The recording edition does not replace the internal benchmark or grant commercial rights.
